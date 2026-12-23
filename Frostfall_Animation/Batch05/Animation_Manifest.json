@@ -1,0 +1,2157 @@
+{
+ "batch": "Batch 05: environmental interaction, part 1 (doors, devices, carrying, heavy loads, gathering, using items)",
+ "content": "skeleton motion only, on the Batch 01 skeleton; no weapon, no facial animation and no object meshes; the objects listed per clip are guides for matching props in the game; the root stays under the hips",
+ "counts": {
+  "fbx_clips": 24,
+  "unique": 24,
+  "mirrored": 0,
+  "verified_in_blender": 24,
+  "imported_in_unreal": 0,
+  "tested_in_unreal": 0
+ },
+ "duplicate_check": {
+  "rule": "copy = pose_cm < 1.5 and length within 5%",
+  "compared_with": "all 31 Batch 01 clips, all 40 Batch 02 clips, all 35 Batch 03 clips, all 29 Batch 04 clips and all other Batch 05 clips, mirrored versions included",
+  "copies_found": 0
+ },
+ "clips": [
+  {
+   "name": "A_FF_Env_Door_Push",
+   "file": "FBX/Animations/A_FF_Env_Door_Push.fbx",
+   "category": "Environmental Interaction",
+   "theme": "door",
+   "action": "Door_Push",
+   "personality": "Neutral",
+   "performer": "M",
+   "label_th": "ผลักประตูเดินผ่าน",
+   "design_note_th": "กดมือจับ ผลักบานด้วยแขนขวาและน้ำหนักตัว แล้วก้าวผ่าน",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 187,
+   "fps": 60,
+   "seconds": 3.1,
+   "root_motion_cm": [
+    112.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "frame",
+     "start_cm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "moves": false
+    },
+    {
+     "name": "door",
+     "start_cm": [
+      50.0,
+      45.0,
+      0.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [
+    1.8667,
+    2.65
+   ],
+   "foot_plants_r_s": [
+    1.3833,
+    2.2833
+   ],
+   "starts_from": "A_FF_M_Idle_Neutral",
+   "ends_in": "A_FF_M_Idle_Neutral",
+   "measured": {
+    "weight_on_left_pct": [
+     0,
+     100
+    ],
+    "hand_height_cm": 111.0,
+    "hips_drop_cm": 4.8,
+    "pelvis_tilt_range_deg": 0.1,
+    "chest_lean_range_deg": 11.2,
+    "chest_turn_range_deg": 24.0,
+    "head_nod_range_deg": 12.4,
+    "head_turn_range_deg": 13.7,
+    "root_travel_cm": 112.0
+   },
+   "foot_slide_cm": 0.01,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 12.0,
+   "forearm_twist_deg": 48.0,
+   "elbow_flex_deg": 75,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.39,
+   "hand_to_object_turn_deg": 0.4,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 12.0,
+   "max_bone_step_deg": 13.0,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.0,
+   "closest_other_clip": "A_FF_Emo_Dismiss",
+   "closest_pose_cm": 11.22,
+   "closest_earlier_clip": "A_FF_Emo_Dismiss",
+   "closest_earlier_pose_cm": 11.22,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Door_Pull",
+   "file": "FBX/Animations/A_FF_Env_Door_Pull.fbx",
+   "category": "Environmental Interaction",
+   "theme": "door",
+   "action": "Door_Pull",
+   "personality": "Elegant",
+   "performer": "F",
+   "label_th": "ดึงประตูเปิด",
+   "design_note_th": "เอนตัวดึงด้วยมือซ้าย ถอยหลบบาน แล้วชะโงกมอง",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 199,
+   "fps": 60,
+   "seconds": 3.3,
+   "root_motion_cm": [
+    -58.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "frame",
+     "start_cm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "moves": false
+    },
+    {
+     "name": "door",
+     "start_cm": [
+      50.0,
+      -45.0,
+      0.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [
+    1.6167
+   ],
+   "foot_plants_r_s": [
+    0.8,
+    1.2,
+    1.95
+   ],
+   "starts_from": "A_FF_F_Idle_Neutral",
+   "ends_in": "A_FF_F_Idle_Neutral",
+   "measured": {
+    "weight_on_left_pct": [
+     0,
+     100
+    ],
+    "hand_height_cm": 114.0,
+    "hips_drop_cm": 5.9,
+    "pelvis_tilt_range_deg": 0.1,
+    "chest_lean_range_deg": 13.9,
+    "chest_turn_range_deg": 29.6,
+    "head_nod_range_deg": 6.6,
+    "head_turn_range_deg": 15.6,
+    "root_travel_cm": 58.0
+   },
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0002,
+   "wrist_bend_deg": 33.7,
+   "forearm_twist_deg": 74.0,
+   "elbow_flex_deg": 70,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0.0,
+   "hand_to_object_error_cm": 0.32,
+   "hand_to_object_turn_deg": 0.7,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 0.3,
+   "balance_out_cm": 8.4,
+   "max_bone_step_deg": 12.3,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.0,
+   "closest_other_clip": "A_FF_Emo_Nod",
+   "closest_pose_cm": 10.06,
+   "closest_earlier_clip": "A_FF_Emo_Nod",
+   "closest_earlier_pose_cm": 10.06,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Door_Locked",
+   "file": "FBX/Animations/A_FF_Env_Door_Locked.fbx",
+   "category": "Environmental Interaction",
+   "theme": "door",
+   "action": "Door_Locked",
+   "personality": "Neutral",
+   "performer": "M",
+   "label_th": "ประตูล็อก",
+   "design_note_th": "เขย่ามือจับ ลองดันด้วยมืออีกข้าง แล้วถอนใจยอมแพ้",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 253,
+   "fps": 60,
+   "seconds": 4.2,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "frame",
+     "start_cm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "moves": false
+    },
+    {
+     "name": "door",
+     "start_cm": [
+      50.0,
+      45.0,
+      0.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [
+    1.75,
+    3.1167
+   ],
+   "foot_plants_r_s": [],
+   "starts_from": "A_FF_M_Idle_Neutral",
+   "ends_in": "A_FF_M_Idle_Neutral",
+   "measured": {
+    "weight_on_left_pct": [
+     0,
+     51
+    ],
+    "hand_height_cm": 143.0,
+    "hips_drop_cm": 5.9,
+    "pelvis_tilt_range_deg": 0.0,
+    "chest_lean_range_deg": 15.9,
+    "chest_turn_range_deg": 13.4,
+    "head_nod_range_deg": 19.6,
+    "head_turn_range_deg": 16.3
+   },
+   "foot_slide_cm": 0.13,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 57.2,
+   "forearm_twist_deg": 84.0,
+   "elbow_flex_deg": 99,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.77,
+   "hand_to_object_turn_deg": 21.5,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 7.4,
+   "max_bone_step_deg": 15.6,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.0,
+   "closest_other_clip": "A_FF_Emo_Taunt",
+   "closest_pose_cm": 13.1,
+   "closest_earlier_clip": "A_FF_Emo_Taunt",
+   "closest_earlier_pose_cm": 13.1,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Door_Kick",
+   "file": "FBX/Animations/A_FF_Env_Door_Kick.fbx",
+   "category": "Environmental Interaction",
+   "theme": "door",
+   "action": "Door_Kick",
+   "personality": "Aggressive",
+   "performer": "M",
+   "label_th": "ถีบประตูพัง",
+   "design_note_th": "ถ่ายน้ำหนักลงขาซ้าย ถีบด้วยฝ่าเท้าขวา แล้วก้าวเข้ากวาดตามอง",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 175,
+   "fps": 60,
+   "seconds": 2.9,
+   "root_motion_cm": [
+    52.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "frame",
+     "start_cm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "moves": false
+    },
+    {
+     "name": "door",
+     "start_cm": [
+      79.0,
+      45.0,
+      0.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [
+    1.7333
+   ],
+   "foot_plants_r_s": [
+    1.2667,
+    2.2833
+   ],
+   "starts_from": "A_FF_M_Idle_Neutral",
+   "ends_in": "A_FF_M_Idle_Neutral",
+   "measured": {
+    "weight_on_left_pct": [
+     0,
+     100
+    ],
+    "hand_height_cm": 156.0,
+    "hips_drop_cm": 11.9,
+    "pelvis_tilt_range_deg": 3.9,
+    "chest_lean_range_deg": 40.6,
+    "chest_turn_range_deg": 16.4,
+    "head_nod_range_deg": 4.2,
+    "head_turn_range_deg": 35.3,
+    "root_travel_cm": 52.0
+   },
+   "foot_slide_cm": 0.16,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0002,
+   "wrist_bend_deg": 7.0,
+   "forearm_twist_deg": 15.0,
+   "elbow_flex_deg": 86,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0,
+   "hand_to_object_turn_deg": 0,
+   "body_in_object_cm": 1.5,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 9.2,
+   "max_bone_step_deg": 12.1,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.0,
+   "closest_other_clip": "A_FF_Dmg_Hit_Light_Front",
+   "closest_pose_cm": 19.99,
+   "closest_earlier_clip": "A_FF_Dmg_Hit_Light_Front",
+   "closest_earlier_pose_cm": 19.99,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Chest_Open",
+   "file": "FBX/Animations/A_FF_Env_Chest_Open.fbx",
+   "category": "Environmental Interaction",
+   "theme": "device",
+   "action": "Chest_Open",
+   "personality": "Agile",
+   "performer": "F",
+   "label_th": "เปิดหีบ",
+   "design_note_th": "คุกเข่า งัดฝาหีบด้วยสองมือ แล้วก้มดูข้างใน",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 385,
+   "fps": 60,
+   "seconds": 6.4,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "chest",
+     "start_cm": [
+      73.0,
+      0.0,
+      18.0
+     ],
+     "moves": false
+    },
+    {
+     "name": "lid",
+     "start_cm": [
+      91.0,
+      0.0,
+      36.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [
+    0.7,
+    5.9833
+   ],
+   "foot_plants_r_s": [
+    0.9667,
+    5.4833
+   ],
+   "starts_from": "A_FF_F_Idle_Neutral",
+   "ends_in": "A_FF_F_Idle_Neutral",
+   "measured": {
+    "weight_on_left_pct": [
+     0,
+     78
+    ],
+    "hand_height_cm": 84.0,
+    "hips_drop_cm": 53.1,
+    "pelvis_tilt_range_deg": 0.2,
+    "chest_lean_range_deg": 45.7,
+    "chest_turn_range_deg": 1.4,
+    "head_nod_range_deg": 32.2,
+    "head_turn_range_deg": 11.4
+   },
+   "foot_slide_cm": 0.32,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.1,
+   "roundtrip_error_cm": 0.0005,
+   "wrist_bend_deg": 46.8,
+   "forearm_twist_deg": 85.0,
+   "elbow_flex_deg": 122,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.62,
+   "hand_to_object_turn_deg": 19.6,
+   "body_in_object_cm": 0.7,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 4.6,
+   "max_bone_step_deg": 10.2,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.0,
+   "closest_other_clip": "A_FF_Emo_Kneel_Respect",
+   "closest_pose_cm": 17.89,
+   "closest_earlier_clip": "A_FF_Emo_Kneel_Respect",
+   "closest_earlier_pose_cm": 17.89,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Lever_Pull",
+   "file": "FBX/Animations/A_FF_Env_Lever_Pull.fbx",
+   "category": "Environmental Interaction",
+   "theme": "device",
+   "action": "Lever_Pull",
+   "personality": "Heavy",
+   "performer": "M",
+   "label_th": "ดึงคันโยก",
+   "design_note_th": "คันโยกฝืด ทิ้งน้ำหนักถอยหลังจนหลุด",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 223,
+   "fps": 60,
+   "seconds": 3.7,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "base",
+     "start_cm": [
+      47.0,
+      -12.0,
+      0.0
+     ],
+     "moves": false
+    },
+    {
+     "name": "lever",
+     "start_cm": [
+      47.0,
+      -12.0,
+      10.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [
+    0.65,
+    2.9333
+   ],
+   "foot_plants_r_s": [
+    1.0833,
+    3.2833
+   ],
+   "starts_from": "A_FF_M_Idle_Neutral",
+   "ends_in": "A_FF_M_Idle_Neutral",
+   "measured": {
+    "weight_on_left_pct": [
+     0,
+     100
+    ],
+    "hand_height_cm": 108.0,
+    "hips_drop_cm": 19.7,
+    "pelvis_tilt_range_deg": 0.1,
+    "chest_lean_range_deg": 22.5,
+    "chest_turn_range_deg": 12.0,
+    "head_nod_range_deg": 13.8,
+    "head_turn_range_deg": 0.4
+   },
+   "foot_slide_cm": 0.21,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0006,
+   "wrist_bend_deg": 48.7,
+   "forearm_twist_deg": 39.0,
+   "elbow_flex_deg": 91,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0.0,
+   "hand_to_object_error_cm": 0.53,
+   "hand_to_object_turn_deg": 0.5,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 8.8,
+   "balance_out_cm": 9.9,
+   "max_bone_step_deg": 13.0,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.0,
+   "closest_other_clip": "A_FF_Dmg_Hit_Light_Left",
+   "closest_pose_cm": 14.69,
+   "closest_earlier_clip": "A_FF_Dmg_Hit_Light_Left",
+   "closest_earlier_pose_cm": 14.69,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Wall_Press",
+   "file": "FBX/Animations/A_FF_Env_Wall_Press.fbx",
+   "category": "Environmental Interaction",
+   "theme": "device",
+   "action": "Wall_Press",
+   "personality": "Elegant",
+   "performer": "F",
+   "label_th": "กดแผ่นกลไกบนผนัง",
+   "design_note_th": "วางฝ่ามือ ก้าวส่งแรงกด แล้วถอยมองผล",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 265,
+   "fps": 60,
+   "seconds": 4.4,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "plate",
+     "start_cm": [
+      58.0,
+      -9.0,
+      138.0
+     ],
+     "moves": true
+    },
+    {
+     "name": "wall",
+     "start_cm": [
+      60.0,
+      -9.0,
+      138.0
+     ],
+     "moves": false
+    }
+   ],
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [
+    1.3167,
+    3.0
+   ],
+   "starts_from": "A_FF_F_Idle_Neutral",
+   "ends_in": "A_FF_F_Idle_Neutral",
+   "measured": {
+    "weight_on_left_pct": [
+     31,
+     100
+    ],
+    "hand_height_cm": 146.0,
+    "hips_drop_cm": 2.3,
+    "pelvis_tilt_range_deg": 0.1,
+    "chest_lean_range_deg": 11.4,
+    "chest_turn_range_deg": 20.0,
+    "head_nod_range_deg": 18.2,
+    "head_turn_range_deg": 11.0
+   },
+   "foot_slide_cm": 0.12,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 64.3,
+   "forearm_twist_deg": 84.0,
+   "elbow_flex_deg": 99,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 1.42,
+   "hand_to_object_turn_deg": 22.3,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 6.7,
+   "max_bone_step_deg": 9.0,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.0,
+   "closest_other_clip": "A_FF_Emo_Halt",
+   "closest_pose_cm": 10.46,
+   "closest_earlier_clip": "A_FF_Emo_Halt",
+   "closest_earlier_pose_cm": 10.46,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Wheel_Turn_Loop",
+   "file": "FBX/Animations/A_FF_Env_Wheel_Turn_Loop.fbx",
+   "category": "Environmental Interaction",
+   "theme": "device",
+   "action": "Wheel_Turn_Loop",
+   "personality": "Heavy",
+   "performer": "M",
+   "label_th": "หมุนพวงมาลัยกลไก",
+   "design_note_th": "สลับมือจับขอบล้อ ไหล่และสะโพกหมุนตาม",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 157,
+   "fps": 60,
+   "seconds": 2.6,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "post",
+     "start_cm": [
+      48.0,
+      0.0,
+      112.0
+     ],
+     "moves": false
+    },
+    {
+     "name": "wheel",
+     "start_cm": [
+      48.0,
+      0.0,
+      112.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "measured": {
+    "weight_on_left_pct": [
+     53,
+     58
+    ],
+    "hand_height_cm": 137.0,
+    "hips_drop_cm": 9.7,
+    "pelvis_tilt_range_deg": 4.0,
+    "chest_lean_range_deg": 6.9,
+    "chest_turn_range_deg": 18.8,
+    "head_nod_range_deg": 2.4,
+    "head_turn_range_deg": 0.9
+   },
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0002,
+   "wrist_bend_deg": 37.0,
+   "forearm_twist_deg": 85.0,
+   "elbow_flex_deg": 121,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.6,
+   "hand_to_object_turn_deg": 28.5,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 0.0,
+   "max_bone_step_deg": 6.9,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "closest_other_clip": "A_FF_Dmg_Burn_Loop",
+   "closest_pose_cm": 14.36,
+   "closest_earlier_clip": "A_FF_Dmg_Burn_Loop",
+   "closest_earlier_pose_cm": 14.36,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Lockpick_Loop",
+   "file": "FBX/Animations/A_FF_Env_Lockpick_Loop.fbx",
+   "category": "Environmental Interaction",
+   "theme": "device",
+   "action": "Lockpick_Loop",
+   "personality": "Agile",
+   "performer": "F",
+   "label_th": "สะเดาะกุญแจ",
+   "design_note_th": "คุกเข่า มือซ้ายบิดค้าง มือขวาเขี่ย หันระวังหลัง",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 361,
+   "fps": 60,
+   "seconds": 6.0,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "door",
+     "start_cm": [
+      42.0,
+      0.0,
+      0.0
+     ],
+     "moves": false
+    },
+    {
+     "name": "lock",
+     "start_cm": [
+      40.0,
+      -1.0,
+      80.0
+     ],
+     "moves": false
+    },
+    {
+     "name": "wrench",
+     "start_cm": [
+      32.0,
+      4.0,
+      78.0
+     ],
+     "moves": true
+    },
+    {
+     "name": "pick",
+     "start_cm": [
+      30.0,
+      -6.0,
+      81.5
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "measured": {
+    "weight_on_left_pct": [
+     57,
+     58
+    ],
+    "hand_height_cm": 85.0,
+    "hips_drop_cm": 53.1,
+    "pelvis_tilt_range_deg": 0.1,
+    "chest_lean_range_deg": 5.4,
+    "chest_turn_range_deg": 0.6,
+    "head_nod_range_deg": 14.6,
+    "head_turn_range_deg": 38.7
+   },
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.1,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 21.2,
+   "forearm_twist_deg": 68.0,
+   "elbow_flex_deg": 137,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.0,
+   "hand_to_object_turn_deg": 0.0,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 0.0,
+   "max_bone_step_deg": 1.3,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "closest_other_clip": "A_FF_Crouch_Idle",
+   "closest_pose_cm": 19.32,
+   "closest_earlier_clip": "A_FF_Crouch_Idle",
+   "closest_earlier_pose_cm": 19.32,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_PickUp_Ground",
+   "file": "FBX/Animations/A_FF_Env_PickUp_Ground.fbx",
+   "category": "Environmental Interaction",
+   "theme": "carry",
+   "action": "PickUp_Ground",
+   "personality": "Neutral",
+   "performer": "F",
+   "label_th": "เก็บของจากพื้น",
+   "design_note_th": "ย่อเก็บด้วยมือขวา ลุกขึ้นพลิกดู แล้วเก็บที่เอว",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 265,
+   "fps": 60,
+   "seconds": 4.4,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "item",
+     "start_cm": [
+      35.0,
+      -15.0,
+      8.5
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [
+    0.7167,
+    2.5333
+   ],
+   "foot_plants_r_s": [],
+   "starts_from": "A_FF_F_Idle_Neutral",
+   "ends_in": "A_FF_F_Idle_Neutral",
+   "measured": {
+    "weight_on_left_pct": [
+     0,
+     72
+    ],
+    "hand_height_cm": 126.0,
+    "hips_drop_cm": 59.1,
+    "pelvis_tilt_range_deg": 2.6,
+    "chest_lean_range_deg": 65.9,
+    "chest_turn_range_deg": 33.7,
+    "head_nod_range_deg": 28.3,
+    "head_turn_range_deg": 17.3
+   },
+   "foot_slide_cm": 0.12,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0003,
+   "wrist_bend_deg": 50.4,
+   "forearm_twist_deg": 71.0,
+   "elbow_flex_deg": 115,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.51,
+   "hand_to_object_turn_deg": 0.3,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 10.4,
+   "balance_out_cm": 8.3,
+   "max_bone_step_deg": 17.9,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.0,
+   "closest_other_clip": "A_FF_Dmg_Hit_Leg",
+   "closest_pose_cm": 20.54,
+   "closest_earlier_clip": "A_FF_Dmg_Hit_Leg",
+   "closest_earlier_pose_cm": 20.54,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Shelf_Reach",
+   "file": "FBX/Animations/A_FF_Env_Shelf_Reach.fbx",
+   "category": "Environmental Interaction",
+   "theme": "carry",
+   "action": "Shelf_Reach",
+   "personality": "Agile",
+   "performer": "F",
+   "label_th": "หยิบของบนชั้นสูง",
+   "design_note_th": "เขย่งยืดตัว มือขวาเกาะชั้น มือซ้ายหยิบ",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 307,
+   "fps": 60,
+   "seconds": 5.1,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "shelf",
+     "start_cm": [
+      59.0,
+      0.0,
+      190.0
+     ],
+     "moves": false
+    },
+    {
+     "name": "item",
+     "start_cm": [
+      49.0,
+      9.0,
+      199.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [
+    0.6,
+    3.0
+   ],
+   "foot_plants_r_s": [
+    0.9,
+    3.3
+   ],
+   "starts_from": "A_FF_F_Idle_Neutral",
+   "ends_in": "A_FF_F_Idle_Neutral",
+   "measured": {
+    "weight_on_left_pct": [
+     33,
+     64
+    ],
+    "hand_height_cm": 207.0,
+    "hips_drop_cm": 1.7,
+    "pelvis_tilt_range_deg": 3.0,
+    "chest_lean_range_deg": 8.5,
+    "chest_turn_range_deg": 9.0,
+    "head_nod_range_deg": 51.5,
+    "head_turn_range_deg": 9.8
+   },
+   "foot_slide_cm": 0.12,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0002,
+   "wrist_bend_deg": 43.9,
+   "forearm_twist_deg": 85.0,
+   "elbow_flex_deg": 123,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 1.2,
+   "hand_to_object_error_cm": 1.36,
+   "hand_to_object_turn_deg": 32.5,
+   "body_in_object_cm": 2.4,
+   "lean_added_cm": 1.5,
+   "balance_out_cm": 16.5,
+   "max_bone_step_deg": 13.5,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.0,
+   "closest_other_clip": "A_FF_Emo_Refuse",
+   "closest_pose_cm": 23.55,
+   "closest_earlier_clip": "A_FF_Emo_Refuse",
+   "closest_earlier_pose_cm": 23.55,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Crate_Lift",
+   "file": "FBX/Animations/A_FF_Env_Crate_Lift.fbx",
+   "category": "Environmental Interaction",
+   "theme": "carry",
+   "action": "Crate_Lift",
+   "personality": "Heavy",
+   "performer": "M",
+   "label_th": "ยกลังจากพื้น",
+   "design_note_th": "ย่อเข่าหลังตรง จับก้นลัง แล้วยืดขายกขึ้น",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 223,
+   "fps": 60,
+   "seconds": 3.7,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "crate",
+     "start_cm": [
+      50.0,
+      0.0,
+      16.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [
+    0.6167
+   ],
+   "foot_plants_r_s": [
+    0.3667
+   ],
+   "starts_from": "A_FF_M_Idle_Neutral",
+   "ends_in": "A_FF_Crate_Hold_Loop",
+   "measured": {
+    "weight_on_left_pct": [
+     0,
+     100
+    ],
+    "hand_height_cm": 102.0,
+    "hips_drop_cm": 59.9,
+    "pelvis_tilt_range_deg": 0.7,
+    "chest_lean_range_deg": 84.1,
+    "chest_turn_range_deg": 0.6,
+    "head_nod_range_deg": 22.5,
+    "head_turn_range_deg": 0.7
+   },
+   "foot_slide_cm": 0.02,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0004,
+   "wrist_bend_deg": 38.7,
+   "forearm_twist_deg": 62.0,
+   "elbow_flex_deg": 68,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.47,
+   "hand_to_object_turn_deg": 1.0,
+   "body_in_object_cm": 4.8,
+   "lean_added_cm": 5.6,
+   "balance_out_cm": 9.1,
+   "max_bone_step_deg": 14.7,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.01,
+   "closest_other_clip": "A_FF_Env_Herb_Harvest",
+   "closest_pose_cm": 20.2,
+   "closest_earlier_clip": "A_FF_Emo_Kneel_Respect",
+   "closest_earlier_pose_cm": 23.73,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Crate_Hold_Loop",
+   "file": "FBX/Animations/A_FF_Env_Crate_Hold_Loop.fbx",
+   "category": "Environmental Interaction",
+   "theme": "carry",
+   "action": "Crate_Hold_Loop",
+   "personality": "Heavy",
+   "performer": "M",
+   "label_th": "ยืนอุ้มลัง",
+   "design_note_th": "ถ่ายน้ำหนักสองขา และขยับลังให้กระชับ",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 337,
+   "fps": 60,
+   "seconds": 5.6,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "crate",
+     "start_cm": [
+      34.0,
+      0.0,
+      107.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "measured": {
+    "weight_on_left_pct": [
+     36,
+     54
+    ],
+    "hand_height_cm": 102.0,
+    "hips_drop_cm": 5.1,
+    "pelvis_tilt_range_deg": 4.9,
+    "chest_lean_range_deg": 6.6,
+    "chest_turn_range_deg": 0.9,
+    "head_nod_range_deg": 3.5,
+    "head_turn_range_deg": 11.1
+   },
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 22.7,
+   "forearm_twist_deg": 55.0,
+   "elbow_flex_deg": 47,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.0,
+   "hand_to_object_turn_deg": 0.0,
+   "body_in_object_cm": 1.2,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 0.0,
+   "max_bone_step_deg": 0.7,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "closest_other_clip": "A_FF_Emo_Talk_Calm",
+   "closest_pose_cm": 10.09,
+   "closest_earlier_clip": "A_FF_Emo_Talk_Calm",
+   "closest_earlier_pose_cm": 10.09,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Crate_Place",
+   "file": "FBX/Animations/A_FF_Env_Crate_Place.fbx",
+   "category": "Environmental Interaction",
+   "theme": "carry",
+   "action": "Crate_Place",
+   "personality": "Heavy",
+   "performer": "M",
+   "label_th": "วางลังบนโต๊ะ",
+   "design_note_th": "ก้าวเข้าโต๊ะ วางขอบก่อนแล้วดันเข้าไป",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 241,
+   "fps": 60,
+   "seconds": 4.0,
+   "root_motion_cm": [
+    34.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "crate",
+     "start_cm": [
+      34.0,
+      0.0,
+      107.0
+     ],
+     "moves": true
+    },
+    {
+     "name": "table",
+     "start_cm": [
+      88.0,
+      0.0,
+      0.0
+     ],
+     "moves": false
+    }
+   ],
+   "foot_plants_l_s": [
+    1.3,
+    3.0
+   ],
+   "foot_plants_r_s": [
+    0.85,
+    3.35
+   ],
+   "starts_from": "A_FF_Crate_Hold_Loop",
+   "ends_in": "A_FF_M_Idle_Neutral",
+   "measured": {
+    "weight_on_left_pct": [
+     0,
+     100
+    ],
+    "hand_height_cm": 110.0,
+    "hips_drop_cm": 14.0,
+    "pelvis_tilt_range_deg": 2.0,
+    "chest_lean_range_deg": 39.5,
+    "chest_turn_range_deg": 0.6,
+    "head_nod_range_deg": 27.0,
+    "head_turn_range_deg": 0.6,
+    "root_travel_cm": 34.0
+   },
+   "foot_slide_cm": 0.24,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 34.6,
+   "forearm_twist_deg": 56.0,
+   "elbow_flex_deg": 83,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.33,
+   "hand_to_object_turn_deg": 0.8,
+   "body_in_object_cm": 1.4,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 13.4,
+   "max_bone_step_deg": 10.6,
+   "start_gap_cm": 0.01,
+   "end_gap_cm": 0.0,
+   "closest_other_clip": "A_FF_Dmg_Hit_Light_Front",
+   "closest_pose_cm": 13.34,
+   "closest_earlier_clip": "A_FF_Dmg_Hit_Light_Front",
+   "closest_earlier_pose_cm": 13.34,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Push_Loop",
+   "file": "FBX/Animations/A_FF_Env_Push_Loop.fbx",
+   "category": "Environmental Interaction",
+   "theme": "heavy",
+   "action": "Push_Loop",
+   "personality": "Heavy",
+   "performer": "M",
+   "label_th": "ดันของหนัก",
+   "design_note_th": "โน้มตัว ดันด้วยฝ่ามือ ก้าวสั้นส่งแรงจากปลายเท้า",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 109,
+   "fps": 60,
+   "seconds": 1.8,
+   "root_motion_cm": [
+    61.2,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "block",
+     "start_cm": [
+      98.0,
+      0.0,
+      62.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [
+    1.6833
+   ],
+   "foot_plants_r_s": [
+    0.7833
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "measured": {
+    "weight_on_left_pct": [
+     0,
+     100
+    ],
+    "hand_height_cm": 133.0,
+    "hips_drop_cm": 16.3,
+    "pelvis_tilt_range_deg": 3.6,
+    "chest_lean_range_deg": 4.8,
+    "chest_turn_range_deg": 2.4,
+    "head_nod_range_deg": 2.8,
+    "head_turn_range_deg": 0.8,
+    "root_travel_cm": 61.0
+   },
+   "foot_slide_cm": 0.2,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 60.2,
+   "forearm_twist_deg": 83.0,
+   "elbow_flex_deg": 104,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.67,
+   "hand_to_object_turn_deg": 11.0,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 23.4,
+   "max_bone_step_deg": 4.1,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "closest_other_clip": "A_FF_Dmg_Burn_Loop",
+   "closest_pose_cm": 22.19,
+   "closest_earlier_clip": "A_FF_Dmg_Burn_Loop",
+   "closest_earlier_pose_cm": 22.19,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Drag_Loop",
+   "file": "FBX/Animations/A_FF_Env_Drag_Loop.fbx",
+   "category": "Environmental Interaction",
+   "theme": "heavy",
+   "action": "Drag_Loop",
+   "personality": "Heavy",
+   "performer": "F",
+   "label_th": "ลากของถอยหลัง",
+   "design_note_th": "ทิ้งตัวถอยหลัง ลากเป็นจังหวะตามก้าว",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 103,
+   "fps": 60,
+   "seconds": 1.7,
+   "root_motion_cm": [
+    -54.4,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "bar",
+     "start_cm": [
+      33.4,
+      0.0,
+      70.0
+     ],
+     "moves": true
+    },
+    {
+     "name": "load",
+     "start_cm": [
+      128.9,
+      0.0,
+      17.0
+     ],
+     "moves": true
+    },
+    {
+     "name": "rope",
+     "start_cm": [
+      33.4,
+      0.0,
+      70.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [
+    1.55
+   ],
+   "foot_plants_r_s": [
+    0.7
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "measured": {
+    "weight_on_left_pct": [
+     0,
+     100
+    ],
+    "hand_height_cm": 66.0,
+    "hips_drop_cm": 23.7,
+    "pelvis_tilt_range_deg": 0.1,
+    "chest_lean_range_deg": 8.9,
+    "chest_turn_range_deg": 0.5,
+    "head_nod_range_deg": 5.5,
+    "head_turn_range_deg": 0.7,
+    "root_travel_cm": 54.0
+   },
+   "foot_slide_cm": 0.08,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 11.5,
+   "forearm_twist_deg": 50.0,
+   "elbow_flex_deg": 32,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.0,
+   "hand_to_object_turn_deg": 0.0,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 3.3,
+   "balance_out_cm": 7.5,
+   "max_bone_step_deg": 3.6,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "closest_other_clip": "A_FF_Dmg_Stun_Loop",
+   "closest_pose_cm": 18.75,
+   "closest_earlier_clip": "A_FF_Dmg_Stun_Loop",
+   "closest_earlier_pose_cm": 18.75,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Rope_Haul_Loop",
+   "file": "FBX/Animations/A_FF_Env_Rope_Haul_Loop.fbx",
+   "category": "Environmental Interaction",
+   "theme": "heavy",
+   "action": "Rope_Haul_Loop",
+   "personality": "Aggressive",
+   "performer": "M",
+   "label_th": "สาวเชือก",
+   "design_note_th": "สลับมือดึงเชือกลงจากรอก ลำตัวช่วยดึง",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 145,
+   "fps": 60,
+   "seconds": 2.4,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "rope",
+     "start_cm": [
+      36.0,
+      0.0,
+      0.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "measured": {
+    "weight_on_left_pct": [
+     50,
+     55
+    ],
+    "hand_height_cm": 180.0,
+    "hips_drop_cm": 10.1,
+    "pelvis_tilt_range_deg": 3.6,
+    "chest_lean_range_deg": 9.5,
+    "chest_turn_range_deg": 14.4,
+    "head_nod_range_deg": 3.4,
+    "head_turn_range_deg": 0.7
+   },
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 12.5,
+   "forearm_twist_deg": 85.0,
+   "elbow_flex_deg": 137,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.72,
+   "hand_to_object_turn_deg": 27.0,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 0.0,
+   "max_bone_step_deg": 6.0,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "closest_other_clip": "A_FF_Emo_WarmHands",
+   "closest_pose_cm": 17.68,
+   "closest_earlier_clip": "A_FF_Emo_WarmHands",
+   "closest_earlier_pose_cm": 17.68,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Mine_Loop",
+   "file": "FBX/Animations/A_FF_Env_Mine_Loop.fbx",
+   "category": "Environmental Interaction",
+   "theme": "gather",
+   "action": "Mine_Loop",
+   "personality": "Heavy",
+   "performer": "M",
+   "label_th": "ขุดแร่",
+   "design_note_th": "เงื้อเหนือไหล่ขวา ฟาดลงหน้าผา แล้วงัดออก",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 127,
+   "fps": 60,
+   "seconds": 2.1,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "rock",
+     "start_cm": [
+      112.0,
+      0.0,
+      60.0
+     ],
+     "moves": false
+    },
+    {
+     "name": "pick",
+     "start_cm": [
+      24.0,
+      2.0,
+      84.1
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "measured": {
+    "weight_on_left_pct": [
+     35,
+     72
+    ],
+    "hand_height_cm": 174.0,
+    "hips_drop_cm": 17.0,
+    "pelvis_tilt_range_deg": 0.1,
+    "chest_lean_range_deg": 58.7,
+    "chest_turn_range_deg": 27.5,
+    "head_nod_range_deg": 13.7,
+    "head_turn_range_deg": 0.7
+   },
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 5.6,
+   "forearm_twist_deg": 84.0,
+   "elbow_flex_deg": 126,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.46,
+   "hand_to_object_turn_deg": 21.9,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 8.1,
+   "max_bone_step_deg": 16.3,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "closest_other_clip": "A_FF_Env_Chop_Loop",
+   "closest_pose_cm": 17.67,
+   "closest_earlier_clip": "A_FF_Sword_Idle",
+   "closest_earlier_pose_cm": 18.89,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Chop_Loop",
+   "file": "FBX/Animations/A_FF_Env_Chop_Loop.fbx",
+   "category": "Environmental Interaction",
+   "theme": "gather",
+   "action": "Chop_Loop",
+   "personality": "Aggressive",
+   "performer": "M",
+   "label_th": "โค่นต้นไม้",
+   "design_note_th": "บิดตัวเหวี่ยงขวานแนวนอนเข้าลำต้น แล้วดึงคมออก",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 139,
+   "fps": 60,
+   "seconds": 2.3,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "tree",
+     "start_cm": [
+      94.0,
+      8.0,
+      0.0
+     ],
+     "moves": false
+    },
+    {
+     "name": "axe",
+     "start_cm": [
+      26.0,
+      -6.1,
+      90.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "measured": {
+    "weight_on_left_pct": [
+     31,
+     67
+    ],
+    "hand_height_cm": 148.0,
+    "hips_drop_cm": 16.1,
+    "pelvis_tilt_range_deg": 0.1,
+    "chest_lean_range_deg": 30.2,
+    "chest_turn_range_deg": 85.6,
+    "head_nod_range_deg": 5.9,
+    "head_turn_range_deg": 0.8
+   },
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 37.6,
+   "forearm_twist_deg": 85.0,
+   "elbow_flex_deg": 131,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0.0,
+   "hand_to_object_error_cm": 1.86,
+   "hand_to_object_turn_deg": 37.6,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 1.7,
+   "balance_out_cm": 3.7,
+   "max_bone_step_deg": 18.4,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "closest_other_clip": "A_FF_Env_Mine_Loop",
+   "closest_pose_cm": 17.67,
+   "closest_earlier_clip": "A_FF_Sword_Idle",
+   "closest_earlier_pose_cm": 18.81,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Dig_Loop",
+   "file": "FBX/Animations/A_FF_Env_Dig_Loop.fbx",
+   "category": "Environmental Interaction",
+   "theme": "gather",
+   "action": "Dig_Loop",
+   "personality": "Neutral",
+   "performer": "F",
+   "label_th": "ขุดดินด้วยพลั่ว",
+   "design_note_th": "เหยียบพลั่วลงดิน งัด แล้วสาดดินไปทางซ้าย",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 229,
+   "fps": 60,
+   "seconds": 3.8,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "shovel",
+     "start_cm": [
+      20.0,
+      -9.0,
+      96.0
+     ],
+     "moves": true
+    },
+    {
+     "name": "soil",
+     "start_cm": [
+      62.0,
+      2.0,
+      0.0
+     ],
+     "moves": false
+    }
+   ],
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [
+    1.25,
+    1.9667
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "measured": {
+    "weight_on_left_pct": [
+     52,
+     100
+    ],
+    "hand_height_cm": 100.0,
+    "hips_drop_cm": 28.5,
+    "pelvis_tilt_range_deg": 0.1,
+    "chest_lean_range_deg": 31.7,
+    "chest_turn_range_deg": 49.6,
+    "head_nod_range_deg": 8.4,
+    "head_turn_range_deg": 37.5
+   },
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 40.5,
+   "forearm_twist_deg": 78.0,
+   "elbow_flex_deg": 142,
+   "hand_in_body_cm": 1.0,
+   "arm_overreach_cm": 0.1,
+   "hand_to_object_error_cm": 0.09,
+   "hand_to_object_turn_deg": 2.3,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 16.4,
+   "balance_out_cm": 14.0,
+   "max_bone_step_deg": 5.7,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "closest_other_clip": "A_FF_Dmg_Injured_Idle",
+   "closest_pose_cm": 20.73,
+   "closest_earlier_clip": "A_FF_Dmg_Injured_Idle",
+   "closest_earlier_pose_cm": 20.73,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Herb_Harvest",
+   "file": "FBX/Animations/A_FF_Env_Herb_Harvest.fbx",
+   "category": "Environmental Interaction",
+   "theme": "gather",
+   "action": "Herb_Harvest",
+   "personality": "Relaxed",
+   "performer": "F",
+   "label_th": "เก็บสมุนไพร",
+   "design_note_th": "นั่งยอง มือซ้ายจับต้น มือขวาตัด แล้วเก็บลงย่าม",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 337,
+   "fps": 60,
+   "seconds": 5.6,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "root",
+     "start_cm": [
+      33.0,
+      5.0,
+      0.0
+     ],
+     "moves": false
+    },
+    {
+     "name": "herb",
+     "start_cm": [
+      33.0,
+      5.0,
+      17.0
+     ],
+     "moves": true
+    },
+    {
+     "name": "knife",
+     "start_cm": [
+      28.0,
+      -20.0,
+      24.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [
+    0.6167,
+    5.0
+   ],
+   "foot_plants_r_s": [
+    0.35,
+    5.2833
+   ],
+   "starts_from": "A_FF_F_Idle_Neutral",
+   "ends_in": "A_FF_F_Idle_Neutral",
+   "measured": {
+    "weight_on_left_pct": [
+     0,
+     100
+    ],
+    "hand_height_cm": 79.0,
+    "hips_drop_cm": 64.3,
+    "pelvis_tilt_range_deg": 2.5,
+    "chest_lean_range_deg": 62.0,
+    "chest_turn_range_deg": 1.4,
+    "head_nod_range_deg": 28.7,
+    "head_turn_range_deg": 19.1
+   },
+   "foot_slide_cm": 0.1,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0003,
+   "wrist_bend_deg": 45.3,
+   "forearm_twist_deg": 52.0,
+   "elbow_flex_deg": 105,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 1.05,
+   "hand_to_object_turn_deg": 0.8,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 9.8,
+   "balance_out_cm": 8.3,
+   "max_bone_step_deg": 10.0,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.0,
+   "closest_other_clip": "A_FF_Env_Chest_Open",
+   "closest_pose_cm": 19.25,
+   "closest_earlier_clip": "A_FF_Emo_Kneel_Respect",
+   "closest_earlier_pose_cm": 22.84,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Drink_Flask",
+   "file": "FBX/Animations/A_FF_Env_Drink_Flask.fbx",
+   "category": "Environmental Interaction",
+   "theme": "use",
+   "action": "Drink_Flask",
+   "personality": "Relaxed",
+   "performer": "M",
+   "label_th": "ดื่มจากขวด",
+   "design_note_th": "ปลดขวดจากเอว เปิดจุก เงยดื่ม แล้วเก็บที่เดิม",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 337,
+   "fps": 60,
+   "seconds": 5.6,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "flask",
+     "start_cm": [
+      9.0,
+      -23.0,
+      95.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": "A_FF_M_Idle_Neutral",
+   "ends_in": "A_FF_M_Idle_Neutral",
+   "measured": {
+    "weight_on_left_pct": [
+     46,
+     50
+    ],
+    "hand_height_cm": 176.0,
+    "hips_drop_cm": 1.0,
+    "pelvis_tilt_range_deg": 0.1,
+    "chest_lean_range_deg": 12.9,
+    "chest_turn_range_deg": 0.4,
+    "head_nod_range_deg": 52.1,
+    "head_turn_range_deg": 17.6
+   },
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 38.2,
+   "forearm_twist_deg": 60.0,
+   "elbow_flex_deg": 125,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.6,
+   "hand_to_object_turn_deg": 0.6,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 0.0,
+   "max_bone_step_deg": 20.2,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.0,
+   "closest_other_clip": "A_FF_F_Emote_Laugh",
+   "closest_pose_cm": 12.17,
+   "closest_earlier_clip": "A_FF_F_Emote_Laugh",
+   "closest_earlier_pose_cm": 12.17,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Read_Map_Loop",
+   "file": "FBX/Animations/A_FF_Env_Read_Map_Loop.fbx",
+   "category": "Environmental Interaction",
+   "theme": "use",
+   "action": "Read_Map_Loop",
+   "personality": "Relaxed",
+   "performer": "F",
+   "label_th": "อ่านแผนที่",
+   "design_note_th": "ไล่สายตาบนแผนที่ แล้วเงยเทียบกับทางข้างหน้า",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 433,
+   "fps": 60,
+   "seconds": 7.2,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "sheet",
+     "start_cm": [
+      35.0,
+      0.0,
+      120.0
+     ],
+     "moves": true
+    }
+   ],
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "measured": {
+    "weight_on_left_pct": [
+     37,
+     53
+    ],
+    "hand_height_cm": 122.0,
+    "hips_drop_cm": 1.1,
+    "pelvis_tilt_range_deg": 5.5,
+    "chest_lean_range_deg": 9.6,
+    "chest_turn_range_deg": 6.5,
+    "head_nod_range_deg": 31.5,
+    "head_turn_range_deg": 32.4
+   },
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.0,
+   "roundtrip_error_cm": 0.0002,
+   "wrist_bend_deg": 24.0,
+   "forearm_twist_deg": 47.0,
+   "elbow_flex_deg": 110,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 0.0,
+   "hand_to_object_turn_deg": 0.0,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 0.0,
+   "max_bone_step_deg": 1.1,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "closest_other_clip": "A_FF_Emo_Talk_Calm",
+   "closest_pose_cm": 8.92,
+   "closest_earlier_clip": "A_FF_Emo_Talk_Calm",
+   "closest_earlier_pose_cm": 8.92,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Env_Fire_Drill_Loop",
+   "file": "FBX/Animations/A_FF_Env_Fire_Drill_Loop.fbx",
+   "category": "Environmental Interaction",
+   "theme": "use",
+   "action": "Fire_Drill_Loop",
+   "personality": "Disciplined",
+   "performer": "M",
+   "label_th": "ปั่นไม้จุดไฟ",
+   "design_note_th": "ปั่นไม้ไล่ลงพร้อมกดน้ำหนัก แล้วเลื่อนมือกลับขึ้น",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 163,
+   "fps": 60,
+   "seconds": 2.7,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "guide_objects_not_in_fbx": [
+    {
+     "name": "spindle",
+     "start_cm": [
+      40.0,
+      0.0,
+      0.0
+     ],
+     "moves": true
+    },
+    {
+     "name": "board",
+     "start_cm": [
+      40.0,
+      0.0,
+      1.0
+     ],
+     "moves": false
+    }
+   ],
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "measured": {
+    "weight_on_left_pct": [
+     68,
+     73
+    ],
+    "hand_height_cm": 54.0,
+    "hips_drop_cm": 53.1,
+    "pelvis_tilt_range_deg": 0.1,
+    "chest_lean_range_deg": 15.2,
+    "chest_turn_range_deg": 0.4,
+    "head_nod_range_deg": 6.3,
+    "head_turn_range_deg": 0.7
+   },
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "body_under_ground_cm": 0.1,
+   "roundtrip_error_cm": 0.0001,
+   "wrist_bend_deg": 63.1,
+   "forearm_twist_deg": 47.0,
+   "elbow_flex_deg": 114,
+   "hand_in_body_cm": 0,
+   "arm_overreach_cm": 0,
+   "hand_to_object_error_cm": 1.91,
+   "hand_to_object_turn_deg": 12.0,
+   "body_in_object_cm": 0,
+   "lean_added_cm": 0.0,
+   "balance_out_cm": 9.4,
+   "max_bone_step_deg": 3.9,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "closest_other_clip": "A_FF_Env_Lockpick_Loop",
+   "closest_pose_cm": 24.06,
+   "closest_earlier_clip": "A_FF_Crouch_Idle",
+   "closest_earlier_pose_cm": 26.23,
+   "is_copy": false,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  }
+ ]
+}
