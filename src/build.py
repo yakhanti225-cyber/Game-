@@ -19,6 +19,7 @@ import mat_b7 as G7
 import mat_b8 as G8
 import mat_b9 as G9
 import mat_b10 as G10
+import mat_b11 as G11
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -320,13 +321,45 @@ M = [
  ("HAR18", G10.hair_down, "ขนอ่อนนกฟู", "Hair and Fur", ['healer'], 2048, 200, 8, "UV"),
  ("HAR19", G10.hair_quills, "ขนเม่นหนามปล้อง", "Hair and Fur", ['rogue'], 4096, 250, 10, "UV"),
  ("HAR20", G10.hair_cornrows, "ผมถักติดหนังศีรษะ สวมปลอกทอง", "Hair and Fur", [], 4096, 160, 5, "UV"),
+ # ---- batch 11 (index >= 286)
+ ("LEA18", G11.leather_studded, "หนังตอกหมุดโดมและพีระมิด", "Leather", ['rogue', 'fist'], 4096, 250, 6, "UV"),
+ ("LEA19", G11.leather_crocodile, "หนังจระเข้ท้องเกล็ดเหลี่ยม", "Leather", ['knight', 'fist'], 4096, 300, 3, "UV"),
+ ("LEA20", G11.leather_python, "หนังงูหลามเกล็ดข้าวหลามตัด", "Leather", ['rogue'], 4096, 300, 1.2, "UV"),
+ ("LEA21", G11.leather_elephant, "หนังสัตว์ศึกย่นหนา", "Leather", ['tank'], 4096, 400, 6, "UV"),
+ ("LEA22", G11.leather_shearling, "หนังกลับบุขนแกะ", "Leather", ['archer'], 4096, 500, 12, "UV"),
+ ("LEA23", G11.leather_branded, "หนังประทับตราเหล็กร้อน", "Leather", ['tank'], 4096, 500, 1.2, "UV"),
+ ("LEA24", G11.leather_quilted, "หนังบุนวมลายเพชร", "Leather", ['sword', 'rogue'], 4096, 250, 7, "UV"),
+ ("LEA25", G11.leather_waxed_pullup, "หนังเคลือบขี้ผึ้งรอยพับซีด", "Leather", ['archer', 'rogue'], 4096, 300, 1, "UV"),
+ ("LEA26", G11.leather_molded_leaves, "หนังขึ้นรูปลายใบโอ๊ก", "Leather", ['archer'], 4096, 300, 4, "UV"),
+ ("LEA27", G11.leather_point_scales, "เกราะเกล็ดหนังปลายแหลม", "Leather", ['archer', 'rogue'], 4096, 300, 6, "UV"),
+ ("LEA28", G11.leather_ring_sewn, "หนังเย็บห่วงเหล็ก", "Leather", ['sword'], 4096, 250, 5, "UV"),
+ ("LEA29", G11.leather_salmon, "หนังปลาแซลมอน", "Leather", [], 2048, 150, 0.8, "UV"),
+ ("LEA30", G11.leather_clawed, "หนังโดนกรงเล็บฉีกและเย็บซ่อม", "Leather", ['archer', 'tank'], 4096, 350, 3, "UV"),
+ ("LEA31", G11.leather_wing, "พังผืดปีกมังกร", "Leather", ['marcher'], 4096, 500, 4, "UV"),
+ ("LEA32", G11.leather_banded, "เกราะแถบหนังซ้อนตอกหมุด", "Leather", ['sword', 'fist'], 4096, 350, 10, "UV"),
+ ("LEA33", G11.leather_moldy, "หนังเก่าขึ้นราในสุสาน", "Leather", [], 2048, 300, 2, "UV"),
+ ("LEA34", G11.leather_cowhide, "หนังวัวติดขนลายด่าง", "Leather", ['tank'], 2048, 500, 4, "UV"),
+ ("LEA35", G11.leather_gathered, "หนังนิ่มรูดจีบร้อยเชือก", "Leather", ['mage', 'healer'], 2048, 250, 6, "UV"),
+ ("MAG13", G11.magic_holy_script, "หินศักดิ์สิทธิ์จารึกทองเรืองแสง", "Magical Materials", ['healer'], 4096, 600, 2, "UV"),
+ ("MAG14", G11.magic_lightning_glass, "แก้วสายฟ้าฟาด", "Magical Materials", ['mage', 'spellblade'], 4096, 300, 2, "UV"),
+ ("MAG15", G11.magic_blood_sigil, "ตราพิธีโลหิต", "Magical Materials", ['mage'], 4096, 800, 5, "UV"),
+ ("MAG16", G11.magic_alchemic_ooze, "เมือกพิษเล่นแร่แปรธาตุ", "Magical Materials", ['chef', 'rogue'], 4096, 300, 12, "UV"),
+ ("MAG17", G11.magic_opal, "โอปอลเล่นไฟ", "Magical Materials", ['mage', 'spellblade'], 4096, 80, 0.6, "UV"),
+ ("MAG18", G11.magic_phoenix, "ขนฟีนิกซ์คุกรุ่น", "Magical Materials", ['marcher', 'mage'], 4096, 350, 5, "UV"),
+ ("MAG19", G11.magic_void_eyes, "ผิวอสูรหลายตา", "Magical Materials", [], 4096, 400, 12, "UV"),
+ ("MAG20", G11.magic_clockwork, "กลไกเฟืองเวท", "Magical Materials", ['spellblade'], 4096, 300, 14, "UV"),
+ ("MAG21", G11.magic_spirit_water, "น้ำพุจันทราวงแหวนรูน", "Magical Materials", ['healer'], 4096, 1200, 6, "UV"),
+ ("MAG22", G11.magic_glow_gills, "ครีบเห็ดเรืองแสง", "Magical Materials", [], 4096, 400, 15, "UV"),
+ ("MAG23", G11.magic_fate_web, "ใยชะตาหยดน้ำค้าง", "Magical Materials", ['mage', 'rogue'], 4096, 400, 3, "UV"),
+ ("MAG24", G11.magic_ley_maze, "หินโกเลมร่องเส้นพลัง", "Magical Materials", ['tank'], 4096, 800, 12, "UV"),
+ ("MAG25", G11.magic_shadow_flame, "เปลวไฟเงาดำม่วง", "Magical Materials", ['rogue', 'spellblade'], 4096, 500, 6, "UV"),
 ]
 
 
 def batch_of(idx):
     if idx < 180:
         return idx // 30 + 1
-    starts = {7: 180, 8: 203, 9: 233, 10: 260}            # later batches vary in size
+    starts = {7: 180, 8: 203, 9: 233, 10: 260, 11: 286}            # later batches vary in size
     return max(b for b, s in starts.items() if idx >= s)
 
 
@@ -389,7 +422,7 @@ def cache_key(idx, res):
                 names |= set(k.co_names)
                 codes += [x for x in k.co_consts if inspect.iscode(x)]
             space = f.__globals__
-        for n in names - {"batch_of"}:                       # its result is hashed below, not its code
+        for n in names - {"batch_of", "__name__", "__file__"}:                       # its result is hashed below, not its code
             g = space.get(n)
             if (inspect.isfunction(g) or inspect.isclass(g)) and str(getattr(sys.modules.get(g.__module__), "__file__", "")).startswith(os.path.dirname(os.path.abspath(__file__))):
                 todo.append(g)
@@ -536,7 +569,7 @@ def main():
     # positive control: a recoloured + shifted copy must be caught
     control = similarity(spec[0], spectrum(np.roll(t * .7, (17, 41), (0, 1)) / .7 for t in res[0][1]))
     manifest = dict(
-        project="Frostfall", batch="01-10", materials=len(entries), goal=375,
+        project="Frostfall", batch="01-11", materials=len(entries), goal=375,
         tools="Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
         packing="ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). "
                 "Height: 16-bit, also use for displacement.",

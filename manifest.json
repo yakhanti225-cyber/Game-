@@ -1,7 +1,7 @@
 {
  "project": "Frostfall",
- "batch": "01-10",
- "materials": 286,
+ "batch": "01-11",
+ "materials": 317,
  "goal": 375,
  "tools": "Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
  "packing": "ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). Height: 16-bit, also use for displacement.",
@@ -57,6 +57,10 @@
    [
     "WPN02",
     "WPN13"
+   ],
+   [
+    "MET35",
+    "LEA24"
    ],
    [
     "WPN08",
@@ -139,6 +143,10 @@
     "WPN19"
    ],
    [
+    "STN03",
+    "LEA32"
+   ],
+   [
     "MET10",
     "WPN16"
    ],
@@ -188,6 +196,10 @@
    ],
    [
     "WPN19",
+    "LEA29"
+   ],
+   [
+    "WPN19",
     "WPN20"
    ],
    [
@@ -209,6 +221,10 @@
    [
     "WPN39",
     "WPN44"
+   ],
+   [
+    "FAB41",
+    "LEA18"
    ]
   ],
   "positive_control_recolour_shift": 1.0
@@ -1777,8 +1793,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MET22",
-     "similarity": 0.493
+     "id": "LEA32",
+     "similarity": 0.711
     }
    },
    "art_review": "pending",
@@ -3377,8 +3393,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "STN10",
-     "similarity": 0.404
+     "id": "LEA32",
+     "similarity": 0.407
     }
    },
    "art_review": "pending",
@@ -3714,8 +3730,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "STN18",
-     "similarity": 0.323
+     "id": "LEA19",
+     "similarity": 0.387
     }
    },
    "art_review": "pending",
@@ -3907,8 +3923,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "FAB39",
-     "similarity": 0.134
+     "id": "LEA34",
+     "similarity": 0.151
     }
    },
    "art_review": "pending",
@@ -5953,8 +5969,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "GRD14",
-     "similarity": 0.14
+     "id": "MAG14",
+     "similarity": 0.16
     }
    },
    "art_review": "pending",
@@ -7029,8 +7045,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "MET44",
-     "similarity": 0.415
+     "id": "LEA28",
+     "similarity": 0.479
     }
    },
    "art_review": "pending",
@@ -9505,8 +9521,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MAG04",
-     "similarity": 0.215
+     "id": "MAG16",
+     "similarity": 0.247
     }
    },
    "art_review": "pending",
@@ -9693,8 +9709,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "GRD12",
-     "similarity": 0.291
+     "id": "LEA34",
+     "similarity": 0.294
     }
    },
    "art_review": "pending",
@@ -10413,8 +10429,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "WOD10",
-     "similarity": 0.219
+     "id": "LEA34",
+     "similarity": 0.234
     }
    },
    "art_review": "pending",
@@ -11002,8 +11018,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "STN03",
-     "similarity": 0.493
+     "id": "LEA32",
+     "similarity": 0.572
     }
    },
    "art_review": "pending",
@@ -13392,8 +13408,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MET22",
-     "similarity": 0.368
+     "id": "LEA32",
+     "similarity": 0.376
     }
    },
    "art_review": "pending",
@@ -14450,8 +14466,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "STN05",
-     "similarity": 0.276
+     "id": "LEA19",
+     "similarity": 0.362
     }
    },
    "art_review": "pending",
@@ -15532,8 +15548,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "LEA14",
-     "similarity": 0.281
+     "id": "LEA24",
+     "similarity": 0.848
     }
    },
    "art_review": "pending",
@@ -15665,8 +15681,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "FAB49",
-     "similarity": 0.441
+     "id": "LEA31",
+     "similarity": 0.442
     }
    },
    "art_review": "pending",
@@ -15999,8 +16015,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "MET13",
-     "similarity": 0.461
+     "id": "LEA31",
+     "similarity": 0.549
     }
    },
    "art_review": "pending",
@@ -17507,8 +17523,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "FAB08",
-     "similarity": 0.218
+     "id": "LEA34",
+     "similarity": 0.238
     }
    },
    "art_review": "pending",
@@ -18122,8 +18138,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "GRD15",
-     "similarity": 0.276
+     "id": "LEA34",
+     "similarity": 0.298
     }
    },
    "art_review": "pending",
@@ -18471,8 +18487,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MAG08",
-     "similarity": 0.144
+     "id": "MAG14",
+     "similarity": 0.158
     }
    },
    "art_review": "pending",
@@ -18538,8 +18554,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MET28",
-     "similarity": 0.277
+     "id": "LEA34",
+     "similarity": 0.3
     }
    },
    "art_review": "pending",
@@ -19331,8 +19347,2152 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "MET40",
-     "similarity": 0.353
+     "id": "LEA31",
+     "similarity": 0.371
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA18",
+   "batch": 11,
+   "name_th": "หนังตอกหมุดโดมและพีระมิด",
+   "category": "Leather",
+   "classes": [
+    "rogue",
+    "fist"
+   ],
+   "generator": "mat_b11.leather_studded",
+   "seed": 4386,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 250,
+   "relief_mm": 6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA18/T_FF_LEA18_BaseColor.png",
+     "bytes": 1060079,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA18/T_FF_LEA18_Height.png",
+     "bytes": 1694422,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA18/T_FF_LEA18_Normal_DX.png",
+     "bytes": 2209387,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA18/T_FF_LEA18_ORM.png",
+     "bytes": 990183,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA18/T_FF_LEA18_Mask.png",
+     "bytes": 975260,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 819091,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.66,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     35,
+     60,
+     87
+    ],
+    "albedo_dielectric_in_range": true,
+    "albedo_metal_p2_p50_p98": [
+     149,
+     170,
+     185
+    ],
+    "albedo_metal_in_range": true,
+    "nearest_structure": {
+     "id": "FAB41",
+     "similarity": 0.609
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA19",
+   "batch": 11,
+   "name_th": "หนังจระเข้ท้องเกล็ดเหลี่ยม",
+   "category": "Leather",
+   "classes": [
+    "knight",
+    "fist"
+   ],
+   "generator": "mat_b11.leather_crocodile",
+   "seed": 4387,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 300,
+   "relief_mm": 3,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA19/T_FF_LEA19_BaseColor.png",
+     "bytes": 609965,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA19/T_FF_LEA19_Height.png",
+     "bytes": 1529127,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA19/T_FF_LEA19_Normal_DX.png",
+     "bytes": 967206,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA19/T_FF_LEA19_ORM.png",
+     "bytes": 518019,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA19/T_FF_LEA19_Mask.png",
+     "bytes": 865146,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 431454,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.85,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     24,
+     52,
+     78
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN05",
+     "similarity": 0.387
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA20",
+   "batch": 11,
+   "name_th": "หนังงูหลามเกล็ดข้าวหลามตัด",
+   "category": "Leather",
+   "classes": [
+    "rogue"
+   ],
+   "generator": "mat_b11.leather_python",
+   "seed": 4388,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 300,
+   "relief_mm": 1.2,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA20/T_FF_LEA20_BaseColor.png",
+     "bytes": 1066396,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA20/T_FF_LEA20_Height.png",
+     "bytes": 798326,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA20/T_FF_LEA20_Normal_DX.png",
+     "bytes": 738440,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA20/T_FF_LEA20_ORM.png",
+     "bytes": 461252,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA20/T_FF_LEA20_Mask.png",
+     "bytes": 665102,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1089063,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.98,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     20,
+     122,
+     211
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN18",
+     "similarity": 0.361
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA21",
+   "batch": 11,
+   "name_th": "หนังสัตว์ศึกย่นหนา",
+   "category": "Leather",
+   "classes": [
+    "tank"
+   ],
+   "generator": "mat_b11.leather_elephant",
+   "seed": 4389,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 400,
+   "relief_mm": 6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA21/T_FF_LEA21_BaseColor.png",
+     "bytes": 1094807,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA21/T_FF_LEA21_Height.png",
+     "bytes": 1756978,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA21/T_FF_LEA21_Normal_DX.png",
+     "bytes": 1920023,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA21/T_FF_LEA21_ORM.png",
+     "bytes": 999260,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA21/T_FF_LEA21_Mask.png",
+     "bytes": 1268031,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 716537,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.99,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     62,
+     102,
+     129
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MAG19",
+     "similarity": 0.157
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA22",
+   "batch": 11,
+   "name_th": "หนังกลับบุขนแกะ",
+   "category": "Leather",
+   "classes": [
+    "archer"
+   ],
+   "generator": "mat_b11.leather_shearling",
+   "seed": 4390,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 500,
+   "relief_mm": 12,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA22/T_FF_LEA22_BaseColor.png",
+     "bytes": 1160447,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA22/T_FF_LEA22_Height.png",
+     "bytes": 1137132,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA22/T_FF_LEA22_Normal_DX.png",
+     "bytes": 1597144,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA22/T_FF_LEA22_ORM.png",
+     "bytes": 522077,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA22/T_FF_LEA22_Mask.png",
+     "bytes": 742270,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/LEA22/T_FF_LEA22_Subsurface.png",
+     "bytes": 24946,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 662072,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 1.07,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     76,
+     98,
+     208
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN11",
+     "similarity": 0.375
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA23",
+   "batch": 11,
+   "name_th": "หนังประทับตราเหล็กร้อน",
+   "category": "Leather",
+   "classes": [
+    "tank"
+   ],
+   "generator": "mat_b11.leather_branded",
+   "seed": 4391,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 500,
+   "relief_mm": 1.2,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA23/T_FF_LEA23_BaseColor.png",
+     "bytes": 1251659,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA23/T_FF_LEA23_Height.png",
+     "bytes": 1353592,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA23/T_FF_LEA23_Normal_DX.png",
+     "bytes": 900606,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA23/T_FF_LEA23_ORM.png",
+     "bytes": 306293,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA23/T_FF_LEA23_Mask.png",
+     "bytes": 863821,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 471971,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.94,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     29,
+     147,
+     168
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN13",
+     "similarity": 0.309
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA24",
+   "batch": 11,
+   "name_th": "หนังบุนวมลายเพชร",
+   "category": "Leather",
+   "classes": [
+    "sword",
+    "rogue"
+   ],
+   "generator": "mat_b11.leather_quilted",
+   "seed": 4392,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 250,
+   "relief_mm": 7,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA24/T_FF_LEA24_BaseColor.png",
+     "bytes": 1075802,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA24/T_FF_LEA24_Height.png",
+     "bytes": 1702903,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA24/T_FF_LEA24_Normal_DX.png",
+     "bytes": 2213919,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA24/T_FF_LEA24_ORM.png",
+     "bytes": 1122056,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA24/T_FF_LEA24_Mask.png",
+     "bytes": 1210859,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 750950,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.78,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     31,
+     53,
+     170
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET35",
+     "similarity": 0.848
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA25",
+   "batch": 11,
+   "name_th": "หนังเคลือบขี้ผึ้งรอยพับซีด",
+   "category": "Leather",
+   "classes": [
+    "archer",
+    "rogue"
+   ],
+   "generator": "mat_b11.leather_waxed_pullup",
+   "seed": 4393,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 300,
+   "relief_mm": 1,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA25/T_FF_LEA25_BaseColor.png",
+     "bytes": 1053408,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA25/T_FF_LEA25_Height.png",
+     "bytes": 1566937,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA25/T_FF_LEA25_Normal_DX.png",
+     "bytes": 1049008,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA25/T_FF_LEA25_ORM.png",
+     "bytes": 580577,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA25/T_FF_LEA25_Mask.png",
+     "bytes": 1318345,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 526616,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.91,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     54,
+     71,
+     100
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD10",
+     "similarity": 0.209
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA26",
+   "batch": 11,
+   "name_th": "หนังขึ้นรูปลายใบโอ๊ก",
+   "category": "Leather",
+   "classes": [
+    "archer"
+   ],
+   "generator": "mat_b11.leather_molded_leaves",
+   "seed": 4394,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 300,
+   "relief_mm": 4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA26/T_FF_LEA26_BaseColor.png",
+     "bytes": 981307,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA26/T_FF_LEA26_Height.png",
+     "bytes": 1515598,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA26/T_FF_LEA26_Normal_DX.png",
+     "bytes": 1547167,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA26/T_FF_LEA26_ORM.png",
+     "bytes": 461942,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA26/T_FF_LEA26_Mask.png",
+     "bytes": 687943,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 648840,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.6,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     37,
+     54,
+     107
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB21",
+     "similarity": 0.366
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA27",
+   "batch": 11,
+   "name_th": "เกราะเกล็ดหนังปลายแหลม",
+   "category": "Leather",
+   "classes": [
+    "archer",
+    "rogue"
+   ],
+   "generator": "mat_b11.leather_point_scales",
+   "seed": 4395,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 300,
+   "relief_mm": 6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA27/T_FF_LEA27_BaseColor.png",
+     "bytes": 1039422,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA27/T_FF_LEA27_Height.png",
+     "bytes": 1584186,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA27/T_FF_LEA27_Normal_DX.png",
+     "bytes": 1656140,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA27/T_FF_LEA27_ORM.png",
+     "bytes": 951005,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA27/T_FF_LEA27_Mask.png",
+     "bytes": 763483,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 605271,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.56,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     45,
+     70,
+     108
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "LEA19",
+     "similarity": 0.245
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA28",
+   "batch": 11,
+   "name_th": "หนังเย็บห่วงเหล็ก",
+   "category": "Leather",
+   "classes": [
+    "sword"
+   ],
+   "generator": "mat_b11.leather_ring_sewn",
+   "seed": 4396,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 250,
+   "relief_mm": 5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA28/T_FF_LEA28_BaseColor.png",
+     "bytes": 1155762,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA28/T_FF_LEA28_Height.png",
+     "bytes": 1532791,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA28/T_FF_LEA28_Normal_DX.png",
+     "bytes": 2078769,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA28/T_FF_LEA28_ORM.png",
+     "bytes": 799379,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA28/T_FF_LEA28_Mask.png",
+     "bytes": 958292,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 828783,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.82,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     36,
+     79,
+     152
+    ],
+    "albedo_dielectric_in_range": true,
+    "albedo_metal_p2_p50_p98": [
+     131,
+     144,
+     159
+    ],
+    "albedo_metal_in_range": true,
+    "nearest_structure": {
+     "id": "MET14",
+     "similarity": 0.479
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA29",
+   "batch": 11,
+   "name_th": "หนังปลาแซลมอน",
+   "category": "Leather",
+   "classes": [],
+   "generator": "mat_b11.leather_salmon",
+   "seed": 4397,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 150,
+   "relief_mm": 0.8,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA29/T_FF_LEA29_BaseColor.png",
+     "bytes": 1040388,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA29/T_FF_LEA29_Height.png",
+     "bytes": 1597855,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA29/T_FF_LEA29_Normal_DX.png",
+     "bytes": 881212,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA29/T_FF_LEA29_ORM.png",
+     "bytes": 478201,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA29/T_FF_LEA29_Mask.png",
+     "bytes": 732946,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/LEA29/T_FF_LEA29_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 508410,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 26.67,
+   "checks": {
+    "seam_max_ratio": 0.87,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     39,
+     72,
+     150
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN19",
+     "similarity": 0.634
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA30",
+   "batch": 11,
+   "name_th": "หนังโดนกรงเล็บฉีกและเย็บซ่อม",
+   "category": "Leather",
+   "classes": [
+    "archer",
+    "tank"
+   ],
+   "generator": "mat_b11.leather_clawed",
+   "seed": 4398,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 350,
+   "relief_mm": 3,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA30/T_FF_LEA30_BaseColor.png",
+     "bytes": 1167044,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA30/T_FF_LEA30_Height.png",
+     "bytes": 1449120,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA30/T_FF_LEA30_Normal_DX.png",
+     "bytes": 1622046,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA30/T_FF_LEA30_ORM.png",
+     "bytes": 893957,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA30/T_FF_LEA30_Mask.png",
+     "bytes": 820547,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 605634,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.79,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     49,
+     68,
+     200
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB52",
+     "similarity": 0.33
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA31",
+   "batch": 11,
+   "name_th": "พังผืดปีกมังกร",
+   "category": "Leather",
+   "classes": [
+    "marcher"
+   ],
+   "generator": "mat_b11.leather_wing",
+   "seed": 4399,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 500,
+   "relief_mm": 4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA31/T_FF_LEA31_BaseColor.png",
+     "bytes": 750256,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA31/T_FF_LEA31_Height.png",
+     "bytes": 1479154,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA31/T_FF_LEA31_Normal_DX.png",
+     "bytes": 617271,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA31/T_FF_LEA31_ORM.png",
+     "bytes": 446333,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA31/T_FF_LEA31_Mask.png",
+     "bytes": 674328,
+     "res": 1024
+    },
+    "Opacity": {
+     "file": "textures/LEA31/T_FF_LEA31_Opacity.png",
+     "bytes": 8602,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/LEA31/T_FF_LEA31_Subsurface.png",
+     "bytes": 237130,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 405473,
+   "vram_mib_delivered_est": 7.33,
+   "vram_mib_target_est": 117.33,
+   "checks": {
+    "seam_max_ratio": 0.87,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     44,
+     85,
+     118
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB49",
+     "similarity": 0.549
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA32",
+   "batch": 11,
+   "name_th": "เกราะแถบหนังซ้อนตอกหมุด",
+   "category": "Leather",
+   "classes": [
+    "sword",
+    "fist"
+   ],
+   "generator": "mat_b11.leather_banded",
+   "seed": 4400,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 350,
+   "relief_mm": 10,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA32/T_FF_LEA32_BaseColor.png",
+     "bytes": 450382,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA32/T_FF_LEA32_Height.png",
+     "bytes": 953822,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA32/T_FF_LEA32_Normal_DX.png",
+     "bytes": 795893,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA32/T_FF_LEA32_ORM.png",
+     "bytes": 308089,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA32/T_FF_LEA32_Mask.png",
+     "bytes": 332510,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 399182,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.07,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     30,
+     58,
+     112
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN03",
+     "similarity": 0.711
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA33",
+   "batch": 11,
+   "name_th": "หนังเก่าขึ้นราในสุสาน",
+   "category": "Leather",
+   "classes": [],
+   "generator": "mat_b11.leather_moldy",
+   "seed": 4401,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 300,
+   "relief_mm": 2,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA33/T_FF_LEA33_BaseColor.png",
+     "bytes": 1496454,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA33/T_FF_LEA33_Height.png",
+     "bytes": 1204945,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA33/T_FF_LEA33_Normal_DX.png",
+     "bytes": 1107067,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA33/T_FF_LEA33_ORM.png",
+     "bytes": 310133,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA33/T_FF_LEA33_Mask.png",
+     "bytes": 967691,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 543359,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.83,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     41,
+     74,
+     159
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN27",
+     "similarity": 0.298
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA34",
+   "batch": 11,
+   "name_th": "หนังวัวติดขนลายด่าง",
+   "category": "Leather",
+   "classes": [
+    "tank"
+   ],
+   "generator": "mat_b11.leather_cowhide",
+   "seed": 4402,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 500,
+   "relief_mm": 4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA34/T_FF_LEA34_BaseColor.png",
+     "bytes": 1811489,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA34/T_FF_LEA34_Height.png",
+     "bytes": 1806908,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA34/T_FF_LEA34_Normal_DX.png",
+     "bytes": 2551508,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA34/T_FF_LEA34_ORM.png",
+     "bytes": 1177053,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA34/T_FF_LEA34_Mask.png",
+     "bytes": 1231295,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1057872,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.98,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     18,
+     71,
+     193
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD10",
+     "similarity": 0.4
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA35",
+   "batch": 11,
+   "name_th": "หนังนิ่มรูดจีบร้อยเชือก",
+   "category": "Leather",
+   "classes": [
+    "mage",
+    "healer"
+   ],
+   "generator": "mat_b11.leather_gathered",
+   "seed": 4403,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 250,
+   "relief_mm": 6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA35/T_FF_LEA35_BaseColor.png",
+     "bytes": 946635,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA35/T_FF_LEA35_Height.png",
+     "bytes": 1584263,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA35/T_FF_LEA35_Normal_DX.png",
+     "bytes": 1813485,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA35/T_FF_LEA35_ORM.png",
+     "bytes": 627454,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA35/T_FF_LEA35_Mask.png",
+     "bytes": 795743,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 532434,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 1.03,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     63,
+     132,
+     168
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN19",
+     "similarity": 0.502
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG13",
+   "batch": 11,
+   "name_th": "หินศักดิ์สิทธิ์จารึกทองเรืองแสง",
+   "category": "Magical Materials",
+   "classes": [
+    "healer"
+   ],
+   "generator": "mat_b11.magic_holy_script",
+   "seed": 4404,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 600,
+   "relief_mm": 2,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG13/T_FF_MAG13_BaseColor.png",
+     "bytes": 531775,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG13/T_FF_MAG13_Height.png",
+     "bytes": 873662,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG13/T_FF_MAG13_Normal_DX.png",
+     "bytes": 421283,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG13/T_FF_MAG13_ORM.png",
+     "bytes": 175157,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG13/T_FF_MAG13_Mask.png",
+     "bytes": 407688,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG13/T_FF_MAG13_Emissive.png",
+     "bytes": 492854,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/MAG13/T_FF_MAG13_Subsurface.png",
+     "bytes": 88278,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 703566,
+   "vram_mib_delivered_est": 8.0,
+   "vram_mib_target_est": 128.0,
+   "checks": {
+    "seam_max_ratio": 0.13,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     187,
+     211,
+     221
+    ],
+    "albedo_dielectric_in_range": true,
+    "albedo_metal_p2_p50_p98": [
+     201,
+     201,
+     201
+    ],
+    "albedo_metal_in_range": true,
+    "nearest_structure": {
+     "id": "MET15",
+     "similarity": 0.313
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG14",
+   "batch": 11,
+   "name_th": "แก้วสายฟ้าฟาด",
+   "category": "Magical Materials",
+   "classes": [
+    "mage",
+    "spellblade"
+   ],
+   "generator": "mat_b11.magic_lightning_glass",
+   "seed": 4405,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 300,
+   "relief_mm": 2,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG14/T_FF_MAG14_BaseColor.png",
+     "bytes": 1018859,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG14/T_FF_MAG14_Height.png",
+     "bytes": 966130,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG14/T_FF_MAG14_Normal_DX.png",
+     "bytes": 628388,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG14/T_FF_MAG14_ORM.png",
+     "bytes": 396132,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG14/T_FF_MAG14_Mask.png",
+     "bytes": 776563,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG14/T_FF_MAG14_Emissive.png",
+     "bytes": 861304,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/MAG14/T_FF_MAG14_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 463394,
+   "vram_mib_delivered_est": 8.0,
+   "vram_mib_target_est": 128.0,
+   "checks": {
+    "seam_max_ratio": 0.79,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     52,
+     73,
+     243
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MAG08",
+     "similarity": 0.408
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG15",
+   "batch": 11,
+   "name_th": "ตราพิธีโลหิต",
+   "category": "Magical Materials",
+   "classes": [
+    "mage"
+   ],
+   "generator": "mat_b11.magic_blood_sigil",
+   "seed": 4406,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 800,
+   "relief_mm": 5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG15/T_FF_MAG15_BaseColor.png",
+     "bytes": 957367,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG15/T_FF_MAG15_Height.png",
+     "bytes": 1596481,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG15/T_FF_MAG15_Normal_DX.png",
+     "bytes": 1096447,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG15/T_FF_MAG15_ORM.png",
+     "bytes": 511168,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG15/T_FF_MAG15_Mask.png",
+     "bytes": 967329,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG15/T_FF_MAG15_Emissive.png",
+     "bytes": 259110,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/MAG15/T_FF_MAG15_Subsurface.png",
+     "bytes": 193418,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 738517,
+   "vram_mib_delivered_est": 8.0,
+   "vram_mib_target_est": 128.0,
+   "checks": {
+    "seam_max_ratio": 0.54,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     43,
+     92,
+     120
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN26",
+     "similarity": 0.19
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG16",
+   "batch": 11,
+   "name_th": "เมือกพิษเล่นแร่แปรธาตุ",
+   "category": "Magical Materials",
+   "classes": [
+    "chef",
+    "rogue"
+   ],
+   "generator": "mat_b11.magic_alchemic_ooze",
+   "seed": 4407,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 300,
+   "relief_mm": 12,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG16/T_FF_MAG16_BaseColor.png",
+     "bytes": 957862,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG16/T_FF_MAG16_Height.png",
+     "bytes": 1559502,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG16/T_FF_MAG16_Normal_DX.png",
+     "bytes": 1604230,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG16/T_FF_MAG16_ORM.png",
+     "bytes": 685732,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG16/T_FF_MAG16_Mask.png",
+     "bytes": 954445,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG16/T_FF_MAG16_Emissive.png",
+     "bytes": 573311,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/MAG16/T_FF_MAG16_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 701820,
+   "vram_mib_delivered_est": 8.0,
+   "vram_mib_target_est": 128.0,
+   "checks": {
+    "seam_max_ratio": 0.86,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     58,
+     114,
+     171
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "SKN10",
+     "similarity": 0.267
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG17",
+   "batch": 11,
+   "name_th": "โอปอลเล่นไฟ",
+   "category": "Magical Materials",
+   "classes": [
+    "mage",
+    "spellblade"
+   ],
+   "generator": "mat_b11.magic_opal",
+   "seed": 4408,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 80,
+   "relief_mm": 0.6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG17/T_FF_MAG17_BaseColor.png",
+     "bytes": 1165202,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG17/T_FF_MAG17_Height.png",
+     "bytes": 792937,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG17/T_FF_MAG17_Normal_DX.png",
+     "bytes": 310949,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG17/T_FF_MAG17_ORM.png",
+     "bytes": 224348,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG17/T_FF_MAG17_Mask.png",
+     "bytes": 441589,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG17/T_FF_MAG17_Emissive.png",
+     "bytes": 490093,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/MAG17/T_FF_MAG17_Subsurface.png",
+     "bytes": 116327,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 468203,
+   "vram_mib_delivered_est": 8.0,
+   "vram_mib_target_est": 128.0,
+   "checks": {
+    "seam_max_ratio": 0.75,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     76,
+     195,
+     216
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MAG08",
+     "similarity": 0.408
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG18",
+   "batch": 11,
+   "name_th": "ขนฟีนิกซ์คุกรุ่น",
+   "category": "Magical Materials",
+   "classes": [
+    "marcher",
+    "mage"
+   ],
+   "generator": "mat_b11.magic_phoenix",
+   "seed": 4409,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 350,
+   "relief_mm": 5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG18/T_FF_MAG18_BaseColor.png",
+     "bytes": 1224377,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG18/T_FF_MAG18_Height.png",
+     "bytes": 1621276,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG18/T_FF_MAG18_Normal_DX.png",
+     "bytes": 1094612,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG18/T_FF_MAG18_ORM.png",
+     "bytes": 540802,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG18/T_FF_MAG18_Mask.png",
+     "bytes": 1067831,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG18/T_FF_MAG18_Emissive.png",
+     "bytes": 666789,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 835768,
+   "vram_mib_delivered_est": 7.33,
+   "vram_mib_target_est": 117.33,
+   "checks": {
+    "seam_max_ratio": 0.74,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     18,
+     76,
+     211
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "LEA15",
+     "similarity": 0.181
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG19",
+   "batch": 11,
+   "name_th": "ผิวอสูรหลายตา",
+   "category": "Magical Materials",
+   "classes": [],
+   "generator": "mat_b11.magic_void_eyes",
+   "seed": 4410,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 400,
+   "relief_mm": 12,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG19/T_FF_MAG19_BaseColor.png",
+     "bytes": 1094185,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG19/T_FF_MAG19_Height.png",
+     "bytes": 1659654,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG19/T_FF_MAG19_Normal_DX.png",
+     "bytes": 1689561,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG19/T_FF_MAG19_ORM.png",
+     "bytes": 741862,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG19/T_FF_MAG19_Mask.png",
+     "bytes": 747853,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG19/T_FF_MAG19_Emissive.png",
+     "bytes": 137683,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/MAG19/T_FF_MAG19_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 674713,
+   "vram_mib_delivered_est": 8.0,
+   "vram_mib_target_est": 128.0,
+   "checks": {
+    "seam_max_ratio": 0.98,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     28,
+     69,
+     193
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET01",
+     "similarity": 0.194
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG20",
+   "batch": 11,
+   "name_th": "กลไกเฟืองเวท",
+   "category": "Magical Materials",
+   "classes": [
+    "spellblade"
+   ],
+   "generator": "mat_b11.magic_clockwork",
+   "seed": 4411,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 300,
+   "relief_mm": 14,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG20/T_FF_MAG20_BaseColor.png",
+     "bytes": 759891,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG20/T_FF_MAG20_Height.png",
+     "bytes": 1181896,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG20/T_FF_MAG20_Normal_DX.png",
+     "bytes": 1105965,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG20/T_FF_MAG20_ORM.png",
+     "bytes": 479377,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG20/T_FF_MAG20_Mask.png",
+     "bytes": 480608,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG20/T_FF_MAG20_Emissive.png",
+     "bytes": 162968,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 655488,
+   "vram_mib_delivered_est": 7.33,
+   "vram_mib_target_est": 117.33,
+   "checks": {
+    "seam_max_ratio": 1.09,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     40,
+     57,
+     92
+    ],
+    "albedo_dielectric_in_range": true,
+    "albedo_metal_p2_p50_p98": [
+     89,
+     131,
+     160
+    ],
+    "albedo_metal_in_range": true,
+    "nearest_structure": {
+     "id": "STN07",
+     "similarity": 0.216
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG21",
+   "batch": 11,
+   "name_th": "น้ำพุจันทราวงแหวนรูน",
+   "category": "Magical Materials",
+   "classes": [
+    "healer"
+   ],
+   "generator": "mat_b11.magic_spirit_water",
+   "seed": 4412,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1200,
+   "relief_mm": 6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG21/T_FF_MAG21_BaseColor.png",
+     "bytes": 997455,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG21/T_FF_MAG21_Height.png",
+     "bytes": 1424972,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG21/T_FF_MAG21_Normal_DX.png",
+     "bytes": 458958,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG21/T_FF_MAG21_ORM.png",
+     "bytes": 114536,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG21/T_FF_MAG21_Mask.png",
+     "bytes": 713543,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG21/T_FF_MAG21_Emissive.png",
+     "bytes": 735192,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/MAG21/T_FF_MAG21_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 386018,
+   "vram_mib_delivered_est": 8.0,
+   "vram_mib_target_est": 128.0,
+   "checks": {
+    "seam_max_ratio": 0.73,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     48,
+     103,
+     215
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET04",
+     "similarity": 0.279
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG22",
+   "batch": 11,
+   "name_th": "ครีบเห็ดเรืองแสง",
+   "category": "Magical Materials",
+   "classes": [],
+   "generator": "mat_b11.magic_glow_gills",
+   "seed": 4413,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 400,
+   "relief_mm": 15,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG22/T_FF_MAG22_BaseColor.png",
+     "bytes": 1756597,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG22/T_FF_MAG22_Height.png",
+     "bytes": 1844262,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG22/T_FF_MAG22_Normal_DX.png",
+     "bytes": 2521975,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG22/T_FF_MAG22_ORM.png",
+     "bytes": 818984,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG22/T_FF_MAG22_Mask.png",
+     "bytes": 1126027,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG22/T_FF_MAG22_Emissive.png",
+     "bytes": 1269150,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/MAG22/T_FF_MAG22_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1218403,
+   "vram_mib_delivered_est": 8.0,
+   "vram_mib_target_est": 128.0,
+   "checks": {
+    "seam_max_ratio": 0.48,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     83,
+     166,
+     213
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET20",
+     "similarity": 0.238
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG23",
+   "batch": 11,
+   "name_th": "ใยชะตาหยดน้ำค้าง",
+   "category": "Magical Materials",
+   "classes": [
+    "mage",
+    "rogue"
+   ],
+   "generator": "mat_b11.magic_fate_web",
+   "seed": 4414,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 400,
+   "relief_mm": 3,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG23/T_FF_MAG23_BaseColor.png",
+     "bytes": 1434542,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG23/T_FF_MAG23_Height.png",
+     "bytes": 1718773,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG23/T_FF_MAG23_Normal_DX.png",
+     "bytes": 1850904,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG23/T_FF_MAG23_ORM.png",
+     "bytes": 742433,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG23/T_FF_MAG23_Mask.png",
+     "bytes": 1033801,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG23/T_FF_MAG23_Emissive.png",
+     "bytes": 910884,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/MAG23/T_FF_MAG23_Subsurface.png",
+     "bytes": 16502,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1205549,
+   "vram_mib_delivered_est": 8.0,
+   "vram_mib_target_est": 128.0,
+   "checks": {
+    "seam_max_ratio": 0.54,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     26,
+     40,
+     229
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET39",
+     "similarity": 0.291
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG24",
+   "batch": 11,
+   "name_th": "หินโกเลมร่องเส้นพลัง",
+   "category": "Magical Materials",
+   "classes": [
+    "tank"
+   ],
+   "generator": "mat_b11.magic_ley_maze",
+   "seed": 4415,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 800,
+   "relief_mm": 12,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG24/T_FF_MAG24_BaseColor.png",
+     "bytes": 695688,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG24/T_FF_MAG24_Height.png",
+     "bytes": 1528267,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG24/T_FF_MAG24_Normal_DX.png",
+     "bytes": 1321467,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG24/T_FF_MAG24_ORM.png",
+     "bytes": 292446,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG24/T_FF_MAG24_Mask.png",
+     "bytes": 639450,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG24/T_FF_MAG24_Emissive.png",
+     "bytes": 243902,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 617823,
+   "vram_mib_delivered_est": 7.33,
+   "vram_mib_target_est": 117.33,
+   "checks": {
+    "seam_max_ratio": 0.02,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     71,
+     110,
+     198
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "LEA14",
+     "similarity": 0.295
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG25",
+   "batch": 11,
+   "name_th": "เปลวไฟเงาดำม่วง",
+   "category": "Magical Materials",
+   "classes": [
+    "rogue",
+    "spellblade"
+   ],
+   "generator": "mat_b11.magic_shadow_flame",
+   "seed": 4416,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 500,
+   "relief_mm": 6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG25/T_FF_MAG25_BaseColor.png",
+     "bytes": 836140,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG25/T_FF_MAG25_Height.png",
+     "bytes": 1299671,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG25/T_FF_MAG25_Normal_DX.png",
+     "bytes": 487126,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG25/T_FF_MAG25_ORM.png",
+     "bytes": 144717,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG25/T_FF_MAG25_Mask.png",
+     "bytes": 751608,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG25/T_FF_MAG25_Emissive.png",
+     "bytes": 743745,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 486715,
+   "vram_mib_delivered_est": 7.33,
+   "vram_mib_target_est": 117.33,
+   "checks": {
+    "seam_max_ratio": 0.79,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     25,
+     30,
+     123
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "LEA31",
+     "similarity": 0.28
     }
    },
    "art_review": "pending",
