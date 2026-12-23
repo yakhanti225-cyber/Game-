@@ -337,7 +337,7 @@ def seam_score(a, axis):
     return float(step[0] / (np.percentile(step[1:], 99) + 1e-6))
 
 
-PV = 768
+PV = 640
 ATLAS = ["BaseColor", "Normal", "ORM", "Mask", "Emissive", "Subsurface", "Opacity", "Height"]
 
 
@@ -410,7 +410,7 @@ def one(args):
                 atlas.paste(Image.fromarray(u8(maps[name])).convert("RGB").resize((PV, PV), Image.LANCZOS),
                             ((k % 3) * PV, (k // 3) * PV))
         p = os.path.join(ROOT, "preview", "t", f"{mid}.jpg")
-        atlas.save(p, quality=87, subsampling=0)
+        atlas.save(p, quality=82, subsampling=0, optimize=True)
         pv = os.path.getsize(p)
     checks = {}
     axes = [a for a, ok in ((1, tiling in ("UV", "U")), (0, tiling == "UV")) if ok]

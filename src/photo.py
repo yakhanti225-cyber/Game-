@@ -73,7 +73,7 @@ def main():
             if name in maps:
                 atlas.paste(Image.fromarray(B.u8(maps[name])).convert("RGB").resize((B.PV, B.PV), Image.LANCZOS), ((k % 3) * B.PV, (k // 3) * B.PV))
         ap_path = os.path.join(ROOT, "preview", "t", mid + ".jpg")
-        atlas.save(ap_path, quality=84)
+        atlas.save(ap_path, quality=82, subsampling=0, optimize=True)
         steps = [round(B.seam_score(maps[k], ax), 2) for k in ("BaseColor", "Height") for ax in (0, 1)]
         vram = round(4.5 * 1024 * 1024 * 4 / 3 / 2 ** 20, 2)
         photo.append(dict(

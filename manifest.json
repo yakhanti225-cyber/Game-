@@ -261,7 +261,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 965495,
+   "preview_atlas_bytes": 541770,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -328,7 +328,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1167543,
+   "preview_atlas_bytes": 708703,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -397,7 +397,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1194778,
+   "preview_atlas_bytes": 739937,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -464,7 +464,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1011833,
+   "preview_atlas_bytes": 582809,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -534,7 +534,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 2701324,
+   "preview_atlas_bytes": 1570398,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -605,7 +605,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 2127930,
+   "preview_atlas_bytes": 1281266,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -670,7 +670,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1752238,
+   "preview_atlas_bytes": 1010514,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -736,7 +736,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1427476,
+   "preview_atlas_bytes": 882273,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -800,7 +800,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1863283,
+   "preview_atlas_bytes": 1057027,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -867,7 +867,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1364814,
+   "preview_atlas_bytes": 860797,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -931,7 +931,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1139641,
+   "preview_atlas_bytes": 663472,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -997,7 +997,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1137592,
+   "preview_atlas_bytes": 726403,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -1063,7 +1063,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 778229,
+   "preview_atlas_bytes": 480907,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -1127,7 +1127,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 545523,
+   "preview_atlas_bytes": 281488,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -1198,7 +1198,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1375874,
+   "preview_atlas_bytes": 855231,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -1262,7 +1262,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 375852,
+   "preview_atlas_bytes": 209660,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -1321,7 +1321,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1161215,
+   "preview_atlas_bytes": 726075,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -1385,7 +1385,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 234739,
+   "preview_atlas_bytes": 102961,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -1449,7 +1449,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 777193,
+   "preview_atlas_bytes": 490701,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -1513,7 +1513,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1160000,
+   "preview_atlas_bytes": 683384,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -1578,7 +1578,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 772168,
+   "preview_atlas_bytes": 432233,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -1640,7 +1640,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 735680,
+   "preview_atlas_bytes": 439633,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -1702,7 +1702,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 926784,
+   "preview_atlas_bytes": 576999,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -1764,7 +1764,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 654632,
+   "preview_atlas_bytes": 380322,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -1826,7 +1826,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1441397,
+   "preview_atlas_bytes": 870910,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -1888,7 +1888,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1079128,
+   "preview_atlas_bytes": 685488,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -1955,7 +1955,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1256378,
+   "preview_atlas_bytes": 755717,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -2031,7 +2031,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 731442,
+   "preview_atlas_bytes": 469852,
    "vram_mib_delivered_est": 8.0,
    "vram_mib_target_est": 32.0,
    "checks": {
@@ -2100,7 +2100,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 480076,
+   "preview_atlas_bytes": 273622,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 117.33,
    "checks": {
@@ -2171,7 +2171,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 805751,
+   "preview_atlas_bytes": 507119,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 29.33,
    "checks": {
@@ -2238,7 +2238,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1357631,
+   "preview_atlas_bytes": 877195,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -2305,7 +2305,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1064047,
+   "preview_atlas_bytes": 647805,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -2374,7 +2374,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 940452,
+   "preview_atlas_bytes": 549508,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -2441,7 +2441,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1129797,
+   "preview_atlas_bytes": 720763,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -2506,7 +2506,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1952433,
+   "preview_atlas_bytes": 1134269,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -2572,7 +2572,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1474402,
+   "preview_atlas_bytes": 825125,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -2637,7 +2637,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1747967,
+   "preview_atlas_bytes": 1009199,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -2702,7 +2702,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1091960,
+   "preview_atlas_bytes": 612458,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -2766,7 +2766,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1036731,
+   "preview_atlas_bytes": 580078,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -2831,7 +2831,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 683879,
+   "preview_atlas_bytes": 437980,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -2897,7 +2897,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 713323,
+   "preview_atlas_bytes": 401391,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -2962,7 +2962,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 911259,
+   "preview_atlas_bytes": 550857,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -3027,7 +3027,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 800444,
+   "preview_atlas_bytes": 492412,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -3093,7 +3093,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1110904,
+   "preview_atlas_bytes": 695737,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -3165,7 +3165,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1069038,
+   "preview_atlas_bytes": 660575,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -3229,7 +3229,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 487808,
+   "preview_atlas_bytes": 295341,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -3294,7 +3294,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1515883,
+   "preview_atlas_bytes": 935386,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -3358,7 +3358,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 878378,
+   "preview_atlas_bytes": 527724,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -3430,7 +3430,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1134032,
+   "preview_atlas_bytes": 670223,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -3501,7 +3501,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 705915,
+   "preview_atlas_bytes": 418853,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -3572,7 +3572,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 866173,
+   "preview_atlas_bytes": 551214,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -3639,7 +3639,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 378055,
+   "preview_atlas_bytes": 213251,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -3701,7 +3701,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 764000,
+   "preview_atlas_bytes": 476684,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -3765,7 +3765,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 827788,
+   "preview_atlas_bytes": 518673,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -3832,7 +3832,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 2384310,
+   "preview_atlas_bytes": 1442839,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -3894,7 +3894,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1019055,
+   "preview_atlas_bytes": 592238,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -3956,7 +3956,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 977328,
+   "preview_atlas_bytes": 597229,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -4031,7 +4031,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1353123,
+   "preview_atlas_bytes": 823591,
    "vram_mib_delivered_est": 8.0,
    "vram_mib_target_est": 32.0,
    "checks": {
@@ -4101,7 +4101,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1361055,
+   "preview_atlas_bytes": 830918,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 29.33,
    "checks": {
@@ -4171,7 +4171,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1064329,
+   "preview_atlas_bytes": 593542,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 117.33,
    "checks": {
@@ -4238,7 +4238,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1121073,
+   "preview_atlas_bytes": 665675,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -4305,7 +4305,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1010145,
+   "preview_atlas_bytes": 569142,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -4372,7 +4372,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 2076319,
+   "preview_atlas_bytes": 1260277,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -4437,7 +4437,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1583941,
+   "preview_atlas_bytes": 905880,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -4502,7 +4502,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1856329,
+   "preview_atlas_bytes": 1034130,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -4564,7 +4564,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1691230,
+   "preview_atlas_bytes": 1042745,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -4638,7 +4638,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1542503,
+   "preview_atlas_bytes": 956654,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 117.33,
    "checks": {
@@ -4703,7 +4703,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1816918,
+   "preview_atlas_bytes": 986921,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -4768,7 +4768,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1087685,
+   "preview_atlas_bytes": 583495,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -4833,7 +4833,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1516443,
+   "preview_atlas_bytes": 917413,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -4898,7 +4898,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1003975,
+   "preview_atlas_bytes": 611322,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -4968,7 +4968,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 672906,
+   "preview_atlas_bytes": 410399,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -5034,7 +5034,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1014709,
+   "preview_atlas_bytes": 579434,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -5104,7 +5104,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 541722,
+   "preview_atlas_bytes": 330476,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -5166,7 +5166,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1143725,
+   "preview_atlas_bytes": 703077,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -5231,7 +5231,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 721099,
+   "preview_atlas_bytes": 446047,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -5296,7 +5296,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 600278,
+   "preview_atlas_bytes": 328296,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -5366,7 +5366,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 552063,
+   "preview_atlas_bytes": 333504,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -5431,7 +5431,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 548026,
+   "preview_atlas_bytes": 295649,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -5501,7 +5501,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 648805,
+   "preview_atlas_bytes": 402899,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -5566,7 +5566,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 702252,
+   "preview_atlas_bytes": 404180,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -5630,7 +5630,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 709339,
+   "preview_atlas_bytes": 438315,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -5692,7 +5692,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1342426,
+   "preview_atlas_bytes": 801692,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -5754,7 +5754,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 2159461,
+   "preview_atlas_bytes": 1317135,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -5816,7 +5816,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 817502,
+   "preview_atlas_bytes": 517614,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -5878,7 +5878,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 858090,
+   "preview_atlas_bytes": 524607,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -5940,7 +5940,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 2178301,
+   "preview_atlas_bytes": 1303830,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -6002,7 +6002,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1430422,
+   "preview_atlas_bytes": 876045,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -6073,7 +6073,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 754436,
+   "preview_atlas_bytes": 464542,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 117.33,
    "checks": {
@@ -6148,7 +6148,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 579053,
+   "preview_atlas_bytes": 354726,
    "vram_mib_delivered_est": 8.0,
    "vram_mib_target_est": 32.0,
    "checks": {
@@ -6215,7 +6215,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1218652,
+   "preview_atlas_bytes": 764987,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -6285,7 +6285,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 878650,
+   "preview_atlas_bytes": 532064,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -6352,7 +6352,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1545528,
+   "preview_atlas_bytes": 938281,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -6416,7 +6416,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1055615,
+   "preview_atlas_bytes": 603099,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -6481,7 +6481,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1060434,
+   "preview_atlas_bytes": 577692,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -6551,7 +6551,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1786140,
+   "preview_atlas_bytes": 1106137,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -6616,7 +6616,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1192190,
+   "preview_atlas_bytes": 678203,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -6682,7 +6682,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1916047,
+   "preview_atlas_bytes": 1210103,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -6747,7 +6747,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1542893,
+   "preview_atlas_bytes": 889256,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -6813,7 +6813,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1272240,
+   "preview_atlas_bytes": 753363,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -6881,7 +6881,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 763692,
+   "preview_atlas_bytes": 416065,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -6945,7 +6945,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 462761,
+   "preview_atlas_bytes": 274407,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -7010,7 +7010,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 917583,
+   "preview_atlas_bytes": 563125,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -7086,7 +7086,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 713920,
+   "preview_atlas_bytes": 451678,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -7156,7 +7156,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 691525,
+   "preview_atlas_bytes": 405821,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -7221,7 +7221,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 940847,
+   "preview_atlas_bytes": 570276,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -7286,7 +7286,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 465116,
+   "preview_atlas_bytes": 226551,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -7355,7 +7355,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 568974,
+   "preview_atlas_bytes": 312994,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -7420,7 +7420,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 592122,
+   "preview_atlas_bytes": 366766,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -7488,7 +7488,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 823349,
+   "preview_atlas_bytes": 479511,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -7550,7 +7550,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 797506,
+   "preview_atlas_bytes": 498705,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -7614,7 +7614,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 772320,
+   "preview_atlas_bytes": 456435,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -7676,7 +7676,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 959172,
+   "preview_atlas_bytes": 568618,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -7738,7 +7738,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 656530,
+   "preview_atlas_bytes": 417414,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -7800,7 +7800,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 651093,
+   "preview_atlas_bytes": 405048,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -7862,7 +7862,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 601166,
+   "preview_atlas_bytes": 360359,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -7924,7 +7924,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1761988,
+   "preview_atlas_bytes": 1066661,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -7991,7 +7991,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 571881,
+   "preview_atlas_bytes": 352063,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -8067,7 +8067,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 938985,
+   "preview_atlas_bytes": 567919,
    "vram_mib_delivered_est": 8.0,
    "vram_mib_target_est": 32.0,
    "checks": {
@@ -8137,7 +8137,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1334999,
+   "preview_atlas_bytes": 811224,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 117.33,
    "checks": {
@@ -8207,7 +8207,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1043090,
+   "preview_atlas_bytes": 661737,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -8276,7 +8276,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1296584,
+   "preview_atlas_bytes": 725869,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -8341,7 +8341,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1827906,
+   "preview_atlas_bytes": 1109850,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -8406,7 +8406,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 820439,
+   "preview_atlas_bytes": 510022,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -8471,7 +8471,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1553000,
+   "preview_atlas_bytes": 903516,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -8541,7 +8541,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1231389,
+   "preview_atlas_bytes": 690081,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -8611,7 +8611,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1100390,
+   "preview_atlas_bytes": 701039,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -8675,7 +8675,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1373990,
+   "preview_atlas_bytes": 794490,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -8740,7 +8740,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1082929,
+   "preview_atlas_bytes": 624296,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -8805,7 +8805,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1909394,
+   "preview_atlas_bytes": 1161900,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -8870,7 +8870,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1116719,
+   "preview_atlas_bytes": 647941,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -8935,7 +8935,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1088408,
+   "preview_atlas_bytes": 651316,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -8999,7 +8999,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1100209,
+   "preview_atlas_bytes": 641140,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -9075,7 +9075,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 778499,
+   "preview_atlas_bytes": 467856,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -9145,7 +9145,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1127489,
+   "preview_atlas_bytes": 691399,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -9220,7 +9220,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 493801,
+   "preview_atlas_bytes": 290069,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -9291,7 +9291,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1227888,
+   "preview_atlas_bytes": 710773,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -9356,7 +9356,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1036452,
+   "preview_atlas_bytes": 600738,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -9427,7 +9427,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 603693,
+   "preview_atlas_bytes": 367998,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -9492,7 +9492,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 905061,
+   "preview_atlas_bytes": 557142,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -9554,7 +9554,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 759396,
+   "preview_atlas_bytes": 471464,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -9616,7 +9616,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 645357,
+   "preview_atlas_bytes": 370885,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -9680,7 +9680,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 787110,
+   "preview_atlas_bytes": 487985,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -9742,7 +9742,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 817878,
+   "preview_atlas_bytes": 495419,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -9804,7 +9804,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 951897,
+   "preview_atlas_bytes": 599872,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -9871,7 +9871,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 869709,
+   "preview_atlas_bytes": 553242,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -9933,7 +9933,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 900696,
+   "preview_atlas_bytes": 558276,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -9995,7 +9995,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 629669,
+   "preview_atlas_bytes": 383083,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -10062,7 +10062,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 820175,
+   "preview_atlas_bytes": 492352,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -10129,7 +10129,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 833339,
+   "preview_atlas_bytes": 528118,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 29.33,
    "checks": {
@@ -10199,7 +10199,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 982916,
+   "preview_atlas_bytes": 584470,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -10266,7 +10266,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1099246,
+   "preview_atlas_bytes": 666265,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -10336,7 +10336,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 2098752,
+   "preview_atlas_bytes": 1223709,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -10400,7 +10400,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1906444,
+   "preview_atlas_bytes": 1132054,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -10470,7 +10470,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1204389,
+   "preview_atlas_bytes": 675128,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -10535,7 +10535,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1452177,
+   "preview_atlas_bytes": 832445,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -10600,7 +10600,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1093689,
+   "preview_atlas_bytes": 609607,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -10664,7 +10664,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1172826,
+   "preview_atlas_bytes": 731511,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -10729,7 +10729,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1395336,
+   "preview_atlas_bytes": 788827,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -10794,7 +10794,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1184597,
+   "preview_atlas_bytes": 694175,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -10859,7 +10859,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1279061,
+   "preview_atlas_bytes": 762324,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -10924,7 +10924,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 507931,
+   "preview_atlas_bytes": 295455,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -10989,7 +10989,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1038524,
+   "preview_atlas_bytes": 672683,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -11054,7 +11054,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1005336,
+   "preview_atlas_bytes": 623742,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -11124,7 +11124,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 873631,
+   "preview_atlas_bytes": 522907,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -11188,7 +11188,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 404556,
+   "preview_atlas_bytes": 210246,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -11258,7 +11258,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 442172,
+   "preview_atlas_bytes": 245031,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -11329,7 +11329,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 753030,
+   "preview_atlas_bytes": 447979,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -11394,7 +11394,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 601043,
+   "preview_atlas_bytes": 365293,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -11456,7 +11456,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 591061,
+   "preview_atlas_bytes": 347446,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -11518,7 +11518,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 840831,
+   "preview_atlas_bytes": 528626,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -11585,7 +11585,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 975376,
+   "preview_atlas_bytes": 668372,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 117.33,
    "checks": {
@@ -11647,7 +11647,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 526829,
+   "preview_atlas_bytes": 264508,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -11709,7 +11709,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1529409,
+   "preview_atlas_bytes": 923987,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -11771,7 +11771,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 760547,
+   "preview_atlas_bytes": 475669,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -11838,7 +11838,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1104131,
+   "preview_atlas_bytes": 684759,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 29.33,
    "checks": {
@@ -11900,7 +11900,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1094320,
+   "preview_atlas_bytes": 670681,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -11967,7 +11967,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1341932,
+   "preview_atlas_bytes": 826872,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -12037,7 +12037,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 615754,
+   "preview_atlas_bytes": 386451,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 29.33,
    "checks": {
@@ -12111,7 +12111,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1212896,
+   "preview_atlas_bytes": 764947,
    "vram_mib_delivered_est": 8.0,
    "vram_mib_target_est": 32.0,
    "checks": {
@@ -12181,7 +12181,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1173143,
+   "preview_atlas_bytes": 692569,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 117.33,
    "checks": {
@@ -12261,7 +12261,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 618680,
+   "preview_atlas_bytes": 393315,
    "vram_mib_delivered_est": 8.0,
    "vram_mib_target_est": 32.0,
    "checks": {
@@ -12330,7 +12330,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 719643,
+   "preview_atlas_bytes": 436054,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 117.33,
    "checks": {
@@ -12400,7 +12400,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1088616,
+   "preview_atlas_bytes": 689065,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -12477,7 +12477,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 484398,
+   "preview_atlas_bytes": 280433,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -12541,7 +12541,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1479562,
+   "preview_atlas_bytes": 910938,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -12611,7 +12611,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 832517,
+   "preview_atlas_bytes": 537260,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -12686,7 +12686,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 655691,
+   "preview_atlas_bytes": 424608,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 29.33,
    "checks": {
@@ -12762,7 +12762,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 809433,
+   "preview_atlas_bytes": 499845,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -12826,7 +12826,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 662187,
+   "preview_atlas_bytes": 408972,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -12897,7 +12897,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 640865,
+   "preview_atlas_bytes": 404253,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -12967,7 +12967,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 789835,
+   "preview_atlas_bytes": 468278,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -13043,7 +13043,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 482577,
+   "preview_atlas_bytes": 290815,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -13107,7 +13107,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 908085,
+   "preview_atlas_bytes": 565386,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -13171,7 +13171,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1043555,
+   "preview_atlas_bytes": 636273,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -13242,7 +13242,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1216093,
+   "preview_atlas_bytes": 710409,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -13313,7 +13313,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1354536,
+   "preview_atlas_bytes": 824392,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -13379,7 +13379,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 864087,
+   "preview_atlas_bytes": 545217,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -13443,7 +13443,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1477245,
+   "preview_atlas_bytes": 877363,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -13513,7 +13513,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 818698,
+   "preview_atlas_bytes": 499674,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -13583,7 +13583,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1431261,
+   "preview_atlas_bytes": 894012,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -13649,7 +13649,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 947454,
+   "preview_atlas_bytes": 582814,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -13720,7 +13720,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1623671,
+   "preview_atlas_bytes": 995507,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -13785,7 +13785,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1394112,
+   "preview_atlas_bytes": 834716,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -13850,7 +13850,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1756637,
+   "preview_atlas_bytes": 983687,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -13914,7 +13914,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 2283001,
+   "preview_atlas_bytes": 1373333,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -13978,7 +13978,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1053225,
+   "preview_atlas_bytes": 528923,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -14043,7 +14043,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1518002,
+   "preview_atlas_bytes": 898512,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -14108,7 +14108,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1293941,
+   "preview_atlas_bytes": 754128,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -14179,7 +14179,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1186896,
+   "preview_atlas_bytes": 640768,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -14244,7 +14244,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1034086,
+   "preview_atlas_bytes": 547731,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -14309,7 +14309,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1270271,
+   "preview_atlas_bytes": 726290,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -14373,7 +14373,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 664571,
+   "preview_atlas_bytes": 387220,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -14437,7 +14437,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1406056,
+   "preview_atlas_bytes": 788409,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -14507,7 +14507,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1069953,
+   "preview_atlas_bytes": 676530,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -14577,7 +14577,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1764991,
+   "preview_atlas_bytes": 1126378,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -14642,7 +14642,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 696927,
+   "preview_atlas_bytes": 393921,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -14712,7 +14712,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1407062,
+   "preview_atlas_bytes": 842922,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -14777,7 +14777,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 2441724,
+   "preview_atlas_bytes": 1461327,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -14842,7 +14842,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1150344,
+   "preview_atlas_bytes": 702423,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -14907,7 +14907,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 757692,
+   "preview_atlas_bytes": 478054,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -14973,7 +14973,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 387102,
+   "preview_atlas_bytes": 215303,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -15038,7 +15038,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 553962,
+   "preview_atlas_bytes": 295590,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -15108,7 +15108,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1537399,
+   "preview_atlas_bytes": 974020,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -15179,7 +15179,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 802801,
+   "preview_atlas_bytes": 502177,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -15244,7 +15244,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 943768,
+   "preview_atlas_bytes": 597798,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -15314,7 +15314,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 936852,
+   "preview_atlas_bytes": 529321,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -15384,7 +15384,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1744176,
+   "preview_atlas_bytes": 1168459,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -15454,7 +15454,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 491732,
+   "preview_atlas_bytes": 293531,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -15519,7 +15519,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 790099,
+   "preview_atlas_bytes": 500752,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -15584,7 +15584,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 734947,
+   "preview_atlas_bytes": 436888,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -15652,7 +15652,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 452907,
+   "preview_atlas_bytes": 254860,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -15717,7 +15717,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 531965,
+   "preview_atlas_bytes": 332313,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -15786,7 +15786,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1154412,
+   "preview_atlas_bytes": 685796,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -15851,7 +15851,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1108063,
+   "preview_atlas_bytes": 643691,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -15916,7 +15916,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1414539,
+   "preview_atlas_bytes": 848070,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -15980,7 +15980,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 971311,
+   "preview_atlas_bytes": 527535,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -16055,7 +16055,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1085129,
+   "preview_atlas_bytes": 606329,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -16120,7 +16120,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1476306,
+   "preview_atlas_bytes": 813957,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -16185,7 +16185,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1146706,
+   "preview_atlas_bytes": 673832,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -16255,7 +16255,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 2510240,
+   "preview_atlas_bytes": 1520079,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -16329,7 +16329,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1090764,
+   "preview_atlas_bytes": 622572,
    "vram_mib_delivered_est": 8.0,
    "vram_mib_target_est": 32.0,
    "checks": {
@@ -16399,7 +16399,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1244644,
+   "preview_atlas_bytes": 735033,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -16464,7 +16464,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1411109,
+   "preview_atlas_bytes": 828025,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -16529,7 +16529,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1250379,
+   "preview_atlas_bytes": 732586,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -16594,7 +16594,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 908030,
+   "preview_atlas_bytes": 534097,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -16664,7 +16664,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1432013,
+   "preview_atlas_bytes": 802704,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -16729,7 +16729,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1394223,
+   "preview_atlas_bytes": 854184,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -16794,7 +16794,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1025436,
+   "preview_atlas_bytes": 640093,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -16859,7 +16859,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 904778,
+   "preview_atlas_bytes": 529789,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -16931,7 +16931,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 810726,
+   "preview_atlas_bytes": 475070,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -17002,7 +17002,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1114919,
+   "preview_atlas_bytes": 698366,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -17068,7 +17068,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1072310,
+   "preview_atlas_bytes": 649311,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -17133,7 +17133,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 660604,
+   "preview_atlas_bytes": 419047,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -17203,7 +17203,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1386928,
+   "preview_atlas_bytes": 796986,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 26.67,
    "checks": {
@@ -17274,7 +17274,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 635998,
+   "preview_atlas_bytes": 378333,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 24.0,
    "checks": {
@@ -17343,7 +17343,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 932948,
+   "preview_atlas_bytes": 598773,
    "vram_mib_delivered_est": 6.67,
    "vram_mib_target_est": 106.67,
    "checks": {
@@ -17413,7 +17413,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1115371,
+   "preview_atlas_bytes": 717306,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 96.0,
    "checks": {
@@ -17488,7 +17488,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 921077,
+   "preview_atlas_bytes": 592770,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 29.33,
    "checks": {
@@ -17561,7 +17561,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 937353,
+   "preview_atlas_bytes": 603832,
    "vram_mib_delivered_est": 7.33,
    "vram_mib_target_est": 29.33,
    "checks": {
@@ -17631,7 +17631,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 908808,
+   "preview_atlas_bytes": 856246,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -17689,7 +17689,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 565090,
+   "preview_atlas_bytes": 445978,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -17747,7 +17747,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 756774,
+   "preview_atlas_bytes": 587628,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -17805,7 +17805,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1070731,
+   "preview_atlas_bytes": 951385,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -17863,7 +17863,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 847777,
+   "preview_atlas_bytes": 799425,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -17921,7 +17921,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 819512,
+   "preview_atlas_bytes": 751350,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -17979,7 +17979,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 566000,
+   "preview_atlas_bytes": 550205,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -18037,7 +18037,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 636841,
+   "preview_atlas_bytes": 633982,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -18095,7 +18095,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 732324,
+   "preview_atlas_bytes": 679639,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -18153,7 +18153,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 613575,
+   "preview_atlas_bytes": 560613,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -18211,7 +18211,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1010341,
+   "preview_atlas_bytes": 955342,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -18269,7 +18269,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 948996,
+   "preview_atlas_bytes": 899074,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -18327,7 +18327,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 626129,
+   "preview_atlas_bytes": 554047,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -18385,7 +18385,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 1154220,
+   "preview_atlas_bytes": 1116851,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -18443,7 +18443,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 974862,
+   "preview_atlas_bytes": 915951,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -18501,7 +18501,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 837679,
+   "preview_atlas_bytes": 769843,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -18559,7 +18559,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 805316,
+   "preview_atlas_bytes": 769927,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
@@ -18617,7 +18617,7 @@
      "res": 1024
     }
    },
-   "preview_atlas_bytes": 968141,
+   "preview_atlas_bytes": 930024,
    "vram_mib_delivered_est": 6.0,
    "vram_mib_target_est": 6.0,
    "checks": {
