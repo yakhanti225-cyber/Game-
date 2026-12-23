@@ -13,6 +13,9 @@ import mat_hard as H
 import mat_b2 as B
 import mat_b3 as D
 import mat_b4 as E
+import mat_b5 as G5
+import mat_b6 as G6
+import mat_b7 as G7
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -142,6 +145,92 @@ M = [
  ("GRD12", E.ground_lake_ice, "ทะเลสาบน้ำแข็ง", "Ground and Nature", [], 2048, 3000, 30, "UV"),
  ("MAG09", E.magic_hex_ward, "ม่านเวทป้องกันหกเหลี่ยม", "Magical Materials", ['mage', 'healer', 'tank'], 2048, 600, 4, "UV"),
  ("MAG10", E.magic_star_iron, "เหล็กอุกกาบาต", "Magical Materials", ['spellblade', 'katana'], 4096, 100, 0.6, "UV"),
+ # ---- batch 05 (index >= 120)
+ ("SKN11", G5.skin_orc_hide, "ผิวออร์คตะปุ่มตะป่ำ", "Character Skin", ['tank', 'fist'], 4096, 120, 3, "UV"),
+ ("SKN12", G5.skin_shaved_scalp, "หนังศีรษะโกน", "Character Skin", ['fist'], 4096, 80, 1, "UV"),
+ ("HAR08", G5.hair_fleece, "ขนแกะหยิก", "Hair and Fur", ['healer', 'chef'], 2048, 200, 8, "UV"),
+ ("FAB19", G5.fabric_quilted_satin, "ผ้าแพรเย็บนวม", "Fabric", ['mage', 'healer'], 2048, 300, 8, "UV"),
+ ("FAB20", G5.fabric_sashiko, "ผ้าครามเดินด้ายซาชิโกะ", "Fabric", ['katana', 'chef'], 2048, 240, 1.2, "UV"),
+ ("FAB21", G5.fabric_war_banner, "ธงรบขาดวิ่น", "Fabric", ['knight', 'sword'], 2048, 600, 6, "UV"),
+ ("FAB22", G5.fabric_fish_net, "ตาข่ายเชือกผูกปม", "Fabric", ['rogue', 'chef'], 2048, 350, 6, "UV"),
+ ("FAB23", G5.fabric_knotted_carpet, "พรมทอมือผูกปม", "Fabric", ['mage'], 4096, 800, 6, "UV"),
+ ("FAB24", G5.fabric_smocked, "ผ้าสม็อกจีบรังผึ้ง", "Fabric", ['healer', 'mage'], 2048, 250, 6, "UV"),
+ ("LEA13", G5.leather_shagreen, "หนังปลากระเบน", "Leather", ['katana', 'sword'], 4096, 100, 1.5, "UV"),
+ ("LEA14", G5.leather_basket_stamp, "หนังตอกลายตะกร้า", "Leather", ['archer', 'sword'], 2048, 200, 2.5, "UV"),
+ ("LEA15", G5.leather_pteruges, "แถบหนังห้อยชายเกราะ", "Leather", ['sword', 'tank'], 2048, 500, 10, "UV"),
+ ("MET17", G5.metal_odoshi_lamellar, "เกราะแผ่นเคลือบร้อยไหม", "Metal and Armor", ['katana'], 4096, 450, 10, "UV"),
+ ("MET18", G5.metal_visor_breaths, "หน้าหมวกเหล็กเจาะช่องหายใจ", "Metal and Armor", ['knight', 'tank'], 4096, 200, 5, "UV"),
+ ("MET19", G5.metal_coin_hoard, "กองเหรียญทอง", "Metal and Armor", ['rogue'], 2048, 300, 20, "UV"),
+ ("MET20", G5.metal_portcullis, "ลูกกรงประตูป้อมเหล็กดัด", "Metal and Armor", ['tank'], 2048, 1600, 60, "UV"),
+ ("WPN15", G5.weapon_wootz, "ใบดาบเหล็กลายน้ำวูตซ์", "Weapons", ['sword', 'spellblade'], 4096, 160, 0.6, "U"),
+ ("WPN16", G5.weapon_braided_whip, "ด้ามแส้หนังถักกลม", "Weapons", ['rogue', 'fist'], 4096, 80, 2, "U"),
+ ("WPN17", G5.weapon_bone_inlay_stock, "พานท้ายหน้าไม้ฝังกระดูก", "Weapons", ['archer', 'marcher'], 4096, 200, 1.5, "U"),
+ ("WPN18", G5.weapon_vine_staff, "ไม้เท้าเถาวัลย์พัน", "Weapons", ['mage', 'healer'], 2048, 160, 12, "UV"),
+ ("WOD10", G5.wood_wattle, "ผนังไม้สานพอกดิน", "Wood", [], 2048, 1500, 60, "UV"),
+ ("WOD11", G5.wood_shingles, "หลังคาแผ่นไม้เกล็ด", "Wood", [], 2048, 1500, 40, "UV"),
+ ("WOD12", G5.wood_burl, "ไม้ปุ่มลายตา", "Wood", ['mage'], 2048, 350, 0.6, "UV"),
+ ("STN13", G5.stone_fossil_limestone, "หินปูนมีฟอสซิล", "Stone and Architecture", [], 2048, 800, 12, "UV"),
+ ("STN14", G5.stone_knot_relief, "หินสลักลายห่วงคล้อง", "Stone and Architecture", [], 2048, 1000, 35, "UV"),
+ ("STN15", G5.stone_flowstone, "หินย้อยในถ้ำ", "Stone and Architecture", [], 2048, 2000, 120, "UV"),
+ ("STN16", G5.stone_dry_stack, "กำแพงหินเรียงแห้ง", "Stone and Architecture", [], 2048, 2000, 120, "UV"),
+ ("GRD13", G5.ground_tracks_mud, "โคลนมีรอยเกือกม้า", "Ground and Nature", [], 2048, 2000, 60, "UV"),
+ ("GRD14", G5.ground_fungi_floor, "พื้นป่าเห็ดและมอส", "Ground and Nature", [], 2048, 1000, 60, "UV"),
+ ("GRD15", G5.ground_pahoehoe, "ลาวาเย็นตัวเป็นเกลียวเชือก", "Ground and Nature", [], 2048, 3000, 200, "UV"),
+ # ---- batch 06 (index >= 150)
+ ("SKN13", G6.skin_scarification, "ผิวลายแผลนูนประดับ", "Character Skin", ['tank', 'rogue'], 4096, 120, 2, "UV"),
+ ("SKN14", G6.skin_cold_wet, "ผิวขนลุกเปียกหยดน้ำ", "Character Skin", [], 4096, 70, 1.5, "UV"),
+ ("HAR09", G6.hair_horse_mane, "แผงคอม้า", "Hair and Fur", ['knight', 'marcher'], 4096, 300, 5, "UV"),
+ ("HAR10", G6.hair_boar_bristle, "ขนหมูป่าแข็ง", "Hair and Fur", ['tank'], 2048, 200, 8, "UV"),
+ ("FAB25", G6.fabric_ruffles, "ผ้าชีฟองระบายซ้อนชั้น", "Fabric", ['healer', 'mage'], 2048, 300, 12, "UV"),
+ ("FAB26", G6.fabric_crewel, "ผ้าปักดอกด้วยไหมพรม", "Fabric", ['healer', 'chef'], 4096, 300, 3, "UV"),
+ ("FAB27", G6.fabric_wrap_bandage, "ผ้าพันแผลพันไขว้", "Fabric", ['fist', 'rogue'], 2048, 160, 5, "UV"),
+ ("FAB28", G6.fabric_sequin, "ผ้าเกล็ดเลื่อม", "Fabric", ['mage'], 4096, 150, 3, "UV"),
+ ("FAB29", G6.fabric_frogging, "เสื้อเครื่องแบบกระดุมเชือกถัก", "Fabric", ['knight', 'marcher'], 4096, 450, 8, "UV"),
+ ("LEA16", G6.leather_painted_shield, "หนังหุ้มโล่เขียนสี", "Leather", ['knight', 'sword'], 2048, 600, 3, "UV"),
+ ("LEA17", G6.leather_cutwork, "หนังฉลุลายรองผ้า", "Leather", ['spellblade', 'archer'], 2048, 250, 4, "UV"),
+ ("MET21", G6.metal_sabaton_lames, "แผ่นเกราะซ้อนข้อต่อ", "Metal and Armor", ['knight', 'tank'], 4096, 250, 12, "UV"),
+ ("MET22", G6.metal_plated_mail, "เกราะห่วงเสริมแผ่น", "Metal and Armor", ['sword', 'spellblade'], 4096, 250, 6, "UV"),
+ ("MET23", G6.metal_clockwork, "กลไกเฟือง", "Metal and Armor", ['marcher', 'mage'], 2048, 300, 20, "UV"),
+ ("MET24", G6.metal_inscribed_bronze, "สำริดหล่อจารึก", "Metal and Armor", ['healer'], 2048, 400, 5, "UV"),
+ ("WPN19", G6.weapon_tsuchime_cleaver, "ใบมีดครัวตีรอยค้อน", "Weapons", ['chef'], 4096, 200, 2, "U"),
+ ("WPN20", G6.weapon_flame_blade, "ใบดาบคมคลื่น", "Weapons", ['spellblade', 'sword'], 4096, 400, 8, "U"),
+ ("WPN21", G6.weapon_bow_serving, "สายธนูพันเชือกเคลือบขี้ผึ้ง", "Weapons", ['archer', 'marcher'], 2048, 60, 1.5, "U"),
+ ("WPN22", G6.weapon_flanged_mace, "หัวตะบองครีบเหล็ก", "Weapons", ['tank', 'knight'], 2048, 300, 30, "U"),
+ ("WOD13", G6.wood_deck_nailed, "พื้นกระดานตอกตะปู", "Wood", [], 2048, 1200, 12, "UV"),
+ ("WOD14", G6.wood_worm_rot, "ไม้ผุมอดกิน", "Wood", [], 2048, 400, 10, "UV"),
+ ("STN17", G6.stone_stained_glass, "กระจกสีเข้ากรอบตะกั่ว", "Stone and Architecture", [], 4096, 1200, 8, "UV"),
+ ("STN18", G6.stone_checker_floor, "พื้นหินอ่อนลายตาหมากรุก", "Stone and Architecture", [], 2048, 2400, 8, "UV"),
+ ("STN19", G6.stone_thatch_roof, "หลังคามุงฟาง", "Stone and Architecture", [], 2048, 2000, 80, "UV"),
+ ("GRD16", G6.ground_river_bed, "ท้องน้ำกรวดกลมใต้น้ำ", "Ground and Nature", [], 2048, 1500, 60, "UV"),
+ ("GRD17", G6.ground_ash_bones, "กองเถ้าและกระดูก", "Ground and Nature", [], 2048, 1500, 60, "UV"),
+ ("GRD18", G6.ground_swamp_reeds, "บึงน้ำมีกอกก", "Ground and Nature", [], 2048, 2000, 150, "UV"),
+ ("GRD19", G6.ground_fern_carpet, "พื้นป่าเฟิร์น", "Ground and Nature", [], 2048, 2000, 200, "UV"),
+ ("MAG11", G6.magic_vortex, "วังวนประตูมิติ", "Magical Materials", ['mage', 'spellblade'], 2048, 1500, 100, "atlas"),
+ ("MAG12", G6.magic_geode, "โพรงผลึกอเมทิสต์", "Magical Materials", ['mage'], 2048, 400, 40, "UV"),
+ # ---- batch 07 (index >= 180): weapons
+ ("WPN23", G7.wpn_grimoire, "ปกคัมภีร์เวทประดับอัญมณี", "Weapons", ['mage', 'spellblade'], 4096, 300, 12, "UV"),
+ ("WPN24", G7.wpn_nebula_orb, "ลูกแก้วเวทเนบิวลา", "Weapons", ['mage'], 2048, 150, 1, "UV"),
+ ("WPN25", G7.wpn_rune_staff, "ไม้เท้าสลักรูนเรืองแสง", "Weapons", ['mage'], 4096, 160, 5, "UV"),
+ ("WPN26", G7.wpn_gem_setting, "หัวคทาฝังอัญมณีเรือนทอง", "Weapons", ['mage', 'healer'], 4096, 120, 6, "UV"),
+ ("WPN27", G7.wpn_talisman, "แผ่นยันต์คาถา", "Weapons", ['mage', 'healer', 'spellblade'], 2048, 300, 3, "UV"),
+ ("WPN28", G7.wpn_prayer_bell, "ระฆังมนตร์ตอกลายบัว", "Weapons", ['healer'], 2048, 200, 6, "UV"),
+ ("WPN29", G7.wpn_nacre_mosaic, "คทาประดับมุก", "Weapons", ['healer', 'mage'], 4096, 140, 2, "UV"),
+ ("WPN30", G7.wpn_censer, "กระถางกำยานฉลุ", "Weapons", ['healer'], 2048, 160, 6, "UV"),
+ ("WPN31", G7.wpn_blossom_staff, "ไม้เท้าพฤกษาออกดอก", "Weapons", ['healer', 'mage'], 4096, 200, 10, "UV"),
+ ("WPN32", G7.wpn_cast_iron, "กระทะเหล็กหล่อคร่ำน้ำมัน", "Weapons", ['chef'], 2048, 600, 20, "UV"),
+ ("WPN33", G7.wpn_tenderizer, "หัวค้อนทุบเนื้อฟันพีระมิด", "Weapons", ['chef', 'tank'], 2048, 100, 8, "UV"),
+ ("WPN34", G7.wpn_enamelware, "กระบวยเคลือบอีนาเมลกะเทาะ", "Weapons", ['chef'], 2048, 200, 2, "UV"),
+ ("WPN35", G7.wpn_stabilised_handle, "ด้ามมีดไม้อัดเรซินฝังหมุด", "Weapons", ['chef', 'rogue'], 4096, 100, 0.5, "UV"),
+ ("WPN36", G7.wpn_etched_scales, "ใบกริชกัดลายเกล็ดงู", "Weapons", ['rogue'], 4096, 100, 0.8, "UV"),
+ ("WPN37", G7.wpn_shuriken, "ชุดดาวกระจาย", "Weapons", ['rogue'], 2048, 400, 8, "UV"),
+ ("WPN38", G7.wpn_bandolier, "สายคาดมีดซัด", "Weapons", ['rogue', 'archer'], 4096, 400, 10, "UV"),
+ ("WPN39", G7.wpn_fire_pot, "หม้อดินระเบิดเพลิงหุ้มตาข่าย", "Weapons", ['rogue', 'chef'], 2048, 300, 12, "UV"),
+ ("WPN40", G7.wpn_glass_toothed, "กระบองฟันหินแก้ว", "Weapons", ['rogue', 'fist', 'sword'], 2048, 300, 14, "UV"),
+ ("WPN41", G7.wpn_knuckle_plates, "สนับมือทองเหลืองติดปุ่ม", "Weapons", ['fist'], 4096, 200, 12, "UV"),
+ ("WPN42", G7.wpn_lance_paint, "ด้ามทวนม้าเขียนลายเกลียว", "Weapons", ['knight'], 2048, 400, 3, "UV"),
+ ("WPN43", G7.wpn_wave_inlay, "กระบังดาบเหล็กฝังลายคลื่น", "Weapons", ['katana'], 4096, 100, 1.2, "UV"),
+ ("WPN44", G7.wpn_shield_boss, "โล่ครอบเหล็กกลาง", "Weapons", ['tank', 'knight', 'sword'], 2048, 900, 60, "UV"),
+ ("WPN45", G7.wpn_quiver_nocks, "กระบอกลูกธนูมองจากปาก", "Weapons", ['archer', 'marcher'], 2048, 200, 25, "UV"),
 ]
 
 
@@ -299,7 +388,7 @@ def main():
     # positive control: a recoloured + shifted copy must be caught
     control = similarity(res[0][1], tuple(np.roll(t * .7, (17, 41), (0, 1)) / .7 for t in res[0][1]))
     manifest = dict(
-        project="Frostfall", batch="01-04", materials=len(entries), goal=375,
+        project="Frostfall", batch="01-07", materials=len(entries), goal=375,
         tools="Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
         packing="ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). "
                 "Height: 16-bit, also use for displacement.",
