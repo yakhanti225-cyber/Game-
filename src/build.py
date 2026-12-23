@@ -1,0 +1,234 @@
+#!/usr/bin/env python3
+"""Build Frostfall Batch 01.   python3 build.py [--res 1024] [--only ID,ID] [--out DIR]
+Needs numpy, scipy, Pillow. Deterministic: same code + seed = same textures."""
+import argparse, json, os, sys, zlib, struct
+from concurrent.futures import ProcessPoolExecutor
+import numpy as np
+from PIL import Image
+
+sys.path.insert(0, os.path.dirname(__file__))
+from ffcore import Ctx, F, normal_map, ambient_occlusion, cavity
+import mat_organic as O
+import mat_hard as H
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# classes: fist sword spellblade katana knight rogue mage healer chef archer marcher tank
+# (id, function, Thai name, category, classes, target_res, tile_mm, relief_mm, tiling, dielectric?)
+M = [
+ ("SKN01", O.skin_youth_cheek, "ผิวแก้มวัยหนุ่มสาว รูขุมขนละเอียด", "Character Skin", [], 4096, 40, .25, "UV"),
+ ("SKN02", O.skin_aged_brow, "ผิวหน้าผากสูงวัย ริ้วรอยและกระแดด", "Character Skin", [], 4096, 60, .9, "UV"),
+ ("SKN03", O.skin_fighter_knuckle, "หลังมือนักสู้ ข้อนิ้วด้านและแผลเป็น", "Character Skin", ["fist"], 4096, 90, 1.6, "UV"),
+ ("HAR01", O.hair_card_strands, "Atlas เส้นผม 4 แบบ (Hair Cards)", "Hair and Fur", [], 4096, 300, 1, "atlas"),
+ ("HAR02", O.fur_wolf_pelt, "ขนหมาป่า ขนชั้นในและขนยาว", "Hair and Fur", ["archer", "tank"], 2048, 220, 8, "UV"),
+ ("FAB01", O.fabric_linen_plain, "ผ้าลินินทอมือ ลายขัด", "Fabric", ["chef", "healer", "rogue"], 2048, 90, .9, "UV"),
+ ("FAB02", O.fabric_wool_herringbone, "ผ้าขนสัตว์ลายก้างปลา", "Fabric", ["rogue", "mage"], 2048, 130, 1.6, "UV"),
+ ("FAB03", O.fabric_silk_damask, "ผ้าไหมดามาสก์ ดิ้นทอง", "Fabric", ["mage", "healer", "katana"], 4096, 160, .5, "UV"),
+ ("FAB04", O.fabric_handwrap_gauze, "ผ้าพันมือ คราบเหงื่อและเลือด", "Fabric", ["fist"], 2048, 120, 2.2, "UV"),
+ ("LEA01", O.leather_vegtan_grain, "หนังฟอกฝาดใช้งานจริง", "Leather", ["sword", "archer", "chef", "fist"], 2048, 140, 1.2, "UV"),
+ ("LEA02", O.leather_suede_rogue, "หนังกลับด้าน สีหม่น", "Leather", ["rogue"], 2048, 220, 3, "UV"),
+ ("LEA03", O.leather_tooled_trim, "Trim Sheet หนังตอกลายและเย็บมือ", "Leather", ["sword", "archer", "rogue"], 2048, 256, 3.5, "U"),
+ ("MET01", H.metal_forged_iron, "เหล็กตีขึ้นรูป รอยค้อน", "Metal and Armor", ["sword", "chef", "tank"], 2048, 200, 3, "UV"),
+ ("MET02", H.metal_polished_plate, "เกราะเหล็กขัด รอยคมดาบ", "Metal and Armor", ["knight"], 4096, 300, 3, "UV"),
+ ("MET03", H.metal_riveted_mail, "เกราะโซ่ย้ำหมุด", "Metal and Armor", ["knight", "sword", "tank"], 2048, 100, 3, "UV"),
+ ("MET04", H.metal_tank_blackened, "เกราะหนารมดำ รอยกระแทกและแผ่นปะ", "Metal and Armor", ["tank"], 4096, 400, 7, "UV"),
+ ("WPN01", H.weapon_pattern_welded, "เหล็กลายพับ Pattern-welded (Ladder)", "Weapons", ["sword", "spellblade"], 4096, 120, .15, "UV"),
+ ("WPN02", H.weapon_katana_hamon, "ใบคาตานะ ฮามอนและฮาดะ", "Weapons", ["katana"], 4096, 120, 2, "U"),
+ ("WPN03", H.weapon_tsuka_ito, "ด้ามพันไหมบนหนังกระเบน", "Weapons", ["katana"], 4096, 120, 4, "UV"),
+ ("WOD01", H.wood_endgrain_chopping, "เขียงไม้หัวตัด รอยมีดและคราบอาหาร", "Wood", ["chef"], 2048, 450, 2.5, "UV"),
+ ("WOD02", H.wood_yew_bowstave, "ไม้ยิวคันธนู กระพี้และแก่น", "Wood", ["archer", "marcher"], 4096, 250, 1.2, "U"),
+ ("STN01", H.stone_ashlar_wall, "กำแพงหินสกัด ปูนสอและตะไคร่", "Stone and Architecture", [], 2048, 2000, 60, "UV"),
+ ("STN02", H.stone_cobble, "ถนนหินกรวดมน", "Stone and Architecture", [], 2048, 1500, 70, "UV"),
+ ("STN03", H.stone_slate_roof, "หลังคาหินชนวน มีไลเคน", "Stone and Architecture", [], 2048, 1500, 40, "UV"),
+ ("GRD01", H.ground_leaf_litter, "พื้นป่าใบไม้ทับถม", "Ground and Nature", [], 2048, 800, 40, "UV"),
+ ("GRD02", H.ground_cracked_clay, "ดินเหนียวแตกระแหง", "Ground and Nature", [], 2048, 1200, 35, "UV"),
+ ("GRD03", H.ground_snow_gravel, "หิมะบนกรวด มีรอยเท้า", "Ground and Nature", [], 2048, 1500, 80, "UV"),
+ ("MAG01", H.magic_mana_crystal, "ผลึกมานา", "Magical Materials", ["mage", "marcher", "healer"], 2048, 200, 20, "UV"),
+ ("MAG02", H.magic_rune_alloy, "โลหะผสมสลักอักขระเวท", "Magical Materials", ["spellblade"], 4096, 160, 1.5, "U"),
+ ("MAG03", H.magic_ember_obsidian, "ออบซิเดียนเส้นลาวา", "Magical Materials", ["spellblade", "mage", "marcher"], 2048, 400, 25, "UV"),
+]
+
+
+def u8(a):
+    return (np.clip(a, 0, 1) * 255 + .5).astype(np.uint8)
+
+
+def save_png16(path, a):
+    Image.fromarray((np.clip(a, 0, 1) * 65535 + .5).astype(np.uint16)).save(path, compress_level=6)
+
+
+def compute(idx, res):
+    mid, fn = M[idx][0], M[idx][1]
+    tile, relief = M[idx][6], M[idx][7]
+    c = Ctx(res, 4100 + idx)
+    d = fn(c)
+    h = np.clip(d["height"], 0, 1).astype(F)
+    out = dict(
+        BaseColor=np.clip(d["base"], 0, 1), Height=h,
+        Normal=normal_map(h, tile, relief, directx=True),
+    )
+    metal = d.get("metal", np.zeros_like(h))
+    out["ORM"] = np.stack([ambient_occlusion(c, h, tile, relief), np.clip(d["rough"], .04, 1),
+                           np.clip(metal, 0, 1)], -1)
+    ids = np.clip(np.asarray(d["ids"], F), 0, 1)
+    out["Mask"] = np.stack([ids, cavity(c, h), np.zeros_like(h)], -1)   # R = material id, G = cavity
+    for k, name in (("opacity", "Opacity"), ("emissive", "Emissive"), ("sss", "Subsurface")):
+        if k in d:
+            out[name] = np.clip(d[k], 0, 1)
+    return out
+
+
+def seam_score(a, axis):
+    """Wrap-edge step relative to the 99th percentile of interior steps (<=1.15 passes)."""
+    a = a.astype(np.float32)
+    step = np.abs(a - np.roll(a, 1, axis)).mean(tuple(i for i in range(a.ndim) if i != axis))
+    return float(step[0] / (np.percentile(step[1:], 99) + 1e-6))
+
+
+PV = 768
+ATLAS = ["BaseColor", "Normal", "ORM", "Mask", "Emissive", "Subsurface", "Opacity", "Height"]
+
+
+def one(args):
+    idx, res, out_root, preview = args
+    mid, fn, th, cat, classes, target, tile, relief, tiling = M[idx]
+    maps = compute(idx, res)
+    d = os.path.join(out_root, mid)
+    os.makedirs(d, exist_ok=True)
+    files = {}
+    for name, a in maps.items():
+        suffix = "Normal_DX" if name == "Normal" else name
+        p = os.path.join(d, f"T_FF_{mid}_{suffix}.png")
+        if name == "Height":
+            save_png16(p, a)
+        else:
+            Image.fromarray(u8(a)).save(p, compress_level=7)
+        files[name] = dict(file=os.path.relpath(p, ROOT), bytes=os.path.getsize(p), res=res)
+    pv = 0
+    if preview:                      # one 3x3 atlas per material: fewer requests on a phone
+        atlas = Image.new("RGB", (3 * PV, 3 * PV))
+        for k, name in enumerate(ATLAS):
+            if name in maps:
+                atlas.paste(Image.fromarray(u8(maps[name])).convert("RGB").resize((PV, PV), Image.LANCZOS),
+                            ((k % 3) * PV, (k // 3) * PV))
+        p = os.path.join(ROOT, "preview", "t", f"{mid}.jpg")
+        atlas.save(p, quality=87, subsampling=0)
+        pv = os.path.getsize(p)
+    checks = {}
+    axes = [a for a, ok in ((1, tiling in ("UV", "U")), (0, tiling == "UV")) if ok]
+    s = [seam_score(maps[k], ax) for k in ("BaseColor", "Height") for ax in axes]
+    checks["seam_max_ratio"] = round(max(s), 2) if s else None
+    checks["seam_pass"] = bool(max(s) <= 1.15) if s else None
+    lum = (maps["BaseColor"] * np.array([.2126, .7152, .0722], F)).sum(-1) * 255
+    metal = maps["ORM"][..., 2]
+    for label, m, lo, hi in (("dielectric", metal < .1, 25, 243), ("metal", metal > .9, 110, 255)):
+        if m.mean() > .02:
+            p2, p50, p98 = np.percentile(lum[m], (2, 50, 98))
+            checks[f"albedo_{label}_p2_p50_p98"] = [int(p2), int(p50), int(p98)]
+            checks[f"albedo_{label}_in_range"] = bool(lo <= p50 <= hi)
+    # structure thumbnail for duplicate check (hue/brightness invariant)
+    def thumb(a):
+        t = np.asarray(Image.fromarray(a.astype(np.float32), mode="F").resize((128, 128), Image.BOX))
+        return (t - t.mean()) / (t.std() + 1e-6)
+    sig = (thumb(lum), thumb(maps["Height"]))
+    bpp = dict(BaseColor=1, Normal=1, ORM=1, Height=.5, Mask=1, Opacity=.5, Emissive=1, Subsurface=.5)
+    vram = lambda r: round(sum(bpp[n] for n in maps) * r * r * 4 / 3 / 2 ** 20, 2)
+    entry = dict(
+        id=mid, name_th=th, category=cat, classes=classes, generator=f"{fn.__module__}.{fn.__name__}",
+        seed=4100 + idx, source="Original procedural code (NumPy). No photos, scans, third-party textures or "
+        "image-generation model. Code written with an AI assistant.",
+        license="No third-party material included; project owner to decide licence terms.",
+        delivered_res=res, target_res=target, tile_mm=tile, relief_mm=relief, tiling=tiling,
+        maps=files, preview_atlas_bytes=pv, vram_mib_delivered_est=vram(res), vram_mib_target_est=vram(target),
+        checks=checks, art_review="pending", unreal_test="not tested")
+    return entry, sig
+
+
+def similarity(a, b):
+    """Peak circular cross-correlation: 1.0 = same structure (even if shifted or recoloured)."""
+    return max(float(np.fft.irfft2(np.fft.rfft2(x) * np.conj(np.fft.rfft2(y)), s=x.shape).max() / x.size)
+               for x, y in zip(a, b))
+
+
+def shared_textures():
+    """FX mask (R dirt clumps, G splats, B scratches, A broad) and four detail normals."""
+    n = 1024
+    c = Ctx(n, 999)
+    r = c.fbm(9, oct=6, gain=.6, k=1) * .9 + .5
+    a1, _, aid, _, _ = c.worley(11, k=2, u=c.u + .03 * c.fbm(20, k=3), v=c.v + .03 * c.fbm(20, k=4))
+    g = np.clip((1 - a1 / (.15 + .35 * aid)) * 3, 0, 1) * (aid > .55)
+    a2, _, bid, _, _ = c.worley(44, k=5)
+    g = np.maximum(g, np.clip((1 - a2 / .2) * 3, 0, 1) * (bid > .82))
+    b = c.scatter_scratches(240, .1, .0009, k=6)
+    a = c.fbm(3, oct=5, k=7) * .9 + .5
+    fx = u8(np.stack([r, g, b, a], -1))
+    paths = [os.path.join(ROOT, "textures", "_shared", "T_FF_FXMask.png")]
+    os.makedirs(os.path.dirname(paths[0]), exist_ok=True)
+    Image.fromarray(fx, "RGBA").save(paths[0])
+    Image.fromarray(fx, "RGBA").resize((512, 512)).save(os.path.join(ROOT, "preview", "t", "fx.png"))
+    c = Ctx(512, 77)
+    p, _, _, _, _ = c.worley(40, k=1)
+    weave = np.where((np.floor(c.u * 48) + np.floor(c.v * 48)) % 2 == 0,
+                     np.abs(np.sin(c.u * 48 * np.pi)), np.abs(np.sin(c.v * 48 * np.pi)))
+    detail = dict(SkinPore=np.clip(p * 1.6, 0, 1), Weave=weave,
+                  MetalMicro=c.scatter_scratches(1800, .05, .0008, k=2) * -.5 + .6,
+                  StoneGrit=c.fbm(40, oct=4, gain=.7, k=3) * .5 + .5)
+    for name, h in detail.items():
+        Image.fromarray(u8(normal_map(h.astype(F), 20, .12))).save(
+            os.path.join(ROOT, "textures", "_shared", f"T_FF_Detail_{name}_Normal_DX.png"))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--res", type=int, default=1024)
+    ap.add_argument("--only", default="")
+    ap.add_argument("--out", default=os.path.join(ROOT, "textures"))
+    ap.add_argument("--jobs", type=int, default=4)
+    a = ap.parse_args()
+    ids = [i for i, m in enumerate(M) if not a.only or m[0] in a.only.split(",")]
+    os.makedirs(os.path.join(ROOT, "preview", "t"), exist_ok=True)
+    full = not a.only and os.path.abspath(a.out) == os.path.join(ROOT, "textures")
+    with ProcessPoolExecutor(a.jobs) as ex:
+        res = list(ex.map(one, [(i, a.res, os.path.abspath(a.out), full) for i in ids]))
+    if not full:
+        print(json.dumps([r[0]["checks"] for r in res], indent=1))
+        return
+    shared_textures()
+    entries = [r[0] for r in res]
+    pairs = sorted(((similarity(res[i][1], res[j][1]), entries[i]["id"], entries[j]["id"])
+                    for i in range(len(res)) for j in range(i + 1, len(res))), reverse=True)
+    for e in entries:
+        s, x, y = next(p for p in pairs if e["id"] in p[1:])
+        e["checks"]["nearest_structure"] = dict(id=y if x == e["id"] else x, similarity=round(s, 3))
+    # positive control: a recoloured + shifted copy must be caught
+    control = similarity(res[0][1], tuple(np.roll(t * .7, (17, 41), (0, 1)) / .7 for t in res[0][1]))
+    manifest = dict(
+        project="Frostfall", batch="01", materials=len(entries), goal=375,
+        tools="Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
+        packing="ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). "
+                "Height: 16-bit, also use for displacement.",
+        duplicate_check=dict(method="peak circular cross-correlation of luminance and height, 128px",
+                             threshold=.6, max_pair=[round(pairs[0][0], 3), pairs[0][1], pairs[0][2]],
+                             pairs_over_threshold=[p[1:] for p in pairs if p[0] > .6],
+                             positive_control_recolour_shift=round(control, 3)),
+        items=entries)
+    with open(os.path.join(ROOT, "manifest.json"), "w") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=1)
+    with open(os.path.join(ROOT, "preview", "manifest.json"), "w") as f:
+        json.dump(manifest, f, ensure_ascii=False, separators=(",", ":"))
+    sheet = Image.new("RGB", (6 * 320, 5 * 320))
+    thumbs = Image.new("RGB", (6 * 192, 5 * 192))
+    for i, e in enumerate(entries):
+        base = Image.open(os.path.join(ROOT, e["maps"]["BaseColor"]["file"]))
+        sheet.paste(base.resize((320, 320), Image.LANCZOS), ((i % 6) * 320, (i // 6) * 320))
+        thumbs.paste(base.resize((192, 192), Image.LANCZOS), ((i % 6) * 192, (i // 6) * 192))
+    sheet.save(os.path.join(ROOT, "docs", "contact_sheet_basecolor.jpg"), quality=88)
+    thumbs.save(os.path.join(ROOT, "preview", "t", "thumbs.jpg"), quality=82)
+    bad = [e["id"] for e in entries if e["checks"]["seam_pass"] is False
+           or any(v is False for k, v in e["checks"].items() if k.endswith("in_range"))]
+    print("materials", len(entries), "check failures", bad)
+    print("duplicate", manifest["duplicate_check"])
+
+
+if __name__ == "__main__":
+    main()
