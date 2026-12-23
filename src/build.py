@@ -17,6 +17,7 @@ import mat_b5 as G5
 import mat_b6 as G6
 import mat_b7 as G7
 import mat_b8 as G8
+import mat_b9 as G9
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -263,6 +264,34 @@ M = [
  ("MET36", G8.met_gold_leaf, "แผ่นทองเปลวหลุดร่อน", "Metal and Armor", ['healer', 'mage'], 2048, 250, 0.4, "UV"),
  ("MET37", G8.met_lead_sheet, "แผ่นตะกั่วตีพับตะเข็บ", "Metal and Armor", [], 2048, 900, 12, "UV"),
  ("MET38", G8.met_forge_scale, "เหล็กติดคราบเตาตีเหล็ก", "Metal and Armor", ['fist', 'sword'], 2048, 200, 1.5, "UV"),
+ # ---- batch 09 (index >= 233): cloth and armour, categories complete
+ ("FAB46", G9.fab_drawn_thread, "ผ้าขาวชักด้ายถักใยแมงมุม", "Fabric", ['healer'], 4096, 250, 1, "UV"),
+ ("FAB47", G9.fab_log_cabin_quilt, "ผ้านวมต่อชิ้นลายกระท่อมซุง", "Fabric", ['chef', 'healer'], 2048, 500, 8, "UV"),
+ ("FAB48", G9.fab_slashed_doublet, "เสื้อกรีดช่องโผล่ผ้าไหม", "Fabric", ['sword', 'rogue'], 4096, 250, 8, "UV"),
+ ("FAB49", G9.fab_tent_canvas, "ผ้าใบกระโจมตอกตาไก่", "Fabric", ['archer'], 2048, 900, 5, "UV"),
+ ("FAB50", G9.fab_moth_eaten, "ผ้าคลุมขนสัตว์เก่ามอดกิน", "Fabric", ['rogue'], 2048, 250, 2, "UV"),
+ ("FAB51", G9.fab_kilim, "พรมทอคิลิมลายขั้นบันได", "Fabric", ['archer', 'mage'], 2048, 600, 4, "UV"),
+ ("FAB52", G9.fab_boro, "ผ้าปะโบโระเดินเส้นด้าย", "Fabric", ['katana', 'rogue'], 4096, 400, 3, "UV"),
+ ("FAB53", G9.fab_leno_mesh, "ผ้าโปร่งทอไขว้", "Fabric", ['healer', 'mage'], 2048, 60, 0.6, "UV"),
+ ("FAB54", G9.fab_burnt, "ผ้าไหม้ทะลุขอบแดง", "Fabric", ['mage'], 2048, 300, 2, "UV"),
+ ("FAB55", G9.fab_frozen, "ผ้าแข็งเกาะน้ำแข็ง", "Fabric", ['mage', 'spellblade'], 2048, 250, 4, "UV"),
+ ("FAB56", G9.fab_straw_cape, "เสื้อคลุมฟางกันฝน", "Fabric", ['archer', 'katana'], 2048, 600, 20, "UV"),
+ ("FAB57", G9.fab_tassels, "พู่ไหมประดับชาย", "Fabric", ['mage', 'knight'], 2048, 250, 10, "UV"),
+ ("FAB58", G9.fab_oilskin, "ผ้าอาบน้ำมันยับ", "Fabric", ['archer', 'rogue'], 2048, 350, 5, "UV"),
+ ("FAB59", G9.fab_star_organza, "ผ้าแก้วโปร่งลายกลุ่มดาว", "Fabric", ['mage', 'marcher'], 4096, 300, 0.8, "UV"),
+ ("FAB60", G9.fab_trapunto, "ผ้านวมเดินเส้นนูน", "Fabric", ['knight', 'healer'], 2048, 200, 4, "UV"),
+ ("MET39", G9.met_sunburst, "แผ่นอกดุนลายตะวัน", "Metal and Armor", ['healer', 'knight'], 4096, 500, 12, "UV"),
+ ("MET40", G9.met_gothic_tracery, "โลหะฉลุซุ้มโกธิครองกำมะหยี่", "Metal and Armor", ['knight', 'healer'], 4096, 300, 6, "UV"),
+ ("MET41", G9.met_buckled_straps, "สายรัดเกราะและหัวเข็มขัด", "Metal and Armor", ['sword', 'tank', 'fist'], 4096, 250, 8, "UV"),
+ ("MET42", G9.met_roped_borders, "เกราะขอบม้วนลายเชือก", "Metal and Armor", ['knight', 'tank'], 4096, 300, 9, "UV"),
+ ("MET43", G9.met_leafmail, "เกราะใบไม้โลหะซ้อน", "Metal and Armor", ['archer', 'marcher', 'spellblade'], 4096, 250, 5, "UV"),
+ ("MET44", G9.met_spiked_plate, "เกราะติดหนามแหลม", "Metal and Armor", ['tank', 'fist'], 2048, 350, 40, "UV"),
+ ("MET45", G9.met_frosted_steel, "เหล็กเกาะเกล็ดน้ำแข็ง", "Metal and Armor", ['spellblade', 'mage'], 2048, 200, 1, "UV"),
+ ("MET46", G9.met_blackened_silver, "เงินหมองดำเหลือบสี", "Metal and Armor", ['rogue', 'mage'], 2048, 150, 0.2, "UV"),
+ ("MET47", G9.met_twisted_torque, "แท่งโลหะบิดเกลียวสานขัด", "Metal and Armor", ['sword'], 4096, 120, 8, "UV"),
+ ("MET48", G9.met_tortoise_plates, "เกราะแผ่นหกเหลี่ยมเย็บผ้า", "Metal and Armor", ['katana'], 4096, 200, 4, "UV"),
+ ("MET49", G9.met_punched_tin, "สังกะสีตอกรูลายดาว", "Metal and Armor", ['chef'], 2048, 350, 3, "UV"),
+ ("MET50", G9.met_crucible_crust, "โลหะหลอมจับผิว", "Metal and Armor", [], 2048, 250, 6, "UV"),
 ]
 
 
@@ -478,7 +507,7 @@ def main():
     # positive control: a recoloured + shifted copy must be caught
     control = similarity(spec[0], spectrum(np.roll(t * .7, (17, 41), (0, 1)) / .7 for t in res[0][1]))
     manifest = dict(
-        project="Frostfall", batch="01-08", materials=len(entries), goal=375,
+        project="Frostfall", batch="01-09", materials=len(entries), goal=375,
         tools="Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
         packing="ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). "
                 "Height: 16-bit, also use for displacement.",
