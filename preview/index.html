@@ -40,7 +40,8 @@ td{border-bottom:1px solid var(--ln);padding:5px 4px;vertical-align:top}
 <div id="err"></div>
 
 <section id="s0" class="on">
- <div class="row"><select id="bat"><option value="">ทุก Batch</option><option value="1">Batch 01</option><option value="2">Batch 02</option><option value="3">Batch 03</option><option value="4">Batch 04</option></select><select id="cat"></select><select id="cls"></select></div>
+ <div class="row"><select id="bat"><option value="">ทุก Batch</option><option value="1">Batch 01</option><option value="2">Batch 02</option><option value="3">Batch 03</option><option value="4">Batch 04</option><option value="photo">ภาพถ่ายจริง (CC0)</option></select><select id="cat"></select><select id="cls"></select></div>
+ <div class="row" id="vsRow" style="display:none"><button id="vs">เทียบกับแบบโค้ด (A | B)</button></div>
  <div id="grid"></div>
 </section>
 
@@ -277,10 +278,13 @@ function ui(){
   r.oninput=()=>{st[r.id.replace('d_','')]=+r.value;show();redraw()};show()});
  $('spin').onclick=e=>{st.spin=!st.spin;e.target.classList.toggle('on',st.spin)};
  $('sto').onclick=e=>{st.sto^=1;e.target.classList.toggle('on',!!st.sto);redraw()};
+ $('vs').onclick=compareProc;
  $('reset').onclick=()=>{st.yaw=.5;st.pitch=.2;set('zoom',3.1)};
  $('old').onclick=preset;$('clear').onclick=()=>Object.keys(DYN).forEach(k=>set('d_'+k,0));
 }
 function set(id,v){const r=$(id);r.value=v;r.oninput()}
+async function compareProc(){const e=A?.entry;if(!e?.compare_with)return;const o=M.items.find(x=>x.id==e.compare_with);
+ B=await loadSet(o);$('matB').value=o.id;st.cmp=2;[...$('cmp').children].forEach((b,i)=>b.classList.toggle('on',i==2));labels();redraw()}
 function preset(){set('d_age',.75);set('d_damage',.6);set('d_dust',.2)}
 function labels(){$('lab').style.display=st.cmp?'flex':'none';if(!st.cmp||!A)return;
  $('labA').textContent=st.cmp==1?'ใหม่':A.entry.id;$('labB').textContent=st.cmp==1?'ผ่านการใช้งาน':(B?B.entry.id:'')}
@@ -289,18 +293,18 @@ let pick=0;
 async function choose(e){const n=++pick;$('title').textContent='กำลังโหลด '+e.id+'…';
  try{const set_=await loadSet(e);if(n!=pick)return;A=set_;$('err').textContent=''}catch(x){return fail('โหลดไม่สำเร็จ: '+x.message)}
  $('title').textContent=`${e.id} · ${e.name_th}`;
- [...$('grid').children].forEach(c=>c.classList.toggle('on',c.dataset.id==e.id));info(e);labels();redraw()}
+ [...$('grid').children].forEach(c=>c.classList.toggle('on',c.dataset.id==e.id));info(e);$('vsRow').style.display=e.compare_with?'flex':'none';labels();redraw()}
 
 const kb=b=>b>1048576?(b/1048576).toFixed(2)+' MB':Math.round(b/1024)+' KB';
 function info(e){const c=e.checks,t=$('info');t.textContent='';
  const rows=[['วัสดุ',e.id+' · '+e.name_th],['หมวด',e.category],['คลาส',e.classes.map(k=>CLASSES[k]).join(', ')||'ฉาก/ใช้ร่วม'],
- ['ความละเอียด',`ไฟล์จริง ${e.delivered_res}px · พรีวิว 768px · เป้าหมาย ${e.target_res}px`],['ขนาดจริงของลาย',`${e.tile_mm} mm ต่อ tile · ความลึก ${e.relief_mm} mm · tile แกน ${e.tiling}`],
+ ['ความละเอียด',`ไฟล์จริง ${e.delivered_res}px · พรีวิว 768px · เป้าหมาย ${e.target_res}px`],['ขนาดจริงของลาย',e.batch=='photo'?'ไม่ระบุในแพ็กนี้':`${e.tile_mm} mm ต่อ tile · ความลึก ${e.relief_mm} mm · tile แกน ${e.tiling}`],
  ...Object.entries(e.maps).map(([k,v])=>[k,`PNG ${kb(v.bytes)}`]),['ไฟล์พรีวิว (รวมทุกแผนที่)','JPEG '+kb(e.preview_atlas_bytes)],
  ['VRAM (ประมาณ, BCn+mips)',`${e.vram_mib_delivered_est} MiB ที่ ${e.delivered_res} · ${e.vram_mib_target_est} MiB ที่ ${e.target_res}`],
  ['รอยต่อ',c.seam_pass===null?'ไม่ต้อง tile (atlas)':(c.seam_pass?'ผ่าน':'ไม่ผ่าน')+` (${c.seam_max_ratio})`],
  ['โครงสร้างใกล้สุด',`${c.nearest_structure.id} (${c.nearest_structure.similarity}; เกณฑ์ติดธง > 0.6)`],
- ['แหล่งที่มา','โค้ด procedural เขียนใหม่ด้วยผู้ช่วย AI ไม่ใช้ภาพถ่ายหรือ AI สร้างภาพ · '+e.generator+' seed '+e.seed],
- ['สิทธิ์','ไม่มีไฟล์ของบุคคลที่สาม · เงื่อนไขสิทธิ์ให้เจ้าของโปรเจกต์กำหนด'],['สถานะ','รอ Art Director ตรวจ · ยังไม่ทดสอบใน Unreal']];
+ ['แหล่งที่มา',e.source_th||'โค้ด procedural เขียนใหม่ด้วยผู้ช่วย AI ไม่ใช้ภาพถ่ายหรือ AI สร้างภาพ · '+e.generator+' seed '+e.seed],
+ ['สิทธิ์',e.license_th||'ไม่มีไฟล์ของบุคคลที่สาม · เงื่อนไขสิทธิ์ให้เจ้าของโปรเจกต์กำหนด'],['สถานะ','รอ Art Director ตรวจ · ยังไม่ทดสอบใน Unreal']];
  for(const[k,v]of rows){const r=t.insertRow();r.insertCell().textContent=k;r.insertCell().textContent=v}}
 
 function grid(){const g=$('grid');g.textContent='';
@@ -343,7 +347,7 @@ function draw(){
   const en=S.entry,skin=en.category=='Character Skin';
   gl.uniform1f(U('hasE'),+!!S.Emissive);gl.uniform1f(U('hasS'),+!!S.Subsurface);gl.uniform1f(U('hasOp'),+!!S.Opacity);
   gl.uniform1f(U('hasD'),+!!(decalTex&&(skin||st.decal in BITS)));
-  gl.uniform1f(U('height'),Math.min(.07,en.relief_mm/en.tile_mm*2/st.tile));
+  gl.uniform1f(U('height'),Math.min(.07,(en.relief_mm/en.tile_mm||.02)*2/st.tile));
   gl.uniform1f(U('useH'),st.use.H&&st.shape!='ห่วง'&&!S.Opacity?1:0);
   for(const k in st.use)if(k!='H')gl.uniform1f(U('use'+k),st.use[k]);
   Object.keys(DYN).forEach(k=>gl.uniform1f(U(k),effects?st[k]:0));

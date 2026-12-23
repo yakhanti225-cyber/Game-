@@ -5,7 +5,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 m = json.load(open(os.path.join(ROOT, "manifest.json"), encoding="utf-8"))
 CATS = [("Character Skin", 30), ("Hair and Fur", 20), ("Fabric", 60), ("Leather", 35), ("Metal and Armor", 50),
         ("Weapons", 45), ("Wood", 30), ("Stone and Architecture", 40), ("Ground and Nature", 40), ("Magical Materials", 25)]
-items, d = m["items"], m["duplicate_check"]
+items, d = [e for e in m["items"] if e["batch"] != "photo"], m["duplicate_check"]
 batches = max(e["batch"] for e in items)
 out = [f"## ความคืบหน้าสู่ 375\n\nทำแล้ว {len(items)} วัสดุ ({batches} batch) ทุกชิ้นยังรอ Art Director ตรวจ\n\n| หมวด | ทำแล้ว | เป้า |\n|---|---|---|"]
 out += [f"| {c} | {sum(e['category'] == c for e in items)} | {t} |" for c, t in CATS]

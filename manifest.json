@@ -8012,6 +8012,1051 @@
    },
    "art_review": "pending",
    "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Leather037",
+   "batch": "photo",
+   "name_th": "หนังจริง ชุดที่ 1",
+   "category": "Leather",
+   "classes": [],
+   "compare_with": "LEA01",
+   "generator": "ambientCG Leather037",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Leather037",
+   "source_th": "ambientCG Leather037 (ภาพถ่าย/สแกนจริง) เทียบกับ LEA01",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Leather037/T_FF_PH_Leather037_BaseColor.jpg",
+     "bytes": 78426,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Leather037/T_FF_PH_Leather037_Normal_DX.jpg",
+     "bytes": 599447,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Leather037/T_FF_PH_Leather037_Height.jpg",
+     "bytes": 548822,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Leather037/T_FF_PH_Leather037_ORM.jpg",
+     "bytes": 568481,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Leather037/T_FF_PH_Leather037_Mask.jpg",
+     "bytes": 1130016,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 908808,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 0.98,
+    "seam_pass": true,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Leather038",
+   "batch": "photo",
+   "name_th": "หนังจริง ชุดที่ 2",
+   "category": "Leather",
+   "classes": [],
+   "compare_with": "LEA12",
+   "generator": "ambientCG Leather038",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Leather038",
+   "source_th": "ambientCG Leather038 (ภาพถ่าย/สแกนจริง) เทียบกับ LEA12",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Leather038/T_FF_PH_Leather038_BaseColor.jpg",
+     "bytes": 318410,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Leather038/T_FF_PH_Leather038_Normal_DX.jpg",
+     "bytes": 217119,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Leather038/T_FF_PH_Leather038_Height.jpg",
+     "bytes": 357738,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Leather038/T_FF_PH_Leather038_ORM.jpg",
+     "bytes": 284497,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Leather038/T_FF_PH_Leather038_Mask.jpg",
+     "bytes": 1385268,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 565090,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 1.16,
+    "seam_pass": false,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Leather039",
+   "batch": "photo",
+   "name_th": "หนังจริง ชุดที่ 3",
+   "category": "Leather",
+   "classes": [],
+   "compare_with": "LEA02",
+   "generator": "ambientCG Leather039",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Leather039",
+   "source_th": "ambientCG Leather039 (ภาพถ่าย/สแกนจริง) เทียบกับ LEA02",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Leather039/T_FF_PH_Leather039_BaseColor.jpg",
+     "bytes": 332652,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Leather039/T_FF_PH_Leather039_Normal_DX.jpg",
+     "bytes": 483352,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Leather039/T_FF_PH_Leather039_Height.jpg",
+     "bytes": 529302,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Leather039/T_FF_PH_Leather039_ORM.jpg",
+     "bytes": 541356,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Leather039/T_FF_PH_Leather039_Mask.jpg",
+     "bytes": 1456344,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 756774,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 1.13,
+    "seam_pass": true,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Fabric087",
+   "batch": "photo",
+   "name_th": "ผ้าจริง ชุดที่ 1",
+   "category": "Fabric",
+   "classes": [],
+   "compare_with": "FAB01",
+   "generator": "ambientCG Fabric087",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Fabric087",
+   "source_th": "ambientCG Fabric087 (ภาพถ่าย/สแกนจริง) เทียบกับ FAB01",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Fabric087/T_FF_PH_Fabric087_BaseColor.jpg",
+     "bytes": 609178,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Fabric087/T_FF_PH_Fabric087_Normal_DX.jpg",
+     "bytes": 889655,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Fabric087/T_FF_PH_Fabric087_Height.jpg",
+     "bytes": 474229,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Fabric087/T_FF_PH_Fabric087_ORM.jpg",
+     "bytes": 596918,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Fabric087/T_FF_PH_Fabric087_Mask.jpg",
+     "bytes": 1042259,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1070731,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 0.87,
+    "seam_pass": true,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Fabric086",
+   "batch": "photo",
+   "name_th": "ผ้าจริง ชุดที่ 2",
+   "category": "Fabric",
+   "classes": [],
+   "compare_with": "FAB02",
+   "generator": "ambientCG Fabric086",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Fabric086",
+   "source_th": "ambientCG Fabric086 (ภาพถ่าย/สแกนจริง) เทียบกับ FAB02",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Fabric086/T_FF_PH_Fabric086_BaseColor.jpg",
+     "bytes": 304406,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Fabric086/T_FF_PH_Fabric086_Normal_DX.jpg",
+     "bytes": 601152,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Fabric086/T_FF_PH_Fabric086_Height.jpg",
+     "bytes": 415108,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Fabric086/T_FF_PH_Fabric086_ORM.jpg",
+     "bytes": 412941,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Fabric086/T_FF_PH_Fabric086_Mask.jpg",
+     "bytes": 927525,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 847777,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 1.11,
+    "seam_pass": true,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Fabric085",
+   "batch": "photo",
+   "name_th": "ผ้าจริง ชุดที่ 3",
+   "category": "Fabric",
+   "classes": [],
+   "compare_with": "FAB16",
+   "generator": "ambientCG Fabric085",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Fabric085",
+   "source_th": "ambientCG Fabric085 (ภาพถ่าย/สแกนจริง) เทียบกับ FAB16",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Fabric085/T_FF_PH_Fabric085_BaseColor.jpg",
+     "bytes": 501182,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Fabric085/T_FF_PH_Fabric085_Normal_DX.jpg",
+     "bytes": 873535,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Fabric085/T_FF_PH_Fabric085_Height.jpg",
+     "bytes": 355269,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Fabric085/T_FF_PH_Fabric085_ORM.jpg",
+     "bytes": 481371,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Fabric085/T_FF_PH_Fabric085_Mask.jpg",
+     "bytes": 686721,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 819512,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 0.95,
+    "seam_pass": true,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Bricks097",
+   "batch": "photo",
+   "name_th": "กำแพงอิฐจริง",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "compare_with": "STN05",
+   "generator": "ambientCG Bricks097",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Bricks097",
+   "source_th": "ambientCG Bricks097 (ภาพถ่าย/สแกนจริง) เทียบกับ STN05",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Bricks097/T_FF_PH_Bricks097_BaseColor.jpg",
+     "bytes": 388814,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Bricks097/T_FF_PH_Bricks097_Normal_DX.jpg",
+     "bytes": 382941,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Bricks097/T_FF_PH_Bricks097_Height.jpg",
+     "bytes": 98327,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Bricks097/T_FF_PH_Bricks097_ORM.jpg",
+     "bytes": 437613,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Bricks097/T_FF_PH_Bricks097_Mask.jpg",
+     "bytes": 341240,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 566000,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 6.58,
+    "seam_pass": false,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_PavingStones150",
+   "batch": "photo",
+   "name_th": "พื้นหินปู ชุดที่ 1",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "compare_with": "STN02",
+   "generator": "ambientCG PavingStones150",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=PavingStones150",
+   "source_th": "ambientCG PavingStones150 (ภาพถ่าย/สแกนจริง) เทียบกับ STN02",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_PavingStones150/T_FF_PH_PavingStones150_BaseColor.jpg",
+     "bytes": 321668,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_PavingStones150/T_FF_PH_PavingStones150_Normal_DX.jpg",
+     "bytes": 445143,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_PavingStones150/T_FF_PH_PavingStones150_Height.jpg",
+     "bytes": 150234,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_PavingStones150/T_FF_PH_PavingStones150_ORM.jpg",
+     "bytes": 395622,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_PavingStones150/T_FF_PH_PavingStones150_Mask.jpg",
+     "bytes": 490038,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 636841,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 4.7,
+    "seam_pass": false,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_PavingStones142",
+   "batch": "photo",
+   "name_th": "พื้นหินปู ชุดที่ 2",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "compare_with": "STN08",
+   "generator": "ambientCG PavingStones142",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=PavingStones142",
+   "source_th": "ambientCG PavingStones142 (ภาพถ่าย/สแกนจริง) เทียบกับ STN08",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_PavingStones142/T_FF_PH_PavingStones142_BaseColor.jpg",
+     "bytes": 538397,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_PavingStones142/T_FF_PH_PavingStones142_Normal_DX.jpg",
+     "bytes": 578355,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_PavingStones142/T_FF_PH_PavingStones142_Height.jpg",
+     "bytes": 197163,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_PavingStones142/T_FF_PH_PavingStones142_ORM.jpg",
+     "bytes": 560614,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_PavingStones142/T_FF_PH_PavingStones142_Mask.jpg",
+     "bytes": 533427,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 732324,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 1.2,
+    "seam_pass": false,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Rock064",
+   "batch": "photo",
+   "name_th": "กำแพงหินมีตะไคร่จริง",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "compare_with": "STN07",
+   "generator": "ambientCG Rock064",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Rock064",
+   "source_th": "ambientCG Rock064 (ภาพถ่าย/สแกนจริง) เทียบกับ STN07",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Rock064/T_FF_PH_Rock064_BaseColor.jpg",
+     "bytes": 593202,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Rock064/T_FF_PH_Rock064_Normal_DX.jpg",
+     "bytes": 516046,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Rock064/T_FF_PH_Rock064_Height.jpg",
+     "bytes": 97904,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Rock064/T_FF_PH_Rock064_ORM.jpg",
+     "bytes": 492331,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Rock064/T_FF_PH_Rock064_Mask.jpg",
+     "bytes": 466216,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 613575,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 1.17,
+    "seam_pass": false,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Gravel043",
+   "batch": "photo",
+   "name_th": "กรวดจริง",
+   "category": "Ground and Nature",
+   "classes": [],
+   "compare_with": "GRD09",
+   "generator": "ambientCG Gravel043",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Gravel043",
+   "source_th": "ambientCG Gravel043 (ภาพถ่าย/สแกนจริง) เทียบกับ GRD09",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Gravel043/T_FF_PH_Gravel043_BaseColor.jpg",
+     "bytes": 601543,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Gravel043/T_FF_PH_Gravel043_Normal_DX.jpg",
+     "bytes": 1057655,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Gravel043/T_FF_PH_Gravel043_Height.jpg",
+     "bytes": 350341,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Gravel043/T_FF_PH_Gravel043_ORM.jpg",
+     "bytes": 807486,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Gravel043/T_FF_PH_Gravel043_Mask.jpg",
+     "bytes": 1191168,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1010341,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 1.09,
+    "seam_pass": true,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Snow015",
+   "batch": "photo",
+   "name_th": "หิมะบางบนหญ้าจริง",
+   "category": "Ground and Nature",
+   "classes": [],
+   "compare_with": "GRD03",
+   "generator": "ambientCG Snow015",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Snow015",
+   "source_th": "ambientCG Snow015 (ภาพถ่าย/สแกนจริง) เทียบกับ GRD03",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Snow015/T_FF_PH_Snow015_BaseColor.jpg",
+     "bytes": 627873,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Snow015/T_FF_PH_Snow015_Normal_DX.jpg",
+     "bytes": 840791,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Snow015/T_FF_PH_Snow015_Height.jpg",
+     "bytes": 243821,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Snow015/T_FF_PH_Snow015_ORM.jpg",
+     "bytes": 993283,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Snow015/T_FF_PH_Snow015_Mask.jpg",
+     "bytes": 893088,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 948996,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 0.91,
+    "seam_pass": true,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Ground054",
+   "batch": "photo",
+   "name_th": "ทรายจริง",
+   "category": "Ground and Nature",
+   "classes": [],
+   "compare_with": "GRD05",
+   "generator": "ambientCG Ground054",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Ground054",
+   "source_th": "ambientCG Ground054 (ภาพถ่าย/สแกนจริง) เทียบกับ GRD05",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Ground054/T_FF_PH_Ground054_BaseColor.jpg",
+     "bytes": 476582,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Ground054/T_FF_PH_Ground054_Normal_DX.jpg",
+     "bytes": 802923,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Ground054/T_FF_PH_Ground054_Height.jpg",
+     "bytes": 131460,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Ground054/T_FF_PH_Ground054_ORM.jpg",
+     "bytes": 417142,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Ground054/T_FF_PH_Ground054_Mask.jpg",
+     "bytes": 604005,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 626129,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 0.93,
+    "seam_pass": true,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_ScatteredLeaves009",
+   "batch": "photo",
+   "name_th": "ใบไม้ร่วงจริง",
+   "category": "Ground and Nature",
+   "classes": [],
+   "compare_with": "GRD01",
+   "generator": "ambientCG ScatteredLeaves009",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=ScatteredLeaves009",
+   "source_th": "ambientCG ScatteredLeaves009 (ภาพถ่าย/สแกนจริง) เทียบกับ GRD01",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_ScatteredLeaves009/T_FF_PH_ScatteredLeaves009_BaseColor.jpg",
+     "bytes": 664687,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_ScatteredLeaves009/T_FF_PH_ScatteredLeaves009_Normal_DX.jpg",
+     "bytes": 1106921,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_ScatteredLeaves009/T_FF_PH_ScatteredLeaves009_Height.jpg",
+     "bytes": 451210,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_ScatteredLeaves009/T_FF_PH_ScatteredLeaves009_ORM.jpg",
+     "bytes": 1117038,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_ScatteredLeaves009/T_FF_PH_ScatteredLeaves009_Mask.jpg",
+     "bytes": 1102735,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1154220,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 1.09,
+    "seam_pass": true,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Ground037",
+   "batch": "photo",
+   "name_th": "หญ้าและดินจริง",
+   "category": "Ground and Nature",
+   "classes": [],
+   "compare_with": "GRD04",
+   "generator": "ambientCG Ground037",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Ground037",
+   "source_th": "ambientCG Ground037 (ภาพถ่าย/สแกนจริง) เทียบกับ GRD04",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Ground037/T_FF_PH_Ground037_BaseColor.jpg",
+     "bytes": 969315,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Ground037/T_FF_PH_Ground037_Normal_DX.jpg",
+     "bytes": 1329794,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Ground037/T_FF_PH_Ground037_Height.jpg",
+     "bytes": 184962,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Ground037/T_FF_PH_Ground037_ORM.jpg",
+     "bytes": 501785,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Ground037/T_FF_PH_Ground037_Mask.jpg",
+     "bytes": 1130891,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 974862,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 0.96,
+    "seam_pass": true,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Ground111",
+   "batch": "photo",
+   "name_th": "พื้นดินจริง",
+   "category": "Ground and Nature",
+   "classes": [],
+   "compare_with": "GRD02",
+   "generator": "ambientCG Ground111",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Ground111",
+   "source_th": "ambientCG Ground111 (ภาพถ่าย/สแกนจริง) เทียบกับ GRD02",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Ground111/T_FF_PH_Ground111_BaseColor.jpg",
+     "bytes": 697846,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Ground111/T_FF_PH_Ground111_Normal_DX.jpg",
+     "bytes": 783944,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Ground111/T_FF_PH_Ground111_Height.jpg",
+     "bytes": 182366,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Ground111/T_FF_PH_Ground111_ORM.jpg",
+     "bytes": 750018,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Ground111/T_FF_PH_Ground111_Mask.jpg",
+     "bytes": 925062,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 837679,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 0.99,
+    "seam_pass": true,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Bark016",
+   "batch": "photo",
+   "name_th": "เปลือกไม้จริง ชุดที่ 1",
+   "category": "Wood",
+   "classes": [],
+   "compare_with": "WOD06",
+   "generator": "ambientCG Bark016",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Bark016",
+   "source_th": "ambientCG Bark016 (ภาพถ่าย/สแกนจริง) เทียบกับ WOD06",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Bark016/T_FF_PH_Bark016_BaseColor.jpg",
+     "bytes": 591941,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Bark016/T_FF_PH_Bark016_Normal_DX.jpg",
+     "bytes": 685711,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Bark016/T_FF_PH_Bark016_Height.jpg",
+     "bytes": 253399,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Bark016/T_FF_PH_Bark016_ORM.jpg",
+     "bytes": 678677,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Bark016/T_FF_PH_Bark016_Mask.jpg",
+     "bytes": 582016,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 805316,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 0.99,
+    "seam_pass": true,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "PH_Bark012",
+   "batch": "photo",
+   "name_th": "เปลือกไม้จริง ชุดที่ 2",
+   "category": "Wood",
+   "classes": [],
+   "compare_with": "GRD06",
+   "generator": "ambientCG Bark012",
+   "source": "Photo-based PBR asset from https://ambientcg.com/view?id=Bark012",
+   "source_th": "ambientCG Bark012 (ภาพถ่าย/สแกนจริง) เทียบกับ GRD06",
+   "license": "CC0 1.0 (stated on the ambientCG asset page)",
+   "license_th": "CC0 1.0 ใช้เชิงพาณิชย์ได้ ไม่ต้องให้เครดิต",
+   "delivered_res": 1024,
+   "target_res": 1024,
+   "tile_mm": "ไม่ระบุ",
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/PH_Bark012/T_FF_PH_Bark012_BaseColor.jpg",
+     "bytes": 661618,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/PH_Bark012/T_FF_PH_Bark012_Normal_DX.jpg",
+     "bytes": 1237021,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/PH_Bark012/T_FF_PH_Bark012_Height.jpg",
+     "bytes": 274970,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/PH_Bark012/T_FF_PH_Bark012_ORM.jpg",
+     "bytes": 597813,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/PH_Bark012/T_FF_PH_Bark012_Mask.jpg",
+     "bytes": 653657,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 968141,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 6.0,
+   "checks": {
+    "seam_max_ratio": 0.94,
+    "seam_pass": true,
+    "nearest_structure": {
+     "id": "-",
+     "similarity": "ไม่ได้ตรวจ"
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
   }
- ]
+ ],
+ "photo_materials": 18
 }
