@@ -21,6 +21,7 @@ import mat_b9 as G9
 import mat_b10 as G10
 import mat_b11 as G11
 import mat_b12 as G12
+import mat_b13 as G13
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -392,6 +393,28 @@ M = [
  ("STN38", G12.stone_coral_block, "กำแพงหินปะการัง", "Stone and Architecture", [], 2048, 1800, 18, "UV"),
  ("STN39", G12.stone_boasted_ashlar, "หินปราสาทรอยสิ่วและตราช่าง", "Stone and Architecture", [], 2048, 2400, 18, "UV"),
  ("STN40", G12.stone_muqarnas, "เพดานมุกัรนัสรังผึ้ง", "Stone and Architecture", [], 4096, 2000, 180, "UV"),
+ # ---- batch 13 (index >= 354)
+ ("GRD20", G13.ground_heather, "ทุ่งเฮเทอร์ม่วง", "Ground and Nature", [], 4096, 1200, 40, "UV"),
+ ("GRD21", G13.ground_salt_flat, "ลานเกลือแผ่นเหลี่ยม", "Ground and Nature", [], 2048, 3000, 40, "UV"),
+ ("GRD22", G13.ground_furrows, "แปลงไถปลูกกล้า", "Ground and Nature", [], 4096, 2500, 120, "UV"),
+ ("GRD23", G13.ground_shell_beach, "หาดเปลือกหอยและสาหร่าย", "Ground and Nature", [], 4096, 800, 20, "UV"),
+ ("GRD24", G13.ground_scree, "ลานหินแตกบนภูเขา", "Ground and Nature", [], 4096, 2500, 120, "UV"),
+ ("GRD25", G13.ground_petal_path, "ทางเดินกลีบดอกไม้ร่วง", "Ground and Nature", ['healer'], 4096, 1000, 12, "UV"),
+ ("GRD26", G13.ground_zen_gravel, "ลานกรวดคราดแบบเซน", "Ground and Nature", ['katana'], 4096, 4000, 90, "UV"),
+ ("GRD27", G13.ground_brambles, "พงหนามและลูกแบล็กเบอร์รี่", "Ground and Nature", [], 4096, 1500, 90, "UV"),
+ ("GRD28", G13.ground_peat_bog, "พรุมอสและหยาดน้ำค้าง", "Ground and Nature", [], 4096, 1200, 50, "UV"),
+ ("GRD29", G13.ground_rimstone, "บ่อน้ำพุร้อนขั้นบันได", "Ground and Nature", [], 4096, 4000, 150, "UV"),
+ ("GRD30", G13.ground_sulphur_vents, "ลานปล่องกำมะถันและโคลนเดือด", "Ground and Nature", [], 2048, 3500, 120, "UV"),
+ ("GRD31", G13.ground_reef, "สวนปะการังใต้น้ำ", "Ground and Nature", [], 4096, 2000, 150, "UV"),
+ ("GRD32", G13.ground_battlefield, "สมรภูมิโคลน โล่และลูกธนู", "Ground and Nature", [], 4096, 3500, 90, "UV"),
+ ("GRD33", G13.ground_hoard, "กองสมบัติเหรียญและอัญมณี", "Ground and Nature", [], 4096, 600, 20, "UV"),
+ ("GRD34", G13.ground_rubble, "ซากอิฐและไม้ระแนง", "Ground and Nature", [], 4096, 1800, 90, "UV"),
+ ("GRD35", G13.ground_stable_straw, "พื้นคอกปูฟาง", "Ground and Nature", [], 2048, 1200, 30, "UV"),
+ ("GRD36", G13.ground_desert_pavement, "ทะเลทรายกรวดเคลือบและกระดูก", "Ground and Nature", [], 4096, 1500, 35, "UV"),
+ ("GRD37", G13.ground_glacier, "ธารน้ำแข็งรอยแยก", "Ground and Nature", [], 4096, 8000, 500, "UV"),
+ ("GRD38", G13.ground_surf, "ฟองคลื่นซัดทราย", "Ground and Nature", [], 4096, 4000, 40, "UV"),
+ ("GRD39", G13.ground_ivy, "พรมไม้เลื้อยไอวี่", "Ground and Nature", [], 4096, 1200, 50, "UV"),
+ ("GRD40", G13.ground_blight, "ดินเน่าต้องคำสาป", "Ground and Nature", ['mage'], 4096, 2000, 90, "UV"),
 ]
 
 
@@ -608,7 +631,7 @@ def main():
     # positive control: a recoloured + shifted copy must be caught
     control = similarity(spec[0], spectrum(np.roll(t * .7, (17, 41), (0, 1)) / .7 for t in res[0][1]))
     manifest = dict(
-        project="Frostfall", batch="01-12", materials=len(entries), goal=375,
+        project="Frostfall", batch="01-13", materials=len(entries), goal=375,
         tools="Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
         packing="ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). "
                 "Height: 16-bit, also use for displacement.",

@@ -1,7 +1,7 @@
 {
  "project": "Frostfall",
- "batch": "01-12",
- "materials": 354,
+ "batch": "01-13",
+ "materials": 375,
  "goal": 375,
  "tools": "Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
  "packing": "ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). Height: 16-bit, also use for displacement.",
@@ -77,6 +77,10 @@
    [
     "WPN19",
     "WPN21"
+   ],
+   [
+    "FAB30",
+    "GRD22"
    ],
    [
     "WPN02",
@@ -213,6 +217,10 @@
    [
     "FAB15",
     "FAB33"
+   ],
+   [
+    "HAR13",
+    "GRD22"
    ],
    [
     "MET20",
@@ -5695,8 +5703,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "LEA02",
-     "similarity": 0.261
+     "id": "GRD29",
+     "similarity": 0.287
     }
    },
    "art_review": "pending",
@@ -7491,8 +7499,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "STN19",
-     "similarity": 0.256
+     "id": "GRD26",
+     "similarity": 0.303
     }
    },
    "art_review": "pending",
@@ -7865,8 +7873,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "FAB23",
-     "similarity": 0.309
+     "id": "GRD29",
+     "similarity": 0.407
     }
    },
    "art_review": "pending",
@@ -10127,8 +10135,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "STN07",
-     "similarity": 0.303
+     "id": "GRD29",
+     "similarity": 0.328
     }
    },
    "art_review": "pending",
@@ -11965,8 +11973,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "LEA02",
-     "similarity": 0.21
+     "id": "GRD26",
+     "similarity": 0.259
     }
    },
    "art_review": "pending",
@@ -12757,8 +12765,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "FAB30",
-     "similarity": 0.401
+     "id": "GRD22",
+     "similarity": 0.403
     }
    },
    "art_review": "pending",
@@ -13850,8 +13858,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "HAR13",
-     "similarity": 0.584
+     "id": "GRD22",
+     "similarity": 0.831
     }
    },
    "art_review": "pending",
@@ -15782,8 +15790,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "LEA02",
-     "similarity": 0.273
+     "id": "GRD28",
+     "similarity": 0.275
     }
    },
    "art_review": "pending",
@@ -18919,8 +18927,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "FAB30",
-     "similarity": 0.584
+     "id": "GRD22",
+     "similarity": 0.653
     }
    },
    "art_review": "pending",
@@ -18981,8 +18989,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "FAB30",
-     "similarity": 0.152
+     "id": "GRD22",
+     "similarity": 0.166
     }
    },
    "art_review": "pending",
@@ -20875,8 +20883,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "SKN10",
-     "similarity": 0.267
+     "id": "GRD26",
+     "similarity": 0.272
     }
    },
    "art_review": "pending",
@@ -23882,6 +23890,1381 @@
     "nearest_structure": {
      "id": "MET48",
      "similarity": 0.608
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD20",
+   "batch": 13,
+   "name_th": "ทุ่งเฮเทอร์ม่วง",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_heather",
+   "seed": 4454,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1200,
+   "relief_mm": 40,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD20/T_FF_GRD20_BaseColor.png",
+     "bytes": 1696153,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD20/T_FF_GRD20_Height.png",
+     "bytes": 1626404,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD20/T_FF_GRD20_Normal_DX.png",
+     "bytes": 2534534,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD20/T_FF_GRD20_ORM.png",
+     "bytes": 849796,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD20/T_FF_GRD20_Mask.png",
+     "bytes": 1033475,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/GRD20/T_FF_GRD20_Subsurface.png",
+     "bytes": 56054,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1304617,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.85,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     44,
+     68,
+     152
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN24",
+     "similarity": 0.187
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD21",
+   "batch": 13,
+   "name_th": "ลานเกลือแผ่นเหลี่ยม",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_salt_flat",
+   "seed": 4455,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 3000,
+   "relief_mm": 40,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD21/T_FF_GRD21_BaseColor.png",
+     "bytes": 845168,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD21/T_FF_GRD21_Height.png",
+     "bytes": 1536509,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD21/T_FF_GRD21_Normal_DX.png",
+     "bytes": 1131853,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD21/T_FF_GRD21_ORM.png",
+     "bytes": 475054,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD21/T_FF_GRD21_Mask.png",
+     "bytes": 916350,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/GRD21/T_FF_GRD21_Subsurface.png",
+     "bytes": 149577,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 338391,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 26.67,
+   "checks": {
+    "seam_max_ratio": 0.76,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     175,
+     202,
+     227
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "SKN25",
+     "similarity": 0.344
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD22",
+   "batch": 13,
+   "name_th": "แปลงไถปลูกกล้า",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_furrows",
+   "seed": 4456,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 2500,
+   "relief_mm": 120,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD22/T_FF_GRD22_BaseColor.png",
+     "bytes": 854679,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD22/T_FF_GRD22_Height.png",
+     "bytes": 1601444,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD22/T_FF_GRD22_Normal_DX.png",
+     "bytes": 2000937,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD22/T_FF_GRD22_ORM.png",
+     "bytes": 613053,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD22/T_FF_GRD22_Mask.png",
+     "bytes": 793020,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 701094,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.6,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     34,
+     51,
+     138
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB30",
+     "similarity": 0.831
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD23",
+   "batch": 13,
+   "name_th": "หาดเปลือกหอยและสาหร่าย",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_shell_beach",
+   "seed": 4457,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 800,
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD23/T_FF_GRD23_BaseColor.png",
+     "bytes": 1395815,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD23/T_FF_GRD23_Height.png",
+     "bytes": 1614103,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD23/T_FF_GRD23_Normal_DX.png",
+     "bytes": 1890059,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD23/T_FF_GRD23_ORM.png",
+     "bytes": 724986,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD23/T_FF_GRD23_Mask.png",
+     "bytes": 885318,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 741463,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.83,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     57,
+     169,
+     208
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN16",
+     "similarity": 0.242
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD24",
+   "batch": 13,
+   "name_th": "ลานหินแตกบนภูเขา",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_scree",
+   "seed": 4458,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 2500,
+   "relief_mm": 120,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD24/T_FF_GRD24_BaseColor.png",
+     "bytes": 1210017,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD24/T_FF_GRD24_Height.png",
+     "bytes": 1508934,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD24/T_FF_GRD24_Normal_DX.png",
+     "bytes": 1585464,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD24/T_FF_GRD24_ORM.png",
+     "bytes": 402426,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD24/T_FF_GRD24_Mask.png",
+     "bytes": 493492,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 533428,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.58,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     51,
+     118,
+     186
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET46",
+     "similarity": 0.216
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD25",
+   "batch": 13,
+   "name_th": "ทางเดินกลีบดอกไม้ร่วง",
+   "category": "Ground and Nature",
+   "classes": [
+    "healer"
+   ],
+   "generator": "mat_b13.ground_petal_path",
+   "seed": 4459,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1000,
+   "relief_mm": 12,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD25/T_FF_GRD25_BaseColor.png",
+     "bytes": 1278429,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD25/T_FF_GRD25_Height.png",
+     "bytes": 1562684,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD25/T_FF_GRD25_Normal_DX.png",
+     "bytes": 1374540,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD25/T_FF_GRD25_ORM.png",
+     "bytes": 433690,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD25/T_FF_GRD25_Mask.png",
+     "bytes": 788848,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/GRD25/T_FF_GRD25_Subsurface.png",
+     "bytes": 55306,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 976128,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.68,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     61,
+     105,
+     236
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN24",
+     "similarity": 0.256
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD26",
+   "batch": 13,
+   "name_th": "ลานกรวดคราดแบบเซน",
+   "category": "Ground and Nature",
+   "classes": [
+    "katana"
+   ],
+   "generator": "mat_b13.ground_zen_gravel",
+   "seed": 4460,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 4000,
+   "relief_mm": 90,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD26/T_FF_GRD26_BaseColor.png",
+     "bytes": 1644920,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD26/T_FF_GRD26_Height.png",
+     "bytes": 1679765,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD26/T_FF_GRD26_Normal_DX.png",
+     "bytes": 2004956,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD26/T_FF_GRD26_ORM.png",
+     "bytes": 581213,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD26/T_FF_GRD26_Mask.png",
+     "bytes": 935906,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 766710,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.96,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     79,
+     150,
+     212
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MAG08",
+     "similarity": 0.308
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD27",
+   "batch": 13,
+   "name_th": "พงหนามและลูกแบล็กเบอร์รี่",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_brambles",
+   "seed": 4461,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1500,
+   "relief_mm": 90,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD27/T_FF_GRD27_BaseColor.png",
+     "bytes": 1113679,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD27/T_FF_GRD27_Height.png",
+     "bytes": 1503773,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD27/T_FF_GRD27_Normal_DX.png",
+     "bytes": 2124432,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD27/T_FF_GRD27_ORM.png",
+     "bytes": 695597,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD27/T_FF_GRD27_Mask.png",
+     "bytes": 710250,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 885515,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.8,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     22,
+     43,
+     118
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN24",
+     "similarity": 0.214
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD28",
+   "batch": 13,
+   "name_th": "พรุมอสและหยาดน้ำค้าง",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_peat_bog",
+   "seed": 4462,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1200,
+   "relief_mm": 50,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD28/T_FF_GRD28_BaseColor.png",
+     "bytes": 1358933,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD28/T_FF_GRD28_Height.png",
+     "bytes": 1269123,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD28/T_FF_GRD28_Normal_DX.png",
+     "bytes": 1826715,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD28/T_FF_GRD28_ORM.png",
+     "bytes": 733483,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD28/T_FF_GRD28_Mask.png",
+     "bytes": 836526,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/GRD28/T_FF_GRD28_Subsurface.png",
+     "bytes": 72541,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 920397,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.89,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     31,
+     57,
+     143
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB58",
+     "similarity": 0.341
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD29",
+   "batch": 13,
+   "name_th": "บ่อน้ำพุร้อนขั้นบันได",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_rimstone",
+   "seed": 4463,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 4000,
+   "relief_mm": 150,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD29/T_FF_GRD29_BaseColor.png",
+     "bytes": 1101219,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD29/T_FF_GRD29_Height.png",
+     "bytes": 592742,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD29/T_FF_GRD29_Normal_DX.png",
+     "bytes": 532799,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD29/T_FF_GRD29_ORM.png",
+     "bytes": 378133,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD29/T_FF_GRD29_Mask.png",
+     "bytes": 536387,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/GRD29/T_FF_GRD29_Subsurface.png",
+     "bytes": 122926,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 578557,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.68,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     126,
+     174,
+     223
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN12",
+     "similarity": 0.407
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD30",
+   "batch": 13,
+   "name_th": "ลานปล่องกำมะถันและโคลนเดือด",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_sulphur_vents",
+   "seed": 4464,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 3500,
+   "relief_mm": 120,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD30/T_FF_GRD30_BaseColor.png",
+     "bytes": 783221,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD30/T_FF_GRD30_Height.png",
+     "bytes": 1271405,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD30/T_FF_GRD30_Normal_DX.png",
+     "bytes": 1190781,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD30/T_FF_GRD30_ORM.png",
+     "bytes": 513039,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD30/T_FF_GRD30_Mask.png",
+     "bytes": 807666,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 406938,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.49,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     110,
+     150,
+     211
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "GRD12",
+     "similarity": 0.37
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD31",
+   "batch": 13,
+   "name_th": "สวนปะการังใต้น้ำ",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_reef",
+   "seed": 4465,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 2000,
+   "relief_mm": 150,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD31/T_FF_GRD31_BaseColor.png",
+     "bytes": 1435131,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD31/T_FF_GRD31_Height.png",
+     "bytes": 1550404,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD31/T_FF_GRD31_Normal_DX.png",
+     "bytes": 2124656,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD31/T_FF_GRD31_ORM.png",
+     "bytes": 701459,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD31/T_FF_GRD31_Mask.png",
+     "bytes": 637662,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/GRD31/T_FF_GRD31_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 937809,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.59,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     52,
+     138,
+     216
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN12",
+     "similarity": 0.348
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD32",
+   "batch": 13,
+   "name_th": "สมรภูมิโคลน โล่และลูกธนู",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_battlefield",
+   "seed": 4466,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 3500,
+   "relief_mm": 90,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD32/T_FF_GRD32_BaseColor.png",
+     "bytes": 936078,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD32/T_FF_GRD32_Height.png",
+     "bytes": 1163429,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD32/T_FF_GRD32_Normal_DX.png",
+     "bytes": 973740,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD32/T_FF_GRD32_ORM.png",
+     "bytes": 477538,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD32/T_FF_GRD32_Mask.png",
+     "bytes": 527824,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 525141,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.46,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     32,
+     62,
+     148
+    ],
+    "albedo_dielectric_in_range": true,
+    "albedo_metal_p2_p50_p98": [
+     111,
+     151,
+     167
+    ],
+    "albedo_metal_in_range": true,
+    "nearest_structure": {
+     "id": "MET34",
+     "similarity": 0.332
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD33",
+   "batch": 13,
+   "name_th": "กองสมบัติเหรียญและอัญมณี",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_hoard",
+   "seed": 4467,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 600,
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD33/T_FF_GRD33_BaseColor.png",
+     "bytes": 1450769,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD33/T_FF_GRD33_Height.png",
+     "bytes": 1248979,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD33/T_FF_GRD33_Normal_DX.png",
+     "bytes": 1860512,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD33/T_FF_GRD33_ORM.png",
+     "bytes": 651842,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD33/T_FF_GRD33_Mask.png",
+     "bytes": 812174,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/GRD33/T_FF_GRD33_Subsurface.png",
+     "bytes": 8593,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 996903,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.69,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     9,
+     83,
+     221
+    ],
+    "albedo_dielectric_in_range": true,
+    "albedo_metal_p2_p50_p98": [
+     52,
+     130,
+     208
+    ],
+    "albedo_metal_in_range": true,
+    "nearest_structure": {
+     "id": "MAG14",
+     "similarity": 0.174
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD34",
+   "batch": 13,
+   "name_th": "ซากอิฐและไม้ระแนง",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_rubble",
+   "seed": 4468,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1800,
+   "relief_mm": 90,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD34/T_FF_GRD34_BaseColor.png",
+     "bytes": 1376428,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD34/T_FF_GRD34_Height.png",
+     "bytes": 1576948,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD34/T_FF_GRD34_Normal_DX.png",
+     "bytes": 2018901,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD34/T_FF_GRD34_ORM.png",
+     "bytes": 571832,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD34/T_FF_GRD34_Mask.png",
+     "bytes": 646414,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 774842,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.67,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     56,
+     123,
+     192
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN07",
+     "similarity": 0.251
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD35",
+   "batch": 13,
+   "name_th": "พื้นคอกปูฟาง",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_stable_straw",
+   "seed": 4469,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 1200,
+   "relief_mm": 30,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD35/T_FF_GRD35_BaseColor.png",
+     "bytes": 1710348,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD35/T_FF_GRD35_Height.png",
+     "bytes": 1888332,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD35/T_FF_GRD35_Normal_DX.png",
+     "bytes": 2684406,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD35/T_FF_GRD35_ORM.png",
+     "bytes": 932198,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD35/T_FF_GRD35_Mask.png",
+     "bytes": 1231487,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1342421,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.92,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     50,
+     110,
+     185
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN12",
+     "similarity": 0.27
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD36",
+   "batch": 13,
+   "name_th": "ทะเลทรายกรวดเคลือบและกระดูก",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_desert_pavement",
+   "seed": 4470,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1500,
+   "relief_mm": 35,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD36/T_FF_GRD36_BaseColor.png",
+     "bytes": 1004710,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD36/T_FF_GRD36_Height.png",
+     "bytes": 1296245,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD36/T_FF_GRD36_Normal_DX.png",
+     "bytes": 1244602,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD36/T_FF_GRD36_ORM.png",
+     "bytes": 459194,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD36/T_FF_GRD36_Mask.png",
+     "bytes": 708405,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 655052,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.87,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     47,
+     119,
+     189
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "LEA02",
+     "similarity": 0.379
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD37",
+   "batch": 13,
+   "name_th": "ธารน้ำแข็งรอยแยก",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_glacier",
+   "seed": 4471,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 8000,
+   "relief_mm": 500,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD37/T_FF_GRD37_BaseColor.png",
+     "bytes": 663081,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD37/T_FF_GRD37_Height.png",
+     "bytes": 1390172,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD37/T_FF_GRD37_Normal_DX.png",
+     "bytes": 1443184,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD37/T_FF_GRD37_ORM.png",
+     "bytes": 621908,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD37/T_FF_GRD37_Mask.png",
+     "bytes": 665519,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/GRD37/T_FF_GRD37_Subsurface.png",
+     "bytes": 63786,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 492868,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 1.0,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     74,
+     213,
+     245
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET28",
+     "similarity": 0.224
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD38",
+   "batch": 13,
+   "name_th": "ฟองคลื่นซัดทราย",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_surf",
+   "seed": 4472,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 4000,
+   "relief_mm": 40,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD38/T_FF_GRD38_BaseColor.png",
+     "bytes": 1275534,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD38/T_FF_GRD38_Height.png",
+     "bytes": 1380494,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD38/T_FF_GRD38_Normal_DX.png",
+     "bytes": 956003,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD38/T_FF_GRD38_ORM.png",
+     "bytes": 599605,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD38/T_FF_GRD38_Mask.png",
+     "bytes": 1076700,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 529381,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.7,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     121,
+     136,
+     239
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN02",
+     "similarity": 0.552
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD39",
+   "batch": 13,
+   "name_th": "พรมไม้เลื้อยไอวี่",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b13.ground_ivy",
+   "seed": 4473,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1200,
+   "relief_mm": 50,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD39/T_FF_GRD39_BaseColor.png",
+     "bytes": 1468999,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD39/T_FF_GRD39_Height.png",
+     "bytes": 1505695,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD39/T_FF_GRD39_Normal_DX.png",
+     "bytes": 1801767,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD39/T_FF_GRD39_ORM.png",
+     "bytes": 541176,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD39/T_FF_GRD39_Mask.png",
+     "bytes": 677879,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/GRD39/T_FF_GRD39_Subsurface.png",
+     "bytes": 29074,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 987162,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.82,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     22,
+     75,
+     179
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN35",
+     "similarity": 0.211
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD40",
+   "batch": 13,
+   "name_th": "ดินเน่าต้องคำสาป",
+   "category": "Ground and Nature",
+   "classes": [
+    "mage"
+   ],
+   "generator": "mat_b13.ground_blight",
+   "seed": 4474,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 2000,
+   "relief_mm": 90,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD40/T_FF_GRD40_BaseColor.png",
+     "bytes": 1194647,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD40/T_FF_GRD40_Height.png",
+     "bytes": 1615384,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD40/T_FF_GRD40_Normal_DX.png",
+     "bytes": 2090727,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD40/T_FF_GRD40_ORM.png",
+     "bytes": 809749,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD40/T_FF_GRD40_Mask.png",
+     "bytes": 871606,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/GRD40/T_FF_GRD40_Emissive.png",
+     "bytes": 263856,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/GRD40/T_FF_GRD40_Subsurface.png",
+     "bytes": 166054,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1112296,
+   "vram_mib_delivered_est": 8.0,
+   "vram_mib_target_est": 128.0,
+   "checks": {
+    "seam_max_ratio": 0.78,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     45,
+     66,
+     121
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB23",
+     "similarity": 0.161
     }
    },
    "art_review": "pending",
