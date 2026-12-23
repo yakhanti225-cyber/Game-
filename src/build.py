@@ -15,6 +15,7 @@ import mat_b3 as D
 import mat_b4 as E
 import mat_b5 as G5
 import mat_b6 as G6
+import mat_b7 as G7
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -206,6 +207,30 @@ M = [
  ("GRD19", G6.ground_fern_carpet, "พื้นป่าเฟิร์น", "Ground and Nature", [], 2048, 2000, 200, "UV"),
  ("MAG11", G6.magic_vortex, "วังวนประตูมิติ", "Magical Materials", ['mage', 'spellblade'], 2048, 1500, 100, "atlas"),
  ("MAG12", G6.magic_geode, "โพรงผลึกอเมทิสต์", "Magical Materials", ['mage'], 2048, 400, 40, "UV"),
+ # ---- batch 07 (index >= 180): weapons
+ ("WPN23", G7.wpn_grimoire, "ปกคัมภีร์เวทประดับอัญมณี", "Weapons", ['mage', 'spellblade'], 4096, 300, 12, "UV"),
+ ("WPN24", G7.wpn_nebula_orb, "ลูกแก้วเวทเนบิวลา", "Weapons", ['mage'], 2048, 150, 1, "UV"),
+ ("WPN25", G7.wpn_rune_staff, "ไม้เท้าสลักรูนเรืองแสง", "Weapons", ['mage'], 4096, 160, 5, "UV"),
+ ("WPN26", G7.wpn_gem_setting, "หัวคทาฝังอัญมณีเรือนทอง", "Weapons", ['mage', 'healer'], 4096, 120, 6, "UV"),
+ ("WPN27", G7.wpn_talisman, "แผ่นยันต์คาถา", "Weapons", ['mage', 'healer', 'spellblade'], 2048, 300, 3, "UV"),
+ ("WPN28", G7.wpn_prayer_bell, "ระฆังมนตร์ตอกลายบัว", "Weapons", ['healer'], 2048, 200, 6, "UV"),
+ ("WPN29", G7.wpn_nacre_mosaic, "คทาประดับมุก", "Weapons", ['healer', 'mage'], 4096, 140, 2, "UV"),
+ ("WPN30", G7.wpn_censer, "กระถางกำยานฉลุ", "Weapons", ['healer'], 2048, 160, 6, "UV"),
+ ("WPN31", G7.wpn_blossom_staff, "ไม้เท้าพฤกษาออกดอก", "Weapons", ['healer', 'mage'], 4096, 200, 10, "UV"),
+ ("WPN32", G7.wpn_cast_iron, "กระทะเหล็กหล่อคร่ำน้ำมัน", "Weapons", ['chef'], 2048, 600, 20, "UV"),
+ ("WPN33", G7.wpn_tenderizer, "หัวค้อนทุบเนื้อฟันพีระมิด", "Weapons", ['chef', 'tank'], 2048, 100, 8, "UV"),
+ ("WPN34", G7.wpn_enamelware, "กระบวยเคลือบอีนาเมลกะเทาะ", "Weapons", ['chef'], 2048, 200, 2, "UV"),
+ ("WPN35", G7.wpn_stabilised_handle, "ด้ามมีดไม้อัดเรซินฝังหมุด", "Weapons", ['chef', 'rogue'], 4096, 100, 0.5, "UV"),
+ ("WPN36", G7.wpn_etched_scales, "ใบกริชกัดลายเกล็ดงู", "Weapons", ['rogue'], 4096, 100, 0.8, "UV"),
+ ("WPN37", G7.wpn_shuriken, "ชุดดาวกระจาย", "Weapons", ['rogue'], 2048, 400, 8, "UV"),
+ ("WPN38", G7.wpn_bandolier, "สายคาดมีดซัด", "Weapons", ['rogue', 'archer'], 4096, 400, 10, "UV"),
+ ("WPN39", G7.wpn_fire_pot, "หม้อดินระเบิดเพลิงหุ้มตาข่าย", "Weapons", ['rogue', 'chef'], 2048, 300, 12, "UV"),
+ ("WPN40", G7.wpn_glass_toothed, "กระบองฟันหินแก้ว", "Weapons", ['rogue', 'fist', 'sword'], 2048, 300, 14, "UV"),
+ ("WPN41", G7.wpn_knuckle_plates, "สนับมือทองเหลืองติดปุ่ม", "Weapons", ['fist'], 4096, 200, 12, "UV"),
+ ("WPN42", G7.wpn_lance_paint, "ด้ามทวนม้าเขียนลายเกลียว", "Weapons", ['knight'], 2048, 400, 3, "UV"),
+ ("WPN43", G7.wpn_wave_inlay, "กระบังดาบเหล็กฝังลายคลื่น", "Weapons", ['katana'], 4096, 100, 1.2, "UV"),
+ ("WPN44", G7.wpn_shield_boss, "โล่ครอบเหล็กกลาง", "Weapons", ['tank', 'knight', 'sword'], 2048, 900, 60, "UV"),
+ ("WPN45", G7.wpn_quiver_nocks, "กระบอกลูกธนูมองจากปาก", "Weapons", ['archer', 'marcher'], 2048, 200, 25, "UV"),
 ]
 
 
@@ -363,7 +388,7 @@ def main():
     # positive control: a recoloured + shifted copy must be caught
     control = similarity(res[0][1], tuple(np.roll(t * .7, (17, 41), (0, 1)) / .7 for t in res[0][1]))
     manifest = dict(
-        project="Frostfall", batch="01-06", materials=len(entries), goal=375,
+        project="Frostfall", batch="01-07", materials=len(entries), goal=375,
         tools="Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
         packing="ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). "
                 "Height: 16-bit, also use for displacement.",
