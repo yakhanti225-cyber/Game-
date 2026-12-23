@@ -1,0 +1,1245 @@
+{
+ "batch": "Batch 01: Locomotion + Combat Core",
+ "content": "skeleton motion only",
+ "counts": {
+  "fbx_clips": 31,
+  "unique": 27,
+  "mirrored": 4,
+  "verified_in_blender": 31,
+  "imported_in_unreal": 0,
+  "tested_in_unreal": 0
+ },
+ "target": {
+  "Combat": {
+   "target": 180,
+   "unique_done": 9
+  },
+  "Locomotion": {
+   "target": 50,
+   "unique_done": 17
+  },
+  "Environmental Interaction": {
+   "target": 45,
+   "unique_done": 0
+  },
+  "Emotion & Body Language": {
+   "target": 35,
+   "unique_done": 0
+  },
+  "Damage & Death": {
+   "target": 30,
+   "unique_done": 1
+  },
+  "Male/Female variants": {
+   "target": 40,
+   "unique_done": 0
+  },
+  "Race variants": {
+   "target": 40,
+   "unique_done": 0
+  }
+ },
+ "target_total": 420,
+ "missing": {
+  "Locomotion": [
+   "Idle variants",
+   "Run (between Jog and Sprint)",
+   "Walk in the other 6 directions",
+   "Sprint start/stop",
+   "Walk start/stop",
+   "Pivot 180",
+   "Turn in place 180",
+   "Hard landing",
+   "Dodge",
+   "Roll",
+   "Stumble",
+   "Swim",
+   "Climb",
+   "Vault",
+   "Stairs up/down",
+   "Slopes",
+   "Exhausted",
+   "Injured"
+  ],
+  "Combat": [
+   "Class sets for: fist, magic sword, katana, European sword, dagger thief, mage, healer, chef, archer, magic archer, tank",
+   "Swordsman: skills, air attacks, dodge attacks, parry, counter, finisher, draw/sheathe"
+  ],
+  "Environmental Interaction": [
+   "all"
+  ],
+  "Emotion & Body Language": [
+   "all"
+  ],
+  "Damage & Death": [
+   "Hit back/left/right, heavy hit, knockdown, get-up, stun, death"
+  ],
+  "Male/Female variants": [
+   "all"
+  ],
+  "Race variants": [
+   "all: needs the real race list from the game project"
+  ]
+ },
+ "clips": [
+  {
+   "name": "A_FF_Loco_Idle",
+   "file": "FBX/Animations/A_FF_Loco_Idle.fbx",
+   "category": "Locomotion",
+   "label_th": "ยืนพัก",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 241,
+   "fps": 60,
+   "seconds": 4.0,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 0.2,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Walk_F",
+   "file": "FBX/Animations/A_FF_Loco_Walk_F.fbx",
+   "category": "Locomotion",
+   "label_th": "เดินไปหน้า",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 64,
+   "fps": 60,
+   "seconds": 1.05,
+   "root_motion_cm": [
+    144.9,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.1167
+   ],
+   "foot_plants_r_s": [
+    0.65
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.26,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 8.0,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Walk_B",
+   "file": "FBX/Animations/A_FF_Loco_Walk_B.fbx",
+   "category": "Locomotion",
+   "label_th": "เดินถอยหลัง",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 64,
+   "fps": 60,
+   "seconds": 1.05,
+   "root_motion_cm": [
+    -110.2,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [
+    0.5333
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.01,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 7.0,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Jog_F",
+   "file": "FBX/Animations/A_FF_Loco_Jog_F.fbx",
+   "category": "Locomotion",
+   "label_th": "วิ่งเหยาะไปหน้า",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 43,
+   "fps": 60,
+   "seconds": 0.7,
+   "root_motion_cm": [
+    266.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.05
+   ],
+   "foot_plants_r_s": [
+    0.4
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 12.2,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Jog_FL",
+   "file": "FBX/Animations/A_FF_Loco_Jog_FL.fbx",
+   "category": "Locomotion",
+   "label_th": "วิ่งเหยาะเฉียงหน้าซ้าย",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 43,
+   "fps": 60,
+   "seconds": 0.7,
+   "root_motion_cm": [
+    164.2,
+    164.2,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.05
+   ],
+   "foot_plants_r_s": [
+    0.4
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 10.4,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Jog_FR",
+   "file": "FBX/Animations/A_FF_Loco_Jog_FR.fbx",
+   "category": "Locomotion",
+   "label_th": "วิ่งเหยาะเฉียงหน้าขวา",
+   "mirror_of": "A_FF_Loco_Jog_FL",
+   "loop": true,
+   "frames": 43,
+   "fps": 60,
+   "seconds": 0.7,
+   "root_motion_cm": [
+    164.2,
+    -164.2,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.05
+   ],
+   "foot_plants_r_s": [
+    0.4
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 10.4,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Jog_L",
+   "file": "FBX/Animations/A_FF_Loco_Jog_L.fbx",
+   "category": "Locomotion",
+   "label_th": "วิ่งเหยาะไปทางซ้าย",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 38,
+   "fps": 60,
+   "seconds": 0.617,
+   "root_motion_cm": [
+    0.0,
+    185.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [
+    0.3167
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.02,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 10.0,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Jog_R",
+   "file": "FBX/Animations/A_FF_Loco_Jog_R.fbx",
+   "category": "Locomotion",
+   "label_th": "วิ่งเหยาะไปทางขวา",
+   "mirror_of": "A_FF_Loco_Jog_L",
+   "loop": true,
+   "frames": 38,
+   "fps": 60,
+   "seconds": 0.617,
+   "root_motion_cm": [
+    0.0,
+    -185.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [
+    0.3167
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.02,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 10.0,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Jog_BL",
+   "file": "FBX/Animations/A_FF_Loco_Jog_BL.fbx",
+   "category": "Locomotion",
+   "label_th": "วิ่งเหยาะเฉียงหลังซ้าย",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 38,
+   "fps": 60,
+   "seconds": 0.617,
+   "root_motion_cm": [
+    -117.7,
+    117.7,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.0333
+   ],
+   "foot_plants_r_s": [
+    0.35
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.02,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 10.2,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Jog_BR",
+   "file": "FBX/Animations/A_FF_Loco_Jog_BR.fbx",
+   "category": "Locomotion",
+   "label_th": "วิ่งเหยาะเฉียงหลังขวา",
+   "mirror_of": "A_FF_Loco_Jog_BL",
+   "loop": true,
+   "frames": 38,
+   "fps": 60,
+   "seconds": 0.617,
+   "root_motion_cm": [
+    -117.7,
+    -117.7,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.0333
+   ],
+   "foot_plants_r_s": [
+    0.35
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.02,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 10.1,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Jog_B",
+   "file": "FBX/Animations/A_FF_Loco_Jog_B.fbx",
+   "category": "Locomotion",
+   "label_th": "วิ่งเหยาะถอยหลัง",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 38,
+   "fps": 60,
+   "seconds": 0.617,
+   "root_motion_cm": [
+    -166.5,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.0333
+   ],
+   "foot_plants_r_s": [
+    0.35
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.02,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 10.3,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Sprint_F",
+   "file": "FBX/Animations/A_FF_Loco_Sprint_F.fbx",
+   "category": "Locomotion",
+   "label_th": "วิ่งเต็มฝีเท้า",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 32,
+   "fps": 60,
+   "seconds": 0.517,
+   "root_motion_cm": [
+    335.8,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 18.7,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Jog_Start",
+   "file": "FBX/Animations/A_FF_Loco_Jog_Start.fbx",
+   "category": "Locomotion",
+   "label_th": "ออกตัววิ่ง",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 68,
+   "fps": 60,
+   "seconds": 1.117,
+   "root_motion_cm": [
+    276.1,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.4667
+   ],
+   "foot_plants_r_s": [
+    0.8167
+   ],
+   "starts_from": "Loco_Idle",
+   "ends_in": "Loco_Jog_F",
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 19.3,
+   "start_gap_cm": 0.01,
+   "end_gap_cm": 0.1,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Jog_Stop",
+   "file": "FBX/Animations/A_FF_Loco_Jog_Stop.fbx",
+   "category": "Locomotion",
+   "label_th": "หยุดวิ่ง",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 91,
+   "fps": 60,
+   "seconds": 1.5,
+   "root_motion_cm": [
+    167.2,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.05,
+    0.9
+   ],
+   "foot_plants_r_s": [
+    0.45,
+    1.1333
+   ],
+   "starts_from": "Loco_Jog_F",
+   "ends_in": "Loco_Idle",
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 12.8,
+   "start_gap_cm": 0.55,
+   "end_gap_cm": 0.01,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Turn_L90",
+   "file": "FBX/Animations/A_FF_Loco_Turn_L90.fbx",
+   "category": "Locomotion",
+   "label_th": "หมุนตัวซ้าย 90°",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 73,
+   "fps": 60,
+   "seconds": 1.2,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 90.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.4667
+   ],
+   "foot_plants_r_s": [
+    0.9
+   ],
+   "starts_from": "Loco_Idle",
+   "ends_in": "Loco_Idle",
+   "foot_slide_cm": 0.06,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 8.2,
+   "start_gap_cm": 0.01,
+   "end_gap_cm": 0.01,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Loco_Turn_R90",
+   "file": "FBX/Animations/A_FF_Loco_Turn_R90.fbx",
+   "category": "Locomotion",
+   "label_th": "หมุนตัวขวา 90°",
+   "mirror_of": "A_FF_Loco_Turn_L90",
+   "loop": false,
+   "frames": 73,
+   "fps": 60,
+   "seconds": 1.2,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": -90.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.9
+   ],
+   "foot_plants_r_s": [
+    0.4667
+   ],
+   "starts_from": "Loco_Idle",
+   "ends_in": "Loco_Idle",
+   "foot_slide_cm": 0.07,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 8.2,
+   "start_gap_cm": 0.01,
+   "end_gap_cm": 0.01,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Crouch_Idle",
+   "file": "FBX/Animations/A_FF_Crouch_Idle.fbx",
+   "category": "Locomotion",
+   "label_th": "ย่อตัวอยู่กับที่",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 181,
+   "fps": 60,
+   "seconds": 3.0,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 0.2,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Crouch_Walk_F",
+   "file": "FBX/Animations/A_FF_Crouch_Walk_F.fbx",
+   "category": "Locomotion",
+   "label_th": "ย่อตัวเดิน",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 61,
+   "fps": 60,
+   "seconds": 1.0,
+   "root_motion_cm": [
+    125.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.1167
+   ],
+   "foot_plants_r_s": [
+    0.6167
+   ],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 10.7,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Jump_Start",
+   "file": "FBX/Animations/A_FF_Jump_Start.fbx",
+   "category": "Locomotion",
+   "label_th": "กระโดด: ออกตัว",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 49,
+   "fps": 60,
+   "seconds": 0.8,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": "Loco_Idle",
+   "ends_in": "Jump_Loop",
+   "foot_slide_cm": 0.04,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 19.7,
+   "start_gap_cm": 0.01,
+   "end_gap_cm": 0.05,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Jump_Loop",
+   "file": "FBX/Animations/A_FF_Jump_Loop.fbx",
+   "category": "Locomotion",
+   "label_th": "กระโดด: ลอยตัว",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 49,
+   "fps": 60,
+   "seconds": 0.8,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 0.8,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Jump_Land",
+   "file": "FBX/Animations/A_FF_Jump_Land.fbx",
+   "category": "Locomotion",
+   "label_th": "กระโดด: ลงพื้น",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 61,
+   "fps": 60,
+   "seconds": 1.0,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.15
+   ],
+   "foot_plants_r_s": [
+    0.15
+   ],
+   "starts_from": "Jump_Loop",
+   "ends_in": "Loco_Idle",
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 0,
+   "blade_body_clearance_cm": null,
+   "max_bone_step_deg": 17.2,
+   "start_gap_cm": 0.05,
+   "end_gap_cm": 0.01,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Sword_Idle",
+   "file": "FBX/Animations/A_FF_Sword_Idle.fbx",
+   "category": "Combat",
+   "label_th": "ตั้งท่าดาบ",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 289,
+   "fps": 60,
+   "seconds": 4.8,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 9.1,
+   "blade_body_clearance_cm": 25.4,
+   "max_bone_step_deg": 0.3,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Sword_Light_01",
+   "file": "FBX/Animations/A_FF_Sword_Light_01.fbx",
+   "category": "Combat",
+   "label_th": "ฟันเบา 1 เฉียงลง",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 79,
+   "fps": 60,
+   "seconds": 1.3,
+   "root_motion_cm": [
+    37.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": [
+    0.45,
+    0.55
+   ],
+   "combo_window_s": 0.72,
+   "foot_plants_l_s": [
+    0.5167
+   ],
+   "foot_plants_r_s": [
+    1.1333
+   ],
+   "starts_from": "Sword_Idle",
+   "ends_in": "Sword_Idle",
+   "foot_slide_cm": 0.03,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 35.2,
+   "blade_body_clearance_cm": 9.5,
+   "max_bone_step_deg": 29.2,
+   "start_gap_cm": 0.01,
+   "end_gap_cm": 0.01,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Sword_Light_02",
+   "file": "FBX/Animations/A_FF_Sword_Light_02.fbx",
+   "category": "Combat",
+   "label_th": "ฟันเบา 2 กวาดกลับ",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 80,
+   "fps": 60,
+   "seconds": 1.317,
+   "root_motion_cm": [
+    78.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": [
+    0.3,
+    0.41
+   ],
+   "combo_window_s": 0.58,
+   "foot_plants_l_s": [
+    1.0667
+   ],
+   "foot_plants_r_s": [
+    0.3667,
+    1.25
+   ],
+   "starts_from": "combo:Sword_Light_01@0.72",
+   "ends_in": "Sword_Idle",
+   "foot_slide_cm": 0.1,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 35.5,
+   "blade_body_clearance_cm": 27.1,
+   "max_bone_step_deg": 20.5,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.01,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Sword_Light_03",
+   "file": "FBX/Animations/A_FF_Sword_Light_03.fbx",
+   "category": "Combat",
+   "label_th": "ฟันเบา 3 ผ่าลง",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 91,
+   "fps": 60,
+   "seconds": 1.5,
+   "root_motion_cm": [
+    59.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": [
+    0.46,
+    0.57
+   ],
+   "combo_window_s": 0.78,
+   "foot_plants_l_s": [
+    0.5333
+   ],
+   "foot_plants_r_s": [
+    1.35
+   ],
+   "starts_from": "combo:Sword_Light_02@0.58",
+   "ends_in": "Sword_Idle",
+   "foot_slide_cm": 0.04,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 37.2,
+   "blade_body_clearance_cm": 12.7,
+   "max_bone_step_deg": 26.0,
+   "start_gap_cm": 0.0,
+   "end_gap_cm": 0.01,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Sword_Heavy_01",
+   "file": "FBX/Animations/A_FF_Sword_Heavy_01.fbx",
+   "category": "Combat",
+   "label_th": "ฟันหนัก ก้าวพุ่ง",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 139,
+   "fps": 60,
+   "seconds": 2.3,
+   "root_motion_cm": [
+    133.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": [
+    0.94,
+    1.06
+   ],
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.6667,
+    2.0167
+   ],
+   "foot_plants_r_s": [
+    0.2,
+    1.0167,
+    2.2167
+   ],
+   "starts_from": "Sword_Idle",
+   "ends_in": "Sword_Idle",
+   "foot_slide_cm": 0.01,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 31.0,
+   "blade_body_clearance_cm": 8.8,
+   "max_bone_step_deg": 24.0,
+   "start_gap_cm": 0.01,
+   "end_gap_cm": 0.01,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Sword_Guard_Enter",
+   "file": "FBX/Animations/A_FF_Sword_Guard_Enter.fbx",
+   "category": "Combat",
+   "label_th": "ยกดาบกัน",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 22,
+   "fps": 60,
+   "seconds": 0.35,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": "Sword_Idle",
+   "ends_in": "Sword_Guard_Loop",
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 29.5,
+   "blade_body_clearance_cm": 21.1,
+   "max_bone_step_deg": 21.6,
+   "start_gap_cm": 0.01,
+   "end_gap_cm": 0.01,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Sword_Guard_Loop",
+   "file": "FBX/Animations/A_FF_Sword_Guard_Loop.fbx",
+   "category": "Combat",
+   "label_th": "กันค้าง",
+   "mirror_of": null,
+   "loop": true,
+   "frames": 241,
+   "fps": 60,
+   "seconds": 4.0,
+   "root_motion_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [],
+   "foot_plants_r_s": [],
+   "starts_from": null,
+   "ends_in": null,
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 25.5,
+   "blade_body_clearance_cm": 20.2,
+   "max_bone_step_deg": 0.2,
+   "start_gap_cm": null,
+   "end_gap_cm": null,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Sword_Guard_Hit",
+   "file": "FBX/Animations/A_FF_Sword_Guard_Hit.fbx",
+   "category": "Combat",
+   "label_th": "กันแล้วโดนกระแทก",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 40,
+   "fps": 60,
+   "seconds": 0.65,
+   "root_motion_cm": [
+    -8.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.3
+   ],
+   "foot_plants_r_s": [
+    0.3833
+   ],
+   "starts_from": "Sword_Guard_Loop",
+   "ends_in": "Sword_Guard_Loop",
+   "foot_slide_cm": 0.01,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 30.8,
+   "blade_body_clearance_cm": 8.7,
+   "max_bone_step_deg": 5.6,
+   "start_gap_cm": 0.01,
+   "end_gap_cm": 0.01,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Sword_Backstep",
+   "file": "FBX/Animations/A_FF_Sword_Backstep.fbx",
+   "category": "Combat",
+   "label_th": "กระโดดถอยหลบ",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 64,
+   "fps": 60,
+   "seconds": 1.05,
+   "root_motion_cm": [
+    -150.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.55
+   ],
+   "foot_plants_r_s": [
+    0.4167
+   ],
+   "starts_from": "Sword_Idle",
+   "ends_in": "Sword_Idle",
+   "foot_slide_cm": 0.0,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 23.6,
+   "blade_body_clearance_cm": 24.6,
+   "max_bone_step_deg": 11.9,
+   "start_gap_cm": 0.01,
+   "end_gap_cm": 0.01,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  },
+  {
+   "name": "A_FF_Sword_Hit_Front",
+   "file": "FBX/Animations/A_FF_Sword_Hit_Front.fbx",
+   "category": "Damage & Death",
+   "label_th": "โดนตีจากด้านหน้า",
+   "mirror_of": null,
+   "loop": false,
+   "frames": 61,
+   "fps": 60,
+   "seconds": 1.0,
+   "root_motion_cm": [
+    -32.0,
+    0.0,
+    0.0
+   ],
+   "root_yaw_deg": 0.0,
+   "hit_window_s": null,
+   "combo_window_s": null,
+   "foot_plants_l_s": [
+    0.3167,
+    0.7
+   ],
+   "foot_plants_r_s": [
+    0.3
+   ],
+   "starts_from": "Sword_Idle",
+   "ends_in": "Sword_Idle",
+   "foot_slide_cm": 0.1,
+   "floor_penetration_cm": 0.0,
+   "wrist_bend_deg": 10.4,
+   "blade_body_clearance_cm": 19.7,
+   "max_bone_step_deg": 17.7,
+   "start_gap_cm": 0.01,
+   "end_gap_cm": 0.01,
+   "created": true,
+   "verified_in_blender": true,
+   "imported_in_unreal": false,
+   "tested_in_unreal": false
+  }
+ ]
+}
