@@ -18,6 +18,7 @@ import mat_b6 as G6
 import mat_b7 as G7
 import mat_b8 as G8
 import mat_b9 as G9
+import mat_b10 as G10
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -292,13 +293,41 @@ M = [
  ("MET48", G9.met_tortoise_plates, "เกราะแผ่นหกเหลี่ยมเย็บผ้า", "Metal and Armor", ['katana'], 4096, 200, 4, "UV"),
  ("MET49", G9.met_punched_tin, "สังกะสีตอกรูลายดาว", "Metal and Armor", ['chef'], 2048, 350, 3, "UV"),
  ("MET50", G9.met_crucible_crust, "โลหะหลอมจับผิว", "Metal and Armor", [], 2048, 250, 6, "UV"),
+ # ---- batch 10 (index >= 260)
+ ("SKN15", G10.skin_drowned, "ผิวศพจมน้ำเปื่อยย่น", "Character Skin", [], 4096, 60, 0.6, "UV"),
+ ("SKN16", G10.skin_vampire_marbled, "ผิวแวมไพร์ซีดลายเส้นเลือด", "Character Skin", [], 4096, 60, 0.2, "UV"),
+ ("SKN17", G10.skin_troll_stone, "ผิวโทรลล์แข็งเป็นหิน", "Character Skin", [], 4096, 250, 6, "UV"),
+ ("SKN18", G10.skin_tattoo_knot, "ผิวสักลายเชือกถัก", "Character Skin", ['fist', 'archer'], 4096, 200, 0.2, "UV"),
+ ("SKN19", G10.skin_striae, "ผิวแตกลายบนกล้ามเนื้อ", "Character Skin", ['tank', 'fist'], 4096, 120, 0.4, "UV"),
+ ("SKN20", G10.skin_toad, "ผิวเผ่าคางคกต่อมนูน", "Character Skin", [], 4096, 150, 4, "UV"),
+ ("SKN21", G10.skin_merfolk, "ผิวเผ่าเงือกเกล็ดละเอียด", "Character Skin", [], 4096, 120, 1, "UV"),
+ ("SKN22", G10.skin_dryad, "ผิวนางไม้กลายเป็นเปลือก", "Character Skin", [], 4096, 250, 4, "UV"),
+ ("SKN23", G10.skin_sunburn_peel, "ผิวไหม้แดดลอกเป็นขุย", "Character Skin", ['archer', 'sword'], 4096, 80, 0.3, "UV"),
+ ("SKN24", G10.skin_stubble, "ผิวกรามมีตอเครา", "Character Skin", ['sword', 'tank'], 4096, 60, 0.5, "UV"),
+ ("SKN25", G10.skin_frostbite, "ผิวน้ำแข็งกัดและตุ่มน้ำ", "Character Skin", [], 4096, 80, 1.2, "UV"),
+ ("SKN26", G10.skin_infernal, "ผิวปีศาจร้าวไฟลาวา", "Character Skin", [], 4096, 200, 4, "UV"),
+ ("SKN27", G10.skin_whip_scars, "ผิวหลังแผลเป็นรอยแส้", "Character Skin", ['rogue', 'fist'], 4096, 250, 2, "UV"),
+ ("SKN28", G10.skin_flesh_golem, "ผิวโกเลมเนื้อเย็บต่อ", "Character Skin", [], 4096, 250, 2.5, "UV"),
+ ("SKN29", G10.skin_mummy, "ผิวมัมมี่แห้งรัดเอ็น", "Character Skin", [], 4096, 150, 2.5, "UV"),
+ ("SKN30", G10.skin_mana_blight, "ผิวติดเชื้อผลึกมานา", "Character Skin", ['mage'], 4096, 200, 12, "UV"),
+ ("HAR11", G10.hair_bear, "ขนหมีหนาเป็นกระจุก", "Hair and Fur", ['tank'], 4096, 300, 18, "UV"),
+ ("HAR12", G10.hair_long_sleek, "ผมยาวตรงหวีเรียบ", "Hair and Fur", [], 4096, 150, 2, "UV"),
+ ("HAR13", G10.hair_fishtail, "ผมถักหางปลา", "Hair and Fur", [], 4096, 200, 10, "UV"),
+ ("HAR14", G10.hair_wavy, "ผมลอนคลื่น", "Hair and Fur", [], 4096, 200, 6, "UV"),
+ ("HAR15", G10.hair_wet, "ผมเปียกแนบผิว", "Hair and Fur", [], 4096, 150, 3, "UV"),
+ ("HAR16", G10.hair_tiger, "ขนลายเสือ", "Hair and Fur", ['fist'], 4096, 350, 5, "UV"),
+ ("HAR17", G10.hair_peacock, "ขนนกยูงลายตา", "Hair and Fur", ['mage', 'healer'], 4096, 400, 4, "UV"),
+ ("HAR18", G10.hair_down, "ขนอ่อนนกฟู", "Hair and Fur", ['healer'], 2048, 200, 8, "UV"),
+ ("HAR19", G10.hair_quills, "ขนเม่นหนามปล้อง", "Hair and Fur", ['rogue'], 4096, 250, 10, "UV"),
+ ("HAR20", G10.hair_cornrows, "ผมถักติดหนังศีรษะ สวมปลอกทอง", "Hair and Fur", [], 4096, 160, 5, "UV"),
 ]
 
 
 def batch_of(idx):
     if idx < 180:
         return idx // 30 + 1
-    return 7 if idx < 203 else 8 + (idx - 203) // 30      # batch 07 holds 23 weapons
+    starts = {7: 180, 8: 203, 9: 233, 10: 260}            # later batches vary in size
+    return max(b for b, s in starts.items() if idx >= s)
 
 
 def u8(a):
@@ -343,13 +372,13 @@ ATLAS = ["BaseColor", "Normal", "ORM", "Mask", "Emissive", "Subsurface", "Opacit
 
 def cache_key(idx, res):
     """Hash of everything that determines a material: its code, every helper it can reach, and its row."""
-    seen, todo, parts = set(), [M[idx][1], compute, one], [repr((res, idx, M[idx][0], M[idx][2:], PV, ATLAS))]
+    seen, todo, parts = set(), [M[idx][1], compute, one], [repr((res, idx, M[idx][0], M[idx][2:], PV, ATLAS, batch_of(idx)))]
     while todo:
         f = todo.pop()
         if f in seen:
             continue
         seen.add(f)
-        parts.append(f.__module__ + inspect.getsource(f))
+        parts.append(os.path.basename(inspect.getsourcefile(f)) + inspect.getsource(f))
         if inspect.isclass(f):
             names = {n for k in vars(f).values() if inspect.isfunction(k) for n in k.__code__.co_names}
             space = vars(sys.modules[f.__module__])
@@ -360,7 +389,7 @@ def cache_key(idx, res):
                 names |= set(k.co_names)
                 codes += [x for x in k.co_consts if inspect.iscode(x)]
             space = f.__globals__
-        for n in names:
+        for n in names - {"batch_of"}:                       # its result is hashed below, not its code
             g = space.get(n)
             if (inspect.isfunction(g) or inspect.isclass(g)) and str(getattr(sys.modules.get(g.__module__), "__file__", "")).startswith(os.path.dirname(os.path.abspath(__file__))):
                 todo.append(g)
@@ -507,7 +536,7 @@ def main():
     # positive control: a recoloured + shifted copy must be caught
     control = similarity(spec[0], spectrum(np.roll(t * .7, (17, 41), (0, 1)) / .7 for t in res[0][1]))
     manifest = dict(
-        project="Frostfall", batch="01-09", materials=len(entries), goal=375,
+        project="Frostfall", batch="01-10", materials=len(entries), goal=375,
         tools="Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
         packing="ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). "
                 "Height: 16-bit, also use for displacement.",

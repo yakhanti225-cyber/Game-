@@ -1,7 +1,7 @@
 {
  "project": "Frostfall",
- "batch": "01-09",
- "materials": 260,
+ "batch": "01-10",
+ "materials": 286,
  "goal": 375,
  "tools": "Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
  "packing": "ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). Height: 16-bit, also use for displacement.",
@@ -3449,8 +3449,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "WOD07",
-     "similarity": 0.14
+     "id": "HAR16",
+     "similarity": 0.158
     }
    },
    "art_review": "pending",
@@ -4251,8 +4251,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "WOD14",
-     "similarity": 0.289
+     "id": "SKN25",
+     "similarity": 0.31
     }
    },
    "art_review": "pending",
@@ -4318,8 +4318,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MET01",
-     "similarity": 0.214
+     "id": "SKN25",
+     "similarity": 0.246
     }
    },
    "art_review": "pending",
@@ -11531,8 +11531,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "WPN02",
-     "similarity": 0.32
+     "id": "SKN25",
+     "similarity": 0.483
     }
    },
    "art_review": "pending",
@@ -13798,8 +13798,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "WPN30",
-     "similarity": 0.401
+     "id": "HAR13",
+     "similarity": 0.584
     }
    },
    "art_review": "pending",
@@ -14725,8 +14725,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "WPN20",
-     "similarity": 0.258
+     "id": "SKN25",
+     "similarity": 0.259
     }
    },
    "art_review": "pending",
@@ -17582,6 +17582,1757 @@
     "nearest_structure": {
      "id": "WPN10",
      "similarity": 0.177
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN15",
+   "batch": 10,
+   "name_th": "ผิวศพจมน้ำเปื่อยย่น",
+   "category": "Character Skin",
+   "classes": [],
+   "generator": "mat_b10.skin_drowned",
+   "seed": 4360,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 60,
+   "relief_mm": 0.6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN15/T_FF_SKN15_BaseColor.png",
+     "bytes": 866910,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN15/T_FF_SKN15_Height.png",
+     "bytes": 1733425,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN15/T_FF_SKN15_Normal_DX.png",
+     "bytes": 1591473,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN15/T_FF_SKN15_ORM.png",
+     "bytes": 764315,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN15/T_FF_SKN15_Mask.png",
+     "bytes": 848263,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN15/T_FF_SKN15_Subsurface.png",
+     "bytes": 137817,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 589175,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.98,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     116,
+     154,
+     171
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB54",
+     "similarity": 0.255
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN16",
+   "batch": 10,
+   "name_th": "ผิวแวมไพร์ซีดลายเส้นเลือด",
+   "category": "Character Skin",
+   "classes": [],
+   "generator": "mat_b10.skin_vampire_marbled",
+   "seed": 4361,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 60,
+   "relief_mm": 0.2,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN16/T_FF_SKN16_BaseColor.png",
+     "bytes": 1017082,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN16/T_FF_SKN16_Height.png",
+     "bytes": 1651692,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN16/T_FF_SKN16_Normal_DX.png",
+     "bytes": 1047122,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN16/T_FF_SKN16_ORM.png",
+     "bytes": 739666,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN16/T_FF_SKN16_Mask.png",
+     "bytes": 1472354,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN16/T_FF_SKN16_Subsurface.png",
+     "bytes": 163569,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 560717,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.91,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     141,
+     185,
+     204
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN33",
+     "similarity": 0.2
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN17",
+   "batch": 10,
+   "name_th": "ผิวโทรลล์แข็งเป็นหิน",
+   "category": "Character Skin",
+   "classes": [],
+   "generator": "mat_b10.skin_troll_stone",
+   "seed": 4362,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 250,
+   "relief_mm": 6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN17/T_FF_SKN17_BaseColor.png",
+     "bytes": 1251594,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN17/T_FF_SKN17_Height.png",
+     "bytes": 1722129,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN17/T_FF_SKN17_Normal_DX.png",
+     "bytes": 2161177,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN17/T_FF_SKN17_ORM.png",
+     "bytes": 772653,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN17/T_FF_SKN17_Mask.png",
+     "bytes": 1206560,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN17/T_FF_SKN17_Subsurface.png",
+     "bytes": 141587,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 658769,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.88,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     76,
+     107,
+     145
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN33",
+     "similarity": 0.222
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN18",
+   "batch": 10,
+   "name_th": "ผิวสักลายเชือกถัก",
+   "category": "Character Skin",
+   "classes": [
+    "fist",
+    "archer"
+   ],
+   "generator": "mat_b10.skin_tattoo_knot",
+   "seed": 4363,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 200,
+   "relief_mm": 0.2,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN18/T_FF_SKN18_BaseColor.png",
+     "bytes": 1053023,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN18/T_FF_SKN18_Height.png",
+     "bytes": 1678103,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN18/T_FF_SKN18_Normal_DX.png",
+     "bytes": 662656,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN18/T_FF_SKN18_ORM.png",
+     "bytes": 609407,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN18/T_FF_SKN18_Mask.png",
+     "bytes": 1276036,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN18/T_FF_SKN18_Subsurface.png",
+     "bytes": 268860,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 668405,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.9,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     94,
+     137,
+     147
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "LEA02",
+     "similarity": 0.173
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN19",
+   "batch": 10,
+   "name_th": "ผิวแตกลายบนกล้ามเนื้อ",
+   "category": "Character Skin",
+   "classes": [
+    "tank",
+    "fist"
+   ],
+   "generator": "mat_b10.skin_striae",
+   "seed": 4364,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 120,
+   "relief_mm": 0.4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN19/T_FF_SKN19_BaseColor.png",
+     "bytes": 803416,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN19/T_FF_SKN19_Height.png",
+     "bytes": 1701020,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN19/T_FF_SKN19_Normal_DX.png",
+     "bytes": 1200810,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN19/T_FF_SKN19_ORM.png",
+     "bytes": 776732,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN19/T_FF_SKN19_Mask.png",
+     "bytes": 1201533,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN19/T_FF_SKN19_Subsurface.png",
+     "bytes": 66540,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 553845,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.97,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     118,
+     134,
+     166
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD12",
+     "similarity": 0.213
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN20",
+   "batch": 10,
+   "name_th": "ผิวเผ่าคางคกต่อมนูน",
+   "category": "Character Skin",
+   "classes": [],
+   "generator": "mat_b10.skin_toad",
+   "seed": 4365,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 150,
+   "relief_mm": 4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN20/T_FF_SKN20_BaseColor.png",
+     "bytes": 1235434,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN20/T_FF_SKN20_Height.png",
+     "bytes": 1619330,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN20/T_FF_SKN20_Normal_DX.png",
+     "bytes": 2186278,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN20/T_FF_SKN20_ORM.png",
+     "bytes": 1103639,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN20/T_FF_SKN20_Mask.png",
+     "bytes": 1097661,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN20/T_FF_SKN20_Subsurface.png",
+     "bytes": 233013,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 885796,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.92,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     50,
+     91,
+     146
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "GRD14",
+     "similarity": 0.277
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN21",
+   "batch": 10,
+   "name_th": "ผิวเผ่าเงือกเกล็ดละเอียด",
+   "category": "Character Skin",
+   "classes": [],
+   "generator": "mat_b10.skin_merfolk",
+   "seed": 4366,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 120,
+   "relief_mm": 1,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN21/T_FF_SKN21_BaseColor.png",
+     "bytes": 1422627,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN21/T_FF_SKN21_Height.png",
+     "bytes": 915312,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN21/T_FF_SKN21_Normal_DX.png",
+     "bytes": 646013,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN21/T_FF_SKN21_ORM.png",
+     "bytes": 423752,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN21/T_FF_SKN21_Mask.png",
+     "bytes": 586264,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN21/T_FF_SKN21_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 660870,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.88,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     78,
+     132,
+     173
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN19",
+     "similarity": 0.448
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN22",
+   "batch": 10,
+   "name_th": "ผิวนางไม้กลายเป็นเปลือก",
+   "category": "Character Skin",
+   "classes": [],
+   "generator": "mat_b10.skin_dryad",
+   "seed": 4367,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 250,
+   "relief_mm": 4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN22/T_FF_SKN22_BaseColor.png",
+     "bytes": 1041828,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN22/T_FF_SKN22_Height.png",
+     "bytes": 1631400,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN22/T_FF_SKN22_Normal_DX.png",
+     "bytes": 1636340,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN22/T_FF_SKN22_ORM.png",
+     "bytes": 752911,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN22/T_FF_SKN22_Mask.png",
+     "bytes": 943432,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN22/T_FF_SKN22_Subsurface.png",
+     "bytes": 116246,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 655262,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.89,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     46,
+     109,
+     141
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "GRD15",
+     "similarity": 0.276
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN23",
+   "batch": 10,
+   "name_th": "ผิวไหม้แดดลอกเป็นขุย",
+   "category": "Character Skin",
+   "classes": [
+    "archer",
+    "sword"
+   ],
+   "generator": "mat_b10.skin_sunburn_peel",
+   "seed": 4368,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 80,
+   "relief_mm": 0.3,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN23/T_FF_SKN23_BaseColor.png",
+     "bytes": 900417,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN23/T_FF_SKN23_Height.png",
+     "bytes": 1654246,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN23/T_FF_SKN23_Normal_DX.png",
+     "bytes": 1154360,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN23/T_FF_SKN23_ORM.png",
+     "bytes": 769762,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN23/T_FF_SKN23_Mask.png",
+     "bytes": 927901,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN23/T_FF_SKN23_Subsurface.png",
+     "bytes": 109743,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 553534,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.76,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     101,
+     135,
+     168
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB54",
+     "similarity": 0.241
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN24",
+   "batch": 10,
+   "name_th": "ผิวกรามมีตอเครา",
+   "category": "Character Skin",
+   "classes": [
+    "sword",
+    "tank"
+   ],
+   "generator": "mat_b10.skin_stubble",
+   "seed": 4369,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 60,
+   "relief_mm": 0.5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN24/T_FF_SKN24_BaseColor.png",
+     "bytes": 895209,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN24/T_FF_SKN24_Height.png",
+     "bytes": 1652690,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN24/T_FF_SKN24_Normal_DX.png",
+     "bytes": 1612678,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN24/T_FF_SKN24_ORM.png",
+     "bytes": 850271,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN24/T_FF_SKN24_Mask.png",
+     "bytes": 832177,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN24/T_FF_SKN24_Subsurface.png",
+     "bytes": 107731,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 806014,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.82,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     54,
+     146,
+     152
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MAG08",
+     "similarity": 0.153
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN25",
+   "batch": 10,
+   "name_th": "ผิวน้ำแข็งกัดและตุ่มน้ำ",
+   "category": "Character Skin",
+   "classes": [],
+   "generator": "mat_b10.skin_frostbite",
+   "seed": 4370,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 80,
+   "relief_mm": 1.2,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN25/T_FF_SKN25_BaseColor.png",
+     "bytes": 1081384,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN25/T_FF_SKN25_Height.png",
+     "bytes": 1658127,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN25/T_FF_SKN25_Normal_DX.png",
+     "bytes": 1738695,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN25/T_FF_SKN25_ORM.png",
+     "bytes": 791997,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN25/T_FF_SKN25_Mask.png",
+     "bytes": 1047331,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN25/T_FF_SKN25_Subsurface.png",
+     "bytes": 105873,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 687701,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.63,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     45,
+     150,
+     165
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD14",
+     "similarity": 0.483
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN26",
+   "batch": 10,
+   "name_th": "ผิวปีศาจร้าวไฟลาวา",
+   "category": "Character Skin",
+   "classes": [],
+   "generator": "mat_b10.skin_infernal",
+   "seed": 4371,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 200,
+   "relief_mm": 4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN26/T_FF_SKN26_BaseColor.png",
+     "bytes": 983253,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN26/T_FF_SKN26_Height.png",
+     "bytes": 1619536,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN26/T_FF_SKN26_Normal_DX.png",
+     "bytes": 1222895,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN26/T_FF_SKN26_ORM.png",
+     "bytes": 636849,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN26/T_FF_SKN26_Mask.png",
+     "bytes": 872183,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/SKN26/T_FF_SKN26_Emissive.png",
+     "bytes": 589837,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN26/T_FF_SKN26_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 558817,
+   "vram_mib_delivered_est": 8.0,
+   "vram_mib_target_est": 128.0,
+   "checks": {
+    "seam_max_ratio": 0.88,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     35,
+     51,
+     176
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "GRD10",
+     "similarity": 0.179
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN27",
+   "batch": 10,
+   "name_th": "ผิวหลังแผลเป็นรอยแส้",
+   "category": "Character Skin",
+   "classes": [
+    "rogue",
+    "fist"
+   ],
+   "generator": "mat_b10.skin_whip_scars",
+   "seed": 4372,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 250,
+   "relief_mm": 2,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN27/T_FF_SKN27_BaseColor.png",
+     "bytes": 806882,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN27/T_FF_SKN27_Height.png",
+     "bytes": 1646246,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN27/T_FF_SKN27_Normal_DX.png",
+     "bytes": 1366703,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN27/T_FF_SKN27_ORM.png",
+     "bytes": 796861,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN27/T_FF_SKN27_Mask.png",
+     "bytes": 998521,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN27/T_FF_SKN27_Subsurface.png",
+     "bytes": 59087,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 480413,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 1.04,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     108,
+     119,
+     170
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MAG08",
+     "similarity": 0.144
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN28",
+   "batch": 10,
+   "name_th": "ผิวโกเลมเนื้อเย็บต่อ",
+   "category": "Character Skin",
+   "classes": [],
+   "generator": "mat_b10.skin_flesh_golem",
+   "seed": 4373,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 250,
+   "relief_mm": 2.5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN28/T_FF_SKN28_BaseColor.png",
+     "bytes": 919943,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN28/T_FF_SKN28_Height.png",
+     "bytes": 1642563,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN28/T_FF_SKN28_Normal_DX.png",
+     "bytes": 1515984,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN28/T_FF_SKN28_ORM.png",
+     "bytes": 825453,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN28/T_FF_SKN28_Mask.png",
+     "bytes": 800302,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN28/T_FF_SKN28_Subsurface.png",
+     "bytes": 76782,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 592016,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.8,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     42,
+     130,
+     163
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET28",
+     "similarity": 0.277
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN29",
+   "batch": 10,
+   "name_th": "ผิวมัมมี่แห้งรัดเอ็น",
+   "category": "Character Skin",
+   "classes": [],
+   "generator": "mat_b10.skin_mummy",
+   "seed": 4374,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 150,
+   "relief_mm": 2.5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN29/T_FF_SKN29_BaseColor.png",
+     "bytes": 833609,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN29/T_FF_SKN29_Height.png",
+     "bytes": 1726134,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN29/T_FF_SKN29_Normal_DX.png",
+     "bytes": 2062775,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN29/T_FF_SKN29_ORM.png",
+     "bytes": 775536,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN29/T_FF_SKN29_Mask.png",
+     "bytes": 987518,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN29/T_FF_SKN29_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 650720,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.79,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     45,
+     86,
+     112
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD12",
+     "similarity": 0.257
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN30",
+   "batch": 10,
+   "name_th": "ผิวติดเชื้อผลึกมานา",
+   "category": "Character Skin",
+   "classes": [
+    "mage"
+   ],
+   "generator": "mat_b10.skin_mana_blight",
+   "seed": 4375,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 200,
+   "relief_mm": 12,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN30/T_FF_SKN30_BaseColor.png",
+     "bytes": 823424,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN30/T_FF_SKN30_Height.png",
+     "bytes": 1528325,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN30/T_FF_SKN30_Normal_DX.png",
+     "bytes": 2033835,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN30/T_FF_SKN30_ORM.png",
+     "bytes": 878622,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN30/T_FF_SKN30_Mask.png",
+     "bytes": 701586,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/SKN30/T_FF_SKN30_Emissive.png",
+     "bytes": 226308,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN30/T_FF_SKN30_Subsurface.png",
+     "bytes": 8198,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 594523,
+   "vram_mib_delivered_est": 8.0,
+   "vram_mib_target_est": 128.0,
+   "checks": {
+    "seam_max_ratio": 0.62,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     118,
+     143,
+     198
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET34",
+     "similarity": 0.323
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "HAR11",
+   "batch": 10,
+   "name_th": "ขนหมีหนาเป็นกระจุก",
+   "category": "Hair and Fur",
+   "classes": [
+    "tank"
+   ],
+   "generator": "mat_b10.hair_bear",
+   "seed": 4376,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 300,
+   "relief_mm": 18,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/HAR11/T_FF_HAR11_BaseColor.png",
+     "bytes": 1479770,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/HAR11/T_FF_HAR11_Height.png",
+     "bytes": 1895965,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/HAR11/T_FF_HAR11_Normal_DX.png",
+     "bytes": 2737120,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/HAR11/T_FF_HAR11_ORM.png",
+     "bytes": 1415949,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/HAR11/T_FF_HAR11_Mask.png",
+     "bytes": 1176690,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1198587,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.91,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     13,
+     42,
+     90
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB07",
+     "similarity": 0.154
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "HAR12",
+   "batch": 10,
+   "name_th": "ผมยาวตรงหวีเรียบ",
+   "category": "Hair and Fur",
+   "classes": [],
+   "generator": "mat_b10.hair_long_sleek",
+   "seed": 4377,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 150,
+   "relief_mm": 2,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/HAR12/T_FF_HAR12_BaseColor.png",
+     "bytes": 947930,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/HAR12/T_FF_HAR12_Height.png",
+     "bytes": 1603403,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/HAR12/T_FF_HAR12_Normal_DX.png",
+     "bytes": 1352413,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/HAR12/T_FF_HAR12_ORM.png",
+     "bytes": 545801,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/HAR12/T_FF_HAR12_Mask.png",
+     "bytes": 868104,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 613534,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.94,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     44,
+     84,
+     136
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB49",
+     "similarity": 0.232
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "HAR13",
+   "batch": 10,
+   "name_th": "ผมถักหางปลา",
+   "category": "Hair and Fur",
+   "classes": [],
+   "generator": "mat_b10.hair_fishtail",
+   "seed": 4378,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 200,
+   "relief_mm": 10,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/HAR13/T_FF_HAR13_BaseColor.png",
+     "bytes": 2184290,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/HAR13/T_FF_HAR13_Height.png",
+     "bytes": 1779897,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/HAR13/T_FF_HAR13_Normal_DX.png",
+     "bytes": 2933599,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/HAR13/T_FF_HAR13_ORM.png",
+     "bytes": 1068935,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/HAR13/T_FF_HAR13_Mask.png",
+     "bytes": 1006810,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 889144,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.99,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     39,
+     141,
+     200
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB30",
+     "similarity": 0.584
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "HAR14",
+   "batch": 10,
+   "name_th": "ผมลอนคลื่น",
+   "category": "Hair and Fur",
+   "classes": [],
+   "generator": "mat_b10.hair_wavy",
+   "seed": 4379,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 200,
+   "relief_mm": 6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/HAR14/T_FF_HAR14_BaseColor.png",
+     "bytes": 1416439,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/HAR14/T_FF_HAR14_Height.png",
+     "bytes": 1757854,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/HAR14/T_FF_HAR14_Normal_DX.png",
+     "bytes": 2318409,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/HAR14/T_FF_HAR14_ORM.png",
+     "bytes": 810723,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/HAR14/T_FF_HAR14_Mask.png",
+     "bytes": 938900,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 870023,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.98,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     25,
+     68,
+     134
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB30",
+     "similarity": 0.152
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "HAR15",
+   "batch": 10,
+   "name_th": "ผมเปียกแนบผิว",
+   "category": "Hair and Fur",
+   "classes": [],
+   "generator": "mat_b10.hair_wet",
+   "seed": 4380,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 150,
+   "relief_mm": 3,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/HAR15/T_FF_HAR15_BaseColor.png",
+     "bytes": 862487,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/HAR15/T_FF_HAR15_Height.png",
+     "bytes": 1634739,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/HAR15/T_FF_HAR15_Normal_DX.png",
+     "bytes": 1765587,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/HAR15/T_FF_HAR15_ORM.png",
+     "bytes": 617980,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/HAR15/T_FF_HAR15_Mask.png",
+     "bytes": 732975,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/HAR15/T_FF_HAR15_Subsurface.png",
+     "bytes": 86316,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 807595,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.69,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     27,
+     45,
+     126
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "HAR01",
+     "similarity": 0.216
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "HAR16",
+   "batch": 10,
+   "name_th": "ขนลายเสือ",
+   "category": "Hair and Fur",
+   "classes": [
+    "fist"
+   ],
+   "generator": "mat_b10.hair_tiger",
+   "seed": 4381,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 350,
+   "relief_mm": 5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/HAR16/T_FF_HAR16_BaseColor.png",
+     "bytes": 1724483,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/HAR16/T_FF_HAR16_Height.png",
+     "bytes": 1864293,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/HAR16/T_FF_HAR16_Normal_DX.png",
+     "bytes": 2472142,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/HAR16/T_FF_HAR16_ORM.png",
+     "bytes": 1104336,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/HAR16/T_FF_HAR16_Mask.png",
+     "bytes": 1280229,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1171900,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.93,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     11,
+     82,
+     162
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD02",
+     "similarity": 0.23
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "HAR17",
+   "batch": 10,
+   "name_th": "ขนนกยูงลายตา",
+   "category": "Hair and Fur",
+   "classes": [
+    "mage",
+    "healer"
+   ],
+   "generator": "mat_b10.hair_peacock",
+   "seed": 4382,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 400,
+   "relief_mm": 4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/HAR17/T_FF_HAR17_BaseColor.png",
+     "bytes": 1807802,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/HAR17/T_FF_HAR17_Height.png",
+     "bytes": 1695510,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/HAR17/T_FF_HAR17_Normal_DX.png",
+     "bytes": 1401967,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/HAR17/T_FF_HAR17_ORM.png",
+     "bytes": 422877,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/HAR17/T_FF_HAR17_Mask.png",
+     "bytes": 891221,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 672129,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.65,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     35,
+     102,
+     162
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "LEA05",
+     "similarity": 0.22
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "HAR18",
+   "batch": 10,
+   "name_th": "ขนอ่อนนกฟู",
+   "category": "Hair and Fur",
+   "classes": [
+    "healer"
+   ],
+   "generator": "mat_b10.hair_down",
+   "seed": 4383,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 200,
+   "relief_mm": 8,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/HAR18/T_FF_HAR18_BaseColor.png",
+     "bytes": 1478205,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/HAR18/T_FF_HAR18_Height.png",
+     "bytes": 1748722,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/HAR18/T_FF_HAR18_Normal_DX.png",
+     "bytes": 2351014,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/HAR18/T_FF_HAR18_ORM.png",
+     "bytes": 787848,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/HAR18/T_FF_HAR18_Mask.png",
+     "bytes": 1173911,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/HAR18/T_FF_HAR18_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1096138,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 26.67,
+   "checks": {
+    "seam_max_ratio": 0.74,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     91,
+     113,
+     197
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN10",
+     "similarity": 0.171
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "HAR19",
+   "batch": 10,
+   "name_th": "ขนเม่นหนามปล้อง",
+   "category": "Hair and Fur",
+   "classes": [
+    "rogue"
+   ],
+   "generator": "mat_b10.hair_quills",
+   "seed": 4384,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 250,
+   "relief_mm": 10,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/HAR19/T_FF_HAR19_BaseColor.png",
+     "bytes": 1383932,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/HAR19/T_FF_HAR19_Height.png",
+     "bytes": 1495017,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/HAR19/T_FF_HAR19_Normal_DX.png",
+     "bytes": 2218365,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/HAR19/T_FF_HAR19_ORM.png",
+     "bytes": 783106,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/HAR19/T_FF_HAR19_Mask.png",
+     "bytes": 853309,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1183646,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.85,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     13,
+     36,
+     237
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB49",
+     "similarity": 0.183
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "HAR20",
+   "batch": 10,
+   "name_th": "ผมถักติดหนังศีรษะ สวมปลอกทอง",
+   "category": "Hair and Fur",
+   "classes": [],
+   "generator": "mat_b10.hair_cornrows",
+   "seed": 4385,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 160,
+   "relief_mm": 5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/HAR20/T_FF_HAR20_BaseColor.png",
+     "bytes": 1386880,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/HAR20/T_FF_HAR20_Height.png",
+     "bytes": 1684723,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/HAR20/T_FF_HAR20_Normal_DX.png",
+     "bytes": 2342532,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/HAR20/T_FF_HAR20_ORM.png",
+     "bytes": 875350,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/HAR20/T_FF_HAR20_Mask.png",
+     "bytes": 991382,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/HAR20/T_FF_HAR20_Subsurface.png",
+     "bytes": 189437,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 851775,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.98,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     22,
+     51,
+     89
+    ],
+    "albedo_dielectric_in_range": true,
+    "albedo_metal_p2_p50_p98": [
+     134,
+     179,
+     179
+    ],
+    "albedo_metal_in_range": true,
+    "nearest_structure": {
+     "id": "MET40",
+     "similarity": 0.353
     }
    },
    "art_review": "pending",
