@@ -11,6 +11,7 @@ from ffcore import Ctx, F, normal_map, ambient_occlusion, cavity
 import mat_organic as O
 import mat_hard as H
 import mat_b2 as B
+import mat_b3 as D
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -78,6 +79,37 @@ M = [
  ("MAG04", B.magic_frost_rime, "น้ำแข็งเกล็ดเวท", "Magical Materials", ['mage', 'marcher'], 2048, 300, 6, "UV"),
  ("MAG05", B.magic_heartwood_veins, "เปลือกไม้มีชีวิต เส้นยางเรืองแสง", "Magical Materials", ['marcher', 'healer'], 2048, 400, 20, "UV"),
  ("MAG06", B.magic_astral_cloth, "ผ้าดาราจักร ปักกลุ่มดาว", "Magical Materials", ['mage', 'healer'], 4096, 300, 1, "UV"),
+ # ---- batch 03 (index >= 60)
+ ("SKN07", D.skin_elder_palm, "ฝ่ามือสูงวัย ลายมือและหนังด้าน", "Character Skin", [], 4096, 100, 1.2, "UV"),
+ ("SKN08", D.skin_frost_elf, "ผิวเผ่าเอลฟ์น้ำแข็ง", "Character Skin", [], 4096, 45, 0.3, "UV"),
+ ("HAR05", D.hair_coils, "ผมหยิกขอดแน่น", "Hair and Fur", [], 4096, 120, 6, "UV"),
+ ("HAR06", D.hair_feathers, "ขนนกซ้อนชั้น", "Hair and Fur", ['archer', 'marcher'], 2048, 250, 4, "UV"),
+ ("FAB09", D.fabric_ikat, "ผ้ามัดหมี่ลายข้าวหลามตัด", "Fabric", ['healer', 'rogue'], 2048, 200, 0.8, "UV"),
+ ("FAB10", D.fabric_knit, "ผ้าถักไหมพรม", "Fabric", [], 2048, 160, 4, "UV"),
+ ("FAB11", D.fabric_lace_veil, "ผ้าลูกไม้คลุมพิธีกรรม", "Fabric", ['healer'], 4096, 200, 0.6, "UV"),
+ ("FAB12", D.fabric_plaid, "ผ้าลายสก็อตประจำกลุ่ม", "Fabric", ['sword', 'archer'], 2048, 180, 0.9, "UV"),
+ ("FAB13", D.fabric_felt_applique, "สักหลาดปะลายเย็บมือ", "Fabric", ['mage', 'chef'], 2048, 200, 2, "UV"),
+ ("LEA07", D.leather_quill, "หนังตุ่มขนนกใหญ่", "Leather", ['rogue', 'katana'], 2048, 150, 2, "UV"),
+ ("LEA08", D.leather_brogue, "หนังฉลุลายเย็บคู่", "Leather", ['knight', 'chef'], 2048, 200, 2.5, "UV"),
+ ("LEA09", D.leather_rawhide_parchment, "หนังดิบขูดบาง", "Leather", ['archer', 'mage'], 2048, 300, 1.5, "UV"),
+ ("MET09", D.metal_brigandine, "เกราะ Brigandine ผ้าย้ำหมุดทองเหลือง", "Metal and Armor", ['sword', 'knight', 'tank'], 4096, 300, 5, "UV"),
+ ("MET10", D.metal_fluted_plate, "เกราะแผ่นรีดร่อง", "Metal and Armor", ['knight'], 4096, 300, 6, "UV"),
+ ("MET11", D.metal_deep_rust, "เหล็กสนิมกินลึก", "Metal and Armor", [], 2048, 250, 3, "UV"),
+ ("MET12", D.metal_silver_repousse, "เงินดุนลาย", "Metal and Armor", ['healer', 'knight'], 4096, 140, 4, "UV"),
+ ("WPN07", D.weapon_arrow_shaft, "ก้านลูกธนูพันไหมทาสี", "Weapons", ['archer', 'marcher'], 2048, 80, 1, "UV"),
+ ("WPN08", D.weapon_knapped_glass, "ใบมีดหินแก้วกะเทาะ", "Weapons", ['rogue', 'spellblade'], 4096, 120, 6, "U"),
+ ("WPN09", D.weapon_bamboo_lacquer, "ด้ามหอกไม้ไผ่ประกบลงรัก", "Weapons", ['sword', 'fist'], 2048, 200, 6, "UV"),
+ ("WPN10", D.weapon_openwork_guard, "กระบังดาบฉลุ", "Weapons", ['katana', 'spellblade'], 4096, 80, 4, "atlas"),
+ ("WOD05", D.wood_bamboo_mat, "แผงตอกไม้ไผ่สาน", "Wood", ['chef', 'archer'], 2048, 300, 5, "UV"),
+ ("WOD06", D.wood_birch_bark, "เปลือกไม้เบิร์ช", "Wood", ['archer'], 2048, 350, 5, "UV"),
+ ("STN07", D.stone_granite, "หินแกรนิตผ่าหยาบ", "Stone and Architecture", [], 2048, 800, 20, "UV"),
+ ("STN08", D.stone_mosaic, "พื้นโมเสกโค้งวง", "Stone and Architecture", [], 2048, 1200, 8, "UV"),
+ ("STN09", D.stone_basalt_columns, "หินบะซอลต์เสาเหลี่ยม", "Stone and Architecture", [], 2048, 2500, 200, "UV"),
+ ("GRD07", D.ground_cart_track, "ทางเกวียนโคลนมีน้ำขัง", "Ground and Nature", [], 2048, 2500, 120, "U"),
+ ("GRD08", D.ground_pine_needles, "พื้นใบสนและลูกสน", "Ground and Nature", [], 2048, 700, 40, "UV"),
+ ("GRD09", D.ground_volcanic_cinder, "เถ้าและกรวดภูเขาไฟ", "Ground and Nature", [], 2048, 900, 45, "UV"),
+ ("MAG07", D.magic_seal_circle, "วงเวทบนแผ่นหิน", "Magical Materials", ['mage', 'healer', 'spellblade'], 4096, 1500, 15, "atlas"),
+ ("MAG08", D.magic_soul_glass, "แก้วกักควันวิญญาณ", "Magical Materials", ['mage', 'marcher'], 2048, 200, 1, "UV"),
 ]
 
 
@@ -166,7 +198,7 @@ def one(args):
     bpp = dict(BaseColor=1, Normal=1, ORM=1, Height=.5, Mask=1, Opacity=.5, Emissive=1, Subsurface=.5)
     vram = lambda r: round(sum(bpp[n] for n in maps) * r * r * 4 / 3 / 2 ** 20, 2)
     entry = dict(
-        id=mid, batch=1 if idx < 30 else 2, name_th=th, category=cat, classes=classes, generator=f"{fn.__module__}.{fn.__name__}",
+        id=mid, batch=idx // 30 + 1, name_th=th, category=cat, classes=classes, generator=f"{fn.__module__}.{fn.__name__}",
         seed=4100 + idx, source="Original procedural code (NumPy). No photos, scans, third-party textures or "
         "image-generation model. Code written with an AI assistant.",
         license="No third-party material included; project owner to decide licence terms.",
@@ -235,7 +267,7 @@ def main():
     # positive control: a recoloured + shifted copy must be caught
     control = similarity(res[0][1], tuple(np.roll(t * .7, (17, 41), (0, 1)) / .7 for t in res[0][1]))
     manifest = dict(
-        project="Frostfall", batch="01-02", materials=len(entries), goal=375,
+        project="Frostfall", batch="01-03", materials=len(entries), goal=375,
         tools="Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
         packing="ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). "
                 "Height: 16-bit, also use for displacement.",

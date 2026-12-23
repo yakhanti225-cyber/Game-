@@ -1,7 +1,7 @@
 {
  "project": "Frostfall",
- "batch": "01-02",
- "materials": 60,
+ "batch": "01-03",
+ "materials": 90,
  "goal": 375,
  "tools": "Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
  "packing": "ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). Height: 16-bit, also use for displacement.",
@@ -9,11 +9,15 @@
   "method": "peak circular cross-correlation of luminance and height, 128px",
   "threshold": 0.6,
   "max_pair": [
-   0.828,
+   0.951,
    "WPN02",
-   "WOD02"
+   "WPN08"
   ],
   "pairs_over_threshold": [
+   [
+    "WPN02",
+    "WPN08"
+   ],
    [
     "WPN02",
     "WOD02"
@@ -21,6 +25,10 @@
    [
     "HAR01",
     "SKN06"
+   ],
+   [
+    "MET10",
+    "WPN09"
    ],
    [
     "HAR03",
@@ -157,8 +165,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "STN03",
-     "similarity": 0.184
+     "id": "LEA09",
+     "similarity": 0.201
     }
    },
    "art_review": "pending",
@@ -226,8 +234,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "SKN06",
-     "similarity": 0.459
+     "id": "WPN08",
+     "similarity": 0.493
     }
    },
    "art_review": "pending",
@@ -434,8 +442,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "STN04",
-     "similarity": 0.198
+     "id": "WPN07",
+     "similarity": 0.221
     }
    },
    "art_review": "pending",
@@ -629,8 +637,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "LEA02",
-     "similarity": 0.133
+     "id": "SKN07",
+     "similarity": 0.147
     }
    },
    "art_review": "pending",
@@ -826,8 +834,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "FAB06",
-     "similarity": 0.284
+     "id": "WPN07",
+     "similarity": 0.317
     }
    },
    "art_review": "pending",
@@ -1027,8 +1035,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "FAB05",
-     "similarity": 0.129
+     "id": "WOD05",
+     "similarity": 0.236
     }
    },
    "art_review": "pending",
@@ -1085,8 +1093,8 @@
     "seam_max_ratio": 0.08,
     "seam_pass": true,
     "nearest_structure": {
-     "id": "WPN02",
-     "similarity": 0.374
+     "id": "MAG08",
+     "similarity": 0.429
     }
    },
    "art_review": "pending",
@@ -1214,8 +1222,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "WOD02",
-     "similarity": 0.828
+     "id": "WPN08",
+     "similarity": 0.951
     }
    },
    "art_review": "pending",
@@ -1655,8 +1663,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MAG03",
-     "similarity": 0.154
+     "id": "WOD06",
+     "similarity": 0.176
     }
    },
    "art_review": "pending",
@@ -1717,8 +1725,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "FAB07",
-     "similarity": 0.091
+     "id": "MAG08",
+     "similarity": 0.102
     }
    },
    "art_review": "pending",
@@ -1784,8 +1792,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "FAB08",
-     "similarity": 0.237
+     "id": "STN07",
+     "similarity": 0.26
     }
    },
    "art_review": "pending",
@@ -2000,8 +2008,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MET02",
-     "similarity": 0.224
+     "id": "MAG08",
+     "similarity": 0.254
     }
    },
    "art_review": "pending",
@@ -2466,8 +2474,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "SKN06",
-     "similarity": 0.325
+     "id": "WPN07",
+     "similarity": 0.429
     }
    },
    "art_review": "pending",
@@ -2928,8 +2936,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "WOD04",
-     "similarity": 0.253
+     "id": "MET12",
+     "similarity": 0.261
     }
    },
    "art_review": "pending",
@@ -3336,8 +3344,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "SKN06",
-     "similarity": 0.342
+     "id": "WPN07",
+     "similarity": 0.588
     }
    },
    "art_review": "pending",
@@ -3530,8 +3538,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "STN04",
-     "similarity": 0.272
+     "id": "MET09",
+     "similarity": 0.282
     }
    },
    "art_review": "pending",
@@ -3860,8 +3868,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "LEA02",
-     "similarity": 0.219
+     "id": "WPN10",
+     "similarity": 0.236
     }
    },
    "art_review": "pending",
@@ -3930,8 +3938,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MET08",
-     "similarity": 0.179
+     "id": "MAG08",
+     "similarity": 0.19
     }
    },
    "art_review": "pending",
@@ -4002,6 +4010,1983 @@
     "nearest_structure": {
      "id": "SKN05",
      "similarity": 0.112
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN07",
+   "batch": 3,
+   "name_th": "ฝ่ามือสูงวัย ลายมือและหนังด้าน",
+   "category": "Character Skin",
+   "classes": [],
+   "generator": "mat_b3.skin_elder_palm",
+   "seed": 4160,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 100,
+   "relief_mm": 1.2,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN07/T_FF_SKN07_BaseColor.png",
+     "bytes": 846883,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN07/T_FF_SKN07_Height.png",
+     "bytes": 1718205,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN07/T_FF_SKN07_Normal_DX.png",
+     "bytes": 1801033,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN07/T_FF_SKN07_ORM.png",
+     "bytes": 899707,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN07/T_FF_SKN07_Mask.png",
+     "bytes": 1101150,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN07/T_FF_SKN07_Subsurface.png",
+     "bytes": 81325,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1121073,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.81,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     122,
+     142,
+     150
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET08",
+     "similarity": 0.27
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "SKN08",
+   "batch": 3,
+   "name_th": "ผิวเผ่าเอลฟ์น้ำแข็ง",
+   "category": "Character Skin",
+   "classes": [],
+   "generator": "mat_b3.skin_frost_elf",
+   "seed": 4161,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 45,
+   "relief_mm": 0.3,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/SKN08/T_FF_SKN08_BaseColor.png",
+     "bytes": 899889,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/SKN08/T_FF_SKN08_Height.png",
+     "bytes": 1644343,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/SKN08/T_FF_SKN08_Normal_DX.png",
+     "bytes": 1348037,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/SKN08/T_FF_SKN08_ORM.png",
+     "bytes": 810786,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/SKN08/T_FF_SKN08_Mask.png",
+     "bytes": 1221643,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/SKN08/T_FF_SKN08_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1010145,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.94,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     143,
+     172,
+     177
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET01",
+     "similarity": 0.214
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "HAR05",
+   "batch": 3,
+   "name_th": "ผมหยิกขอดแน่น",
+   "category": "Hair and Fur",
+   "classes": [],
+   "generator": "mat_b3.hair_coils",
+   "seed": 4162,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 120,
+   "relief_mm": 6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/HAR05/T_FF_HAR05_BaseColor.png",
+     "bytes": 841773,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/HAR05/T_FF_HAR05_Height.png",
+     "bytes": 1162887,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/HAR05/T_FF_HAR05_Normal_DX.png",
+     "bytes": 1799058,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/HAR05/T_FF_HAR05_ORM.png",
+     "bytes": 1043480,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/HAR05/T_FF_HAR05_Mask.png",
+     "bytes": 1061625,
+     "res": 1024
+    },
+    "Opacity": {
+     "file": "textures/HAR05/T_FF_HAR05_Opacity.png",
+     "bytes": 138763,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 2076319,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.95,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     24,
+     40,
+     62
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD06",
+     "similarity": 0.196
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "HAR06",
+   "batch": 3,
+   "name_th": "ขนนกซ้อนชั้น",
+   "category": "Hair and Fur",
+   "classes": [
+    "archer",
+    "marcher"
+   ],
+   "generator": "mat_b3.hair_feathers",
+   "seed": 4163,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 250,
+   "relief_mm": 4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/HAR06/T_FF_HAR06_BaseColor.png",
+     "bytes": 1315716,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/HAR06/T_FF_HAR06_Height.png",
+     "bytes": 1835157,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/HAR06/T_FF_HAR06_Normal_DX.png",
+     "bytes": 2750322,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/HAR06/T_FF_HAR06_ORM.png",
+     "bytes": 1184574,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/HAR06/T_FF_HAR06_Mask.png",
+     "bytes": 1118868,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1583941,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.63,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     16,
+     43,
+     214
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET09",
+     "similarity": 0.241
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "FAB09",
+   "batch": 3,
+   "name_th": "ผ้ามัดหมี่ลายข้าวหลามตัด",
+   "category": "Fabric",
+   "classes": [
+    "healer",
+    "rogue"
+   ],
+   "generator": "mat_b3.fabric_ikat",
+   "seed": 4164,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 200,
+   "relief_mm": 0.8,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/FAB09/T_FF_FAB09_BaseColor.png",
+     "bytes": 1322703,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/FAB09/T_FF_FAB09_Height.png",
+     "bytes": 2009323,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/FAB09/T_FF_FAB09_Normal_DX.png",
+     "bytes": 2589201,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/FAB09/T_FF_FAB09_ORM.png",
+     "bytes": 947454,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/FAB09/T_FF_FAB09_Mask.png",
+     "bytes": 1176816,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1856329,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.57,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     34,
+     44,
+     204
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "HAR01",
+     "similarity": 0.329
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "FAB10",
+   "batch": 3,
+   "name_th": "ผ้าถักไหมพรม",
+   "category": "Fabric",
+   "classes": [],
+   "generator": "mat_b3.fabric_knit",
+   "seed": 4165,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 160,
+   "relief_mm": 4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/FAB10/T_FF_FAB10_BaseColor.png",
+     "bytes": 1276493,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/FAB10/T_FF_FAB10_Height.png",
+     "bytes": 1699420,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/FAB10/T_FF_FAB10_Normal_DX.png",
+     "bytes": 2347873,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/FAB10/T_FF_FAB10_ORM.png",
+     "bytes": 599924,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/FAB10/T_FF_FAB10_Mask.png",
+     "bytes": 918273,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1691230,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.85,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     24,
+     61,
+     83
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN04",
+     "similarity": 0.123
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "FAB11",
+   "batch": 3,
+   "name_th": "ผ้าลูกไม้คลุมพิธีกรรม",
+   "category": "Fabric",
+   "classes": [
+    "healer"
+   ],
+   "generator": "mat_b3.fabric_lace_veil",
+   "seed": 4166,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 200,
+   "relief_mm": 0.6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/FAB11/T_FF_FAB11_BaseColor.png",
+     "bytes": 846675,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/FAB11/T_FF_FAB11_Height.png",
+     "bytes": 298152,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/FAB11/T_FF_FAB11_Normal_DX.png",
+     "bytes": 390951,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/FAB11/T_FF_FAB11_ORM.png",
+     "bytes": 147241,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/FAB11/T_FF_FAB11_Mask.png",
+     "bytes": 275004,
+     "res": 1024
+    },
+    "Opacity": {
+     "file": "textures/FAB11/T_FF_FAB11_Opacity.png",
+     "bytes": 78448,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/FAB11/T_FF_FAB11_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1542503,
+   "vram_mib_delivered_est": 7.33,
+   "vram_mib_target_est": 117.33,
+   "checks": {
+    "seam_max_ratio": 0.86,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     163,
+     175,
+     221
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN03",
+     "similarity": 0.345
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "FAB12",
+   "batch": 3,
+   "name_th": "ผ้าลายสก็อตประจำกลุ่ม",
+   "category": "Fabric",
+   "classes": [
+    "sword",
+    "archer"
+   ],
+   "generator": "mat_b3.fabric_plaid",
+   "seed": 4167,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 180,
+   "relief_mm": 0.9,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/FAB12/T_FF_FAB12_BaseColor.png",
+     "bytes": 1229349,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/FAB12/T_FF_FAB12_Height.png",
+     "bytes": 2021875,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/FAB12/T_FF_FAB12_Normal_DX.png",
+     "bytes": 2742576,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/FAB12/T_FF_FAB12_ORM.png",
+     "bytes": 1033555,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/FAB12/T_FF_FAB12_Mask.png",
+     "bytes": 1252861,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1816918,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.36,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     31,
+     47,
+     151
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "HAR01",
+     "similarity": 0.217
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "FAB13",
+   "batch": 3,
+   "name_th": "สักหลาดปะลายเย็บมือ",
+   "category": "Fabric",
+   "classes": [
+    "mage",
+    "chef"
+   ],
+   "generator": "mat_b3.fabric_felt_applique",
+   "seed": 4168,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 200,
+   "relief_mm": 2,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/FAB13/T_FF_FAB13_BaseColor.png",
+     "bytes": 959368,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/FAB13/T_FF_FAB13_Height.png",
+     "bytes": 916128,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/FAB13/T_FF_FAB13_Normal_DX.png",
+     "bytes": 1447985,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/FAB13/T_FF_FAB13_ORM.png",
+     "bytes": 399150,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/FAB13/T_FF_FAB13_Mask.png",
+     "bytes": 859065,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1087685,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.65,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     60,
+     68,
+     220
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET10",
+     "similarity": 0.201
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA07",
+   "batch": 3,
+   "name_th": "หนังตุ่มขนนกใหญ่",
+   "category": "Leather",
+   "classes": [
+    "rogue",
+    "katana"
+   ],
+   "generator": "mat_b3.leather_quill",
+   "seed": 4169,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 150,
+   "relief_mm": 2,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA07/T_FF_LEA07_BaseColor.png",
+     "bytes": 1188599,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA07/T_FF_LEA07_Height.png",
+     "bytes": 1730241,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA07/T_FF_LEA07_Normal_DX.png",
+     "bytes": 2129540,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA07/T_FF_LEA07_ORM.png",
+     "bytes": 1041752,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA07/T_FF_LEA07_Mask.png",
+     "bytes": 1155131,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1516443,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.94,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     74,
+     100,
+     137
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB07",
+     "similarity": 0.156
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA08",
+   "batch": 3,
+   "name_th": "หนังฉลุลายเย็บคู่",
+   "category": "Leather",
+   "classes": [
+    "knight",
+    "chef"
+   ],
+   "generator": "mat_b3.leather_brogue",
+   "seed": 4170,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 200,
+   "relief_mm": 2.5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA08/T_FF_LEA08_BaseColor.png",
+     "bytes": 799003,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA08/T_FF_LEA08_Height.png",
+     "bytes": 1614161,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA08/T_FF_LEA08_Normal_DX.png",
+     "bytes": 1512526,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA08/T_FF_LEA08_ORM.png",
+     "bytes": 921257,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA08/T_FF_LEA08_Mask.png",
+     "bytes": 798465,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1003975,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 1.08,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     5,
+     34,
+     62
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "LEA02",
+     "similarity": 0.243
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "LEA09",
+   "batch": 3,
+   "name_th": "หนังดิบขูดบาง",
+   "category": "Leather",
+   "classes": [
+    "archer",
+    "mage"
+   ],
+   "generator": "mat_b3.leather_rawhide_parchment",
+   "seed": 4171,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 300,
+   "relief_mm": 1.5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/LEA09/T_FF_LEA09_BaseColor.png",
+     "bytes": 724327,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/LEA09/T_FF_LEA09_Height.png",
+     "bytes": 1464485,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/LEA09/T_FF_LEA09_Normal_DX.png",
+     "bytes": 580804,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/LEA09/T_FF_LEA09_ORM.png",
+     "bytes": 438750,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/LEA09/T_FF_LEA09_Mask.png",
+     "bytes": 746799,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/LEA09/T_FF_LEA09_Subsurface.png",
+     "bytes": 292770,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 672906,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 26.67,
+   "checks": {
+    "seam_max_ratio": 0.87,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     146,
+     180,
+     198
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET08",
+     "similarity": 0.255
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MET09",
+   "batch": 3,
+   "name_th": "เกราะ Brigandine ผ้าย้ำหมุดทองเหลือง",
+   "category": "Metal and Armor",
+   "classes": [
+    "sword",
+    "knight",
+    "tank"
+   ],
+   "generator": "mat_b3.metal_brigandine",
+   "seed": 4172,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 300,
+   "relief_mm": 5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MET09/T_FF_MET09_BaseColor.png",
+     "bytes": 1134328,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MET09/T_FF_MET09_Height.png",
+     "bytes": 1738903,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MET09/T_FF_MET09_Normal_DX.png",
+     "bytes": 2115550,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MET09/T_FF_MET09_ORM.png",
+     "bytes": 610730,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MET09/T_FF_MET09_Mask.png",
+     "bytes": 995408,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1014709,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.44,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     27,
+     39,
+     61
+    ],
+    "albedo_dielectric_in_range": true,
+    "albedo_metal_p2_p50_p98": [
+     127,
+     141,
+     196
+    ],
+    "albedo_metal_in_range": true,
+    "nearest_structure": {
+     "id": "STN05",
+     "similarity": 0.282
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MET10",
+   "batch": 3,
+   "name_th": "เกราะแผ่นรีดร่อง",
+   "category": "Metal and Armor",
+   "classes": [
+    "knight"
+   ],
+   "generator": "mat_b3.metal_fluted_plate",
+   "seed": 4173,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 300,
+   "relief_mm": 6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MET10/T_FF_MET10_BaseColor.png",
+     "bytes": 592872,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MET10/T_FF_MET10_Height.png",
+     "bytes": 1034334,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MET10/T_FF_MET10_Normal_DX.png",
+     "bytes": 362918,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MET10/T_FF_MET10_ORM.png",
+     "bytes": 535638,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MET10/T_FF_MET10_Mask.png",
+     "bytes": 281057,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 541722,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.4,
+    "seam_pass": true,
+    "albedo_metal_p2_p50_p98": [
+     164,
+     181,
+     186
+    ],
+    "albedo_metal_in_range": true,
+    "nearest_structure": {
+     "id": "WPN09",
+     "similarity": 0.701
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MET11",
+   "batch": 3,
+   "name_th": "เหล็กสนิมกินลึก",
+   "category": "Metal and Armor",
+   "classes": [],
+   "generator": "mat_b3.metal_deep_rust",
+   "seed": 4174,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 250,
+   "relief_mm": 3,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MET11/T_FF_MET11_BaseColor.png",
+     "bytes": 1145041,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MET11/T_FF_MET11_Height.png",
+     "bytes": 1709138,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MET11/T_FF_MET11_Normal_DX.png",
+     "bytes": 1778713,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MET11/T_FF_MET11_ORM.png",
+     "bytes": 563900,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MET11/T_FF_MET11_Mask.png",
+     "bytes": 999880,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1143725,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.83,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     36,
+     64,
+     99
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "GRD07",
+     "similarity": 0.259
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MET12",
+   "batch": 3,
+   "name_th": "เงินดุนลาย",
+   "category": "Metal and Armor",
+   "classes": [
+    "healer",
+    "knight"
+   ],
+   "generator": "mat_b3.metal_silver_repousse",
+   "seed": 4175,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 140,
+   "relief_mm": 4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MET12/T_FF_MET12_BaseColor.png",
+     "bytes": 554997,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MET12/T_FF_MET12_Height.png",
+     "bytes": 947482,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MET12/T_FF_MET12_Normal_DX.png",
+     "bytes": 931158,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MET12/T_FF_MET12_ORM.png",
+     "bytes": 687674,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MET12/T_FF_MET12_Mask.png",
+     "bytes": 582889,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 721099,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.2,
+    "seam_pass": true,
+    "albedo_metal_p2_p50_p98": [
+     117,
+     183,
+     223
+    ],
+    "albedo_metal_in_range": true,
+    "nearest_structure": {
+     "id": "GRD07",
+     "similarity": 0.562
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WPN07",
+   "batch": 3,
+   "name_th": "ก้านลูกธนูพันไหมทาสี",
+   "category": "Weapons",
+   "classes": [
+    "archer",
+    "marcher"
+   ],
+   "generator": "mat_b3.weapon_arrow_shaft",
+   "seed": 4176,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 80,
+   "relief_mm": 1,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WPN07/T_FF_WPN07_BaseColor.png",
+     "bytes": 460970,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WPN07/T_FF_WPN07_Height.png",
+     "bytes": 1130815,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WPN07/T_FF_WPN07_Normal_DX.png",
+     "bytes": 424036,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WPN07/T_FF_WPN07_ORM.png",
+     "bytes": 245236,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WPN07/T_FF_WPN07_Mask.png",
+     "bytes": 429196,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 600278,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.82,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     41,
+     137,
+     179
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD03",
+     "similarity": 0.588
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WPN08",
+   "batch": 3,
+   "name_th": "ใบมีดหินแก้วกะเทาะ",
+   "category": "Weapons",
+   "classes": [
+    "rogue",
+    "spellblade"
+   ],
+   "generator": "mat_b3.weapon_knapped_glass",
+   "seed": 4177,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 120,
+   "relief_mm": 6,
+   "tiling": "U",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WPN08/T_FF_WPN08_BaseColor.png",
+     "bytes": 622134,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WPN08/T_FF_WPN08_Height.png",
+     "bytes": 1290301,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WPN08/T_FF_WPN08_Normal_DX.png",
+     "bytes": 712692,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WPN08/T_FF_WPN08_ORM.png",
+     "bytes": 463455,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WPN08/T_FF_WPN08_Mask.png",
+     "bytes": 508386,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/WPN08/T_FF_WPN08_Subsurface.png",
+     "bytes": 1645,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 552063,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.63,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     21,
+     38,
+     80
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN02",
+     "similarity": 0.951
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WPN09",
+   "batch": 3,
+   "name_th": "ด้ามหอกไม้ไผ่ประกบลงรัก",
+   "category": "Weapons",
+   "classes": [
+    "sword",
+    "fist"
+   ],
+   "generator": "mat_b3.weapon_bamboo_lacquer",
+   "seed": 4178,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 200,
+   "relief_mm": 6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WPN09/T_FF_WPN09_BaseColor.png",
+     "bytes": 406740,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WPN09/T_FF_WPN09_Height.png",
+     "bytes": 898216,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WPN09/T_FF_WPN09_Normal_DX.png",
+     "bytes": 354946,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WPN09/T_FF_WPN09_ORM.png",
+     "bytes": 194666,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WPN09/T_FF_WPN09_Mask.png",
+     "bytes": 253427,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 548026,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.26,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     31,
+     68,
+     171
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET10",
+     "similarity": 0.701
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WPN10",
+   "batch": 3,
+   "name_th": "กระบังดาบฉลุ",
+   "category": "Weapons",
+   "classes": [
+    "katana",
+    "spellblade"
+   ],
+   "generator": "mat_b3.weapon_openwork_guard",
+   "seed": 4179,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 80,
+   "relief_mm": 4,
+   "tiling": "atlas",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WPN10/T_FF_WPN10_BaseColor.png",
+     "bytes": 908286,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WPN10/T_FF_WPN10_Height.png",
+     "bytes": 655358,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WPN10/T_FF_WPN10_Normal_DX.png",
+     "bytes": 763145,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WPN10/T_FF_WPN10_ORM.png",
+     "bytes": 346493,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WPN10/T_FF_WPN10_Mask.png",
+     "bytes": 503075,
+     "res": 1024
+    },
+    "Opacity": {
+     "file": "textures/WPN10/T_FF_WPN10_Opacity.png",
+     "bytes": 28860,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 648805,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": null,
+    "seam_pass": null,
+    "albedo_metal_p2_p50_p98": [
+     114,
+     137,
+     174
+    ],
+    "albedo_metal_in_range": true,
+    "nearest_structure": {
+     "id": "SKN06",
+     "similarity": 0.255
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD05",
+   "batch": 3,
+   "name_th": "แผงตอกไม้ไผ่สาน",
+   "category": "Wood",
+   "classes": [
+    "chef",
+    "archer"
+   ],
+   "generator": "mat_b3.wood_bamboo_mat",
+   "seed": 4180,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 300,
+   "relief_mm": 5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD05/T_FF_WOD05_BaseColor.png",
+     "bytes": 607770,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD05/T_FF_WOD05_Height.png",
+     "bytes": 944423,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD05/T_FF_WOD05_Normal_DX.png",
+     "bytes": 430257,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD05/T_FF_WOD05_ORM.png",
+     "bytes": 188458,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD05/T_FF_WOD05_Mask.png",
+     "bytes": 340500,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 702252,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 1.12,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     83,
+     128,
+     172
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET03",
+     "similarity": 0.236
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD06",
+   "batch": 3,
+   "name_th": "เปลือกไม้เบิร์ช",
+   "category": "Wood",
+   "classes": [
+    "archer"
+   ],
+   "generator": "mat_b3.wood_birch_bark",
+   "seed": 4181,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 350,
+   "relief_mm": 5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD06/T_FF_WOD06_BaseColor.png",
+     "bytes": 753875,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD06/T_FF_WOD06_Height.png",
+     "bytes": 812516,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD06/T_FF_WOD06_Normal_DX.png",
+     "bytes": 665999,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD06/T_FF_WOD06_ORM.png",
+     "bytes": 267393,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD06/T_FF_WOD06_Mask.png",
+     "bytes": 626966,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 709339,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.76,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     75,
+     132,
+     221
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "LEA02",
+     "similarity": 0.261
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN07",
+   "batch": 3,
+   "name_th": "หินแกรนิตผ่าหยาบ",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b3.stone_granite",
+   "seed": 4182,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 800,
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN07/T_FF_STN07_BaseColor.png",
+     "bytes": 824344,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN07/T_FF_STN07_Height.png",
+     "bytes": 1549530,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN07/T_FF_STN07_Normal_DX.png",
+     "bytes": 1598520,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN07/T_FF_STN07_ORM.png",
+     "bytes": 586345,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN07/T_FF_STN07_Mask.png",
+     "bytes": 1059221,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1342426,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.89,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     45,
+     154,
+     221
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN08",
+     "similarity": 0.437
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN08",
+   "batch": 3,
+   "name_th": "พื้นโมเสกโค้งวง",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b3.stone_mosaic",
+   "seed": 4183,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 1200,
+   "relief_mm": 8,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN08/T_FF_STN08_BaseColor.png",
+     "bytes": 1567241,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN08/T_FF_STN08_Height.png",
+     "bytes": 1161703,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN08/T_FF_STN08_Normal_DX.png",
+     "bytes": 1641498,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN08/T_FF_STN08_ORM.png",
+     "bytes": 889265,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN08/T_FF_STN08_Mask.png",
+     "bytes": 888227,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 2159461,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.73,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     59,
+     112,
+     225
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET12",
+     "similarity": 0.231
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN09",
+   "batch": 3,
+   "name_th": "หินบะซอลต์เสาเหลี่ยม",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b3.stone_basalt_columns",
+   "seed": 4184,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 2500,
+   "relief_mm": 200,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN09/T_FF_STN09_BaseColor.png",
+     "bytes": 671457,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN09/T_FF_STN09_Height.png",
+     "bytes": 1479754,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN09/T_FF_STN09_Normal_DX.png",
+     "bytes": 1520723,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN09/T_FF_STN09_ORM.png",
+     "bytes": 505286,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN09/T_FF_STN09_Mask.png",
+     "bytes": 514887,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 817502,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.64,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     16,
+     59,
+     81
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MAG08",
+     "similarity": 0.295
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD07",
+   "batch": 3,
+   "name_th": "ทางเกวียนโคลนมีน้ำขัง",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b3.ground_cart_track",
+   "seed": 4185,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 2500,
+   "relief_mm": 120,
+   "tiling": "U",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD07/T_FF_GRD07_BaseColor.png",
+     "bytes": 685618,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD07/T_FF_GRD07_Height.png",
+     "bytes": 1439987,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD07/T_FF_GRD07_Normal_DX.png",
+     "bytes": 1500961,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD07/T_FF_GRD07_ORM.png",
+     "bytes": 515814,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD07/T_FF_GRD07_Mask.png",
+     "bytes": 800465,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 858090,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.64,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     42,
+     68,
+     91
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET12",
+     "similarity": 0.562
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD08",
+   "batch": 3,
+   "name_th": "พื้นใบสนและลูกสน",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b3.ground_pine_needles",
+   "seed": 4186,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 700,
+   "relief_mm": 40,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD08/T_FF_GRD08_BaseColor.png",
+     "bytes": 1603228,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD08/T_FF_GRD08_Height.png",
+     "bytes": 1261331,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD08/T_FF_GRD08_Normal_DX.png",
+     "bytes": 2015079,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD08/T_FF_GRD08_ORM.png",
+     "bytes": 1181534,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD08/T_FF_GRD08_Mask.png",
+     "bytes": 1158943,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 2178301,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.71,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     23,
+     33,
+     115
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "SKN08",
+     "similarity": 0.139
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "GRD09",
+   "batch": 3,
+   "name_th": "เถ้าและกรวดภูเขาไฟ",
+   "category": "Ground and Nature",
+   "classes": [],
+   "generator": "mat_b3.ground_volcanic_cinder",
+   "seed": 4187,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 900,
+   "relief_mm": 45,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/GRD09/T_FF_GRD09_BaseColor.png",
+     "bytes": 1147074,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/GRD09/T_FF_GRD09_Height.png",
+     "bytes": 1678551,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/GRD09/T_FF_GRD09_Normal_DX.png",
+     "bytes": 2264483,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/GRD09/T_FF_GRD09_ORM.png",
+     "bytes": 1069556,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/GRD09/T_FF_GRD09_Mask.png",
+     "bytes": 971628,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1430422,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.87,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     30,
+     52,
+     112
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MAG08",
+     "similarity": 0.205
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG07",
+   "batch": 3,
+   "name_th": "วงเวทบนแผ่นหิน",
+   "category": "Magical Materials",
+   "classes": [
+    "mage",
+    "healer",
+    "spellblade"
+   ],
+   "generator": "mat_b3.magic_seal_circle",
+   "seed": 4188,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1500,
+   "relief_mm": 15,
+   "tiling": "atlas",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG07/T_FF_MAG07_BaseColor.png",
+     "bytes": 934404,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG07/T_FF_MAG07_Height.png",
+     "bytes": 1594871,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG07/T_FF_MAG07_Normal_DX.png",
+     "bytes": 1209836,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG07/T_FF_MAG07_ORM.png",
+     "bytes": 403274,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG07/T_FF_MAG07_Mask.png",
+     "bytes": 881770,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG07/T_FF_MAG07_Emissive.png",
+     "bytes": 413041,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 754436,
+   "vram_mib_delivered_est": 7.33,
+   "vram_mib_target_est": 117.33,
+   "checks": {
+    "seam_max_ratio": null,
+    "seam_pass": null,
+    "albedo_dielectric_p2_p50_p98": [
+     48,
+     62,
+     77
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET04",
+     "similarity": 0.18
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "MAG08",
+   "batch": 3,
+   "name_th": "แก้วกักควันวิญญาณ",
+   "category": "Magical Materials",
+   "classes": [
+    "mage",
+    "marcher"
+   ],
+   "generator": "mat_b3.magic_soul_glass",
+   "seed": 4189,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 200,
+   "relief_mm": 1,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/MAG08/T_FF_MAG08_BaseColor.png",
+     "bytes": 838941,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/MAG08/T_FF_MAG08_Height.png",
+     "bytes": 666398,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/MAG08/T_FF_MAG08_Normal_DX.png",
+     "bytes": 198412,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/MAG08/T_FF_MAG08_ORM.png",
+     "bytes": 61936,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/MAG08/T_FF_MAG08_Mask.png",
+     "bytes": 1206492,
+     "res": 1024
+    },
+    "Emissive": {
+     "file": "textures/MAG08/T_FF_MAG08_Emissive.png",
+     "bytes": 633636,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/MAG08/T_FF_MAG08_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 579053,
+   "vram_mib_delivered_est": 8.0,
+   "vram_mib_target_est": 32.0,
+   "checks": {
+    "seam_max_ratio": 0.86,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     15,
+     37,
+     141
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET04",
+     "similarity": 0.429
     }
    },
    "art_review": "pending",
