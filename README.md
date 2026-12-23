@@ -19,6 +19,7 @@
 - textures/<ID>/  BaseColor, Normal_DX, ORM (R=AO G=Rough B=Metal), Height 16-bit, Mask (R=ID G=Cavity), Opacity/Emissive/Subsurface เมื่อจำเป็น
 - textures/_shared/  FXMask และ Detail Normal 4 แบบ
 - textures/_decals/  กระ ไฝ แผลเป็น ตอหนวด รอยสัก เพนต์ศึก เขียนตา บลัชออน (ใช้ได้ทุกเพศ ไม่นับเป็นวัสดุฐาน)
+- ดีเทลเล็ก: decal 11 แบบ (สี+alpha และ Normal_DX) ใน textures/_decals/ และ Detail Normal เพิ่ม 8 แบบใน textures/_shared/ สร้างด้วย `python3 src/details.py`
 - preview/  หน้าพรีวิวมือถือ
 - manifest.json  แหล่งที่มา สิทธิ์ ความละเอียด ขนาด VRAM ประมาณ ผลตรวจ
 - ue5/  สคริปต์ import และ HLSL (ยังไม่ทดสอบ)

@@ -74,6 +74,7 @@ td{border-bottom:1px solid var(--ln);padding:5px 4px;vertical-align:top}
  <div class="row"><button id="sto">Stochastic tiling</button></div>
  <p class="h">Stochastic tiling เหมาะกับหิน ดิน ผิว และโลหะ ไม่เหมาะกับลายทอ ลายตอก หรืออักขระ เพราะลายจะขาด</p>
  <div class="h">ชั้นตกแต่งผิวตัวละคร (ใช้กับ Character Skin)</div><div class="row" id="decals"></div>
+ <div class="h">ดีเทลเล็ก (แปะได้ทุกวัสดุ)</div><div class="row" id="bits"></div>
 </section>
 
 <section id="s5"><table id="info"></table></section>
@@ -247,6 +248,7 @@ const VIEWS=['ภาพจริง','BaseColor','Normal (DX)','Roughness','Meta
 const DYN={wet:'เปียก',mud:'โคลน',dust:'ฝุ่น',snow:'หิมะเกาะ',burn:'รอยไหม้',blood:'คราบเลือด',damage:'เสียหาย',age:'ความเก่า',magic:'พลังเวท'};
 const CLASSES={fist:'นักสู้หมัด',sword:'นักดาบ',spellblade:'นักดาบเวท',katana:'นักดาบคาตานะ',knight:'นักดาบยุโรป',rogue:'โจร',mage:'นักเวท',healer:'ฮีลเลอร์',chef:'เชฟ',archer:'นักธนู',marcher:'นักธนูเวท',tank:'แทงค์'};
 const DECALS={Freckles:'กระ',Moles:'ไฝ',HealedScar:'แผลเป็น',Stubble:'ตอหนวด',Tattoo:'รอยสัก',WarPaint:'เพนต์ศึก',Kohl:'เขียนตา',Blush:'บลัชออน'};
+const BITS={Stitches:'ตะเข็บ',Rivets:'หมุดย้ำ',Cracks:'รอยร้าว',Scratches:'รอยขีด',Chips:'รอยบิ่น',RustStreaks:'คราบสนิมไหล',Soot:'เขม่า',Moss:'ตะไคร่',WaxSeal:'ตราครั่ง',Splatter:'คราบกระเซ็น',Buttons:'กระดุม'};
 const st={shape:'ทรงกลม',light:'กลางวันหิมะ',view:0,yaw:.5,pitch:.2,cmp:0,split:.5,tile:2,macro:0,seed:0,sto:0,spin:false,zoom:3.1,lrot:.7,decal:null,
  use:{N:1,AO:1,R:1,M:1,E:1,S:1,H:1}};
 Object.keys(DYN).forEach(k=>st[k]=0);
@@ -266,7 +268,10 @@ function ui(){
  buttons('views',VIEWS.map((n,i)=>[i,n]),k=>st.view==k,k=>st.view=k);
  buttons('toggles',[['N','Normal'],['AO','AO'],['R','Roughness'],['M','Metallic'],['E','Emissive'],['S','SSS'],['H','Displacement']],k=>st.use[k],k=>st.use[k]^=1);
  buttons('cmp',[[0,'ปิด'],[1,'ใหม่ | เก่า'],[2,'วัสดุ A | B']],k=>st.cmp==k,k=>{st.cmp=k;if(k==1&&!Object.keys(DYN).some(d=>st[d]))preset();labels()});
- buttons('decals',[['','ไม่มี'],...Object.entries(DECALS)],k=>(st.decal||'')==k,async k=>{st.decal=k||null;decalTex=k?await load(`t/decal_${k}.png`):null;redraw()});
+ const pickDecal=async k=>{st.decal=k||null;decalTex=k?await load(`t/decal_${k}.png`):null;
+   for(const[id,set_]of[['decals',DECALS],['bits',BITS]]){const keys=['',...Object.keys(set_)];[...$(id).children].forEach((b,i)=>b.classList.toggle('on',(st.decal||'')==keys[i]))}redraw()};
+ buttons('decals',[['','ไม่มี'],...Object.entries(DECALS)],k=>(st.decal||'')==k,pickDecal);
+ buttons('bits',[['','ไม่มี'],...Object.entries(BITS)],k=>(st.decal||'')==k,pickDecal);
  for(const[k,n]of Object.entries(DYN)){const l=document.createElement('label');l.className='sl';l.innerHTML=`${n}<input type="range" id="d_${k}" min="0" max="1" step=".01" value="0"><output></output>`;$('dyn').append(l)}
  document.querySelectorAll('input[type=range]').forEach(r=>{const show=()=>r.nextElementSibling.textContent=(+r.value).toFixed(r.step>=1?0:2).replace(/^0\./,'.');
   r.oninput=()=>{st[r.id.replace('d_','')]=+r.value;show();redraw()};show()});
@@ -337,7 +342,7 @@ function draw(){
   Object.entries(names).forEach(([k,t],i)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t||blank);gl.uniform1i(U(k),i)});
   const en=S.entry,skin=en.category=='Character Skin';
   gl.uniform1f(U('hasE'),+!!S.Emissive);gl.uniform1f(U('hasS'),+!!S.Subsurface);gl.uniform1f(U('hasOp'),+!!S.Opacity);
-  gl.uniform1f(U('hasD'),+!!(decalTex&&skin));
+  gl.uniform1f(U('hasD'),+!!(decalTex&&(skin||st.decal in BITS)));
   gl.uniform1f(U('height'),Math.min(.07,en.relief_mm/en.tile_mm*2/st.tile));
   gl.uniform1f(U('useH'),st.use.H&&st.shape!='ห่วง'&&!S.Opacity?1:0);
   for(const k in st.use)if(k!='H')gl.uniform1f(U('use'+k),st.use[k]);
