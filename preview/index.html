@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Frostfall Material Preview</title>
-<meta name="claude:search" content="Mobile material viewer for the Frostfall fantasy game, Batch 01. Rotate 3D shapes, change lighting, compare new and worn surfaces, inspect PBR texture maps and file sizes.">
+<meta name="claude:search" content="Mobile material viewer for the Frostfall fantasy game, Batches 01-02. Rotate 3D shapes, change lighting, compare new and worn surfaces, inspect PBR texture maps and file sizes.">
 <style>
 :root{--bg:#0d1015;--pn:#151a22;--ln:#2a3341;--tx:#dfe6ee;--mu:#8b98aa;--ac:#8fd0e8}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -34,13 +34,13 @@ td{border-bottom:1px solid var(--ln);padding:5px 4px;vertical-align:top}
 </style>
 </head>
 <body>
-<header><h1>FROSTFALL</h1><span>Material Library · Batch 01</span></header>
+<header><h1>FROSTFALL</h1><span>Material Library · Batch 01–02</span></header>
 <div id="stage"><canvas id="c"></canvas><div id="lab"><b id="labA"></b><b id="labB"></b></div><div id="title">กำลังโหลด…</div></div>
 <nav id="tabs"></nav>
 <div id="err"></div>
 
 <section id="s0" class="on">
- <div class="row"><select id="cat"></select><select id="cls"></select></div>
+ <div class="row"><select id="bat"><option value="">ทุก Batch</option><option value="1">Batch 01</option><option value="2">Batch 02</option></select><select id="cat"></select><select id="cls"></select></div>
  <div id="grid"></div>
 </section>
 
@@ -246,7 +246,7 @@ const LIGHTS={'กลางวันหิมะ':[[1.25,1.3,1.4],[.34,.43,.58],
 const VIEWS=['ภาพจริง','BaseColor','Normal (DX)','Roughness','Metallic','AO','Decal','Material ID','Cavity','Emissive','Subsurface','Opacity'];
 const DYN={wet:'เปียก',mud:'โคลน',dust:'ฝุ่น',snow:'หิมะเกาะ',burn:'รอยไหม้',blood:'คราบเลือด',damage:'เสียหาย',age:'ความเก่า',magic:'พลังเวท'};
 const CLASSES={fist:'นักสู้หมัด',sword:'นักดาบ',spellblade:'นักดาบเวท',katana:'นักดาบคาตานะ',knight:'นักดาบยุโรป',rogue:'โจร',mage:'นักเวท',healer:'ฮีลเลอร์',chef:'เชฟ',archer:'นักธนู',marcher:'นักธนูเวท',tank:'แทงค์'};
-const DECALS={Freckles:'กระ',Moles:'ไฝ',HealedScar:'แผลเป็น',Stubble:'ตอหนวด',Tattoo:'รอยสัก',WarPaint:'เพนต์ศึก'};
+const DECALS={Freckles:'กระ',Moles:'ไฝ',HealedScar:'แผลเป็น',Stubble:'ตอหนวด',Tattoo:'รอยสัก',WarPaint:'เพนต์ศึก',Kohl:'เขียนตา',Blush:'บลัชออน'};
 const st={shape:'ทรงกลม',light:'กลางวันหิมะ',view:0,yaw:.5,pitch:.2,cmp:0,split:.5,tile:2,macro:0,seed:0,sto:0,spin:false,zoom:3.1,lrot:.7,decal:null,
  use:{N:1,AO:1,R:1,M:1,E:1,S:1,H:1}};
 Object.keys(DYN).forEach(k=>st[k]=0);
@@ -299,9 +299,9 @@ function info(e){const c=e.checks,t=$('info');t.textContent='';
  for(const[k,v]of rows){const r=t.insertRow();r.insertCell().textContent=k;r.insertCell().textContent=v}}
 
 function grid(){const g=$('grid');g.textContent='';
- M.items.filter(e=>(!$('cat').value||e.category==$('cat').value)&&(!$('cls').value||e.classes.includes($('cls').value))).forEach(e=>{
+ M.items.filter(e=>(!$('bat').value||e.batch==$('bat').value)&&(!$('cat').value||e.category==$('cat').value)&&(!$('cls').value||e.classes.includes($('cls').value))).forEach(e=>{
   const b=document.createElement('button');b.dataset.id=e.id;b.classList.toggle('on',A?.entry.id==e.id);
-  const im=document.createElement('i'),n=M.items.indexOf(e);im.style.cssText=`display:block;aspect-ratio:1;background:url(t/thumbs.jpg) ${n%6*20}% ${(n/6|0)*25}%/600% 500%`;
+  const im=document.createElement('i'),n=M.items.indexOf(e);im.style.cssText=`display:block;aspect-ratio:1;background:url(t/thumbs.jpg) ${n%6*20}% ${(n/6|0)*100/(Math.ceil(M.items.length/6)-1)}%/600% ${Math.ceil(M.items.length/6)*100}%`;
   const d=document.createElement('div');d.textContent=e.name_th;b.append(im,d);b.onclick=()=>choose(e);g.append(b)})}
 
 /* ---------- camera + draw ---------- */
@@ -365,7 +365,7 @@ async function main(){
  opt('cat',[['','ทุกหมวด'],...[...new Set(M.items.map(e=>e.category))].map(c=>[c,c])]);
  opt('cls',[['','ทุกคลาส'],...Object.entries(CLASSES)]);
  opt('matB',M.items.map(e=>[e.id,e.id+' '+e.name_th]));
- $('cat').onchange=$('cls').onchange=grid;
+ $('cat').onchange=$('cls').onchange=$('bat').onchange=grid;
  $('matB').onchange=async()=>{B=await loadSet(M.items.find(e=>e.id==$('matB').value));labels();redraw()};
  $('matB').value='MET01';$('matB').onchange();
  grid();await choose(M.items.find(e=>e.id=='MET04'));

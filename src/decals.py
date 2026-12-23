@@ -71,6 +71,16 @@ def main():
     paint *= smooth(-.5, .1, c.fbm(60, oct=4, k=8))
     save("WarPaint", rgb("7d1f18"), paint)
 
+    # make-up layers: placed in UV, repositionable on any face, not tied to body type
+    lx = (c.u * 2) % 1 - .5
+    upper = .5 - .07 * np.cos(np.pi * np.clip(lx / .34, -1, 1) / 2) - .05 * np.clip(lx, 0, None)
+    thick = .006 + .018 * smooth(-.2, .34, lx)
+    line = smooth(1, .6, np.abs(c.v - upper) / thick) * (np.abs(lx) < .36)
+    save("Kohl", rgb("14100f"), line * (.85 + .15 * c.fbm(90, k=9)))
+    dx, dy = (c.u * 2) % 1 - .5, c.v - .55
+    glow = np.exp(-((dx / .2) ** 2 + (dy / .1) ** 2))
+    save("Blush", rgb("b4434a"), glow * .5 * (.85 + .3 * c.fbm(120, k=10)))
+
 
 if __name__ == "__main__":
     main()

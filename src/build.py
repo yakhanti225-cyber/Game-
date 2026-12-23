@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from ffcore import Ctx, F, normal_map, ambient_occlusion, cavity
 import mat_organic as O
 import mat_hard as H
+import mat_b2 as B
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -46,6 +47,37 @@ M = [
  ("MAG01", H.magic_mana_crystal, "ผลึกมานา", "Magical Materials", ["mage", "marcher", "healer"], 2048, 200, 20, "UV"),
  ("MAG02", H.magic_rune_alloy, "โลหะผสมสลักอักขระเวท", "Magical Materials", ["spellblade"], 4096, 160, 1.5, "U"),
  ("MAG03", H.magic_ember_obsidian, "ออบซิเดียนเส้นลาวา", "Magical Materials", ["spellblade", "mage", "marcher"], 2048, 400, 25, "UV"),
+ # ---- batch 02 (index >= 30)
+ ("SKN04", B.skin_dragonkin, "ผิวเกล็ดเผ่ามังกร", "Character Skin", [], 4096, 80, 2.5, "UV"),
+ ("SKN05", B.skin_lips, "ผิวริมฝีปาก ร่องและผิวแตก", "Character Skin", [], 4096, 30, 0.6, "UV"),
+ ("SKN06", B.skin_nails, "Atlas เล็บ 4 นิ้ว", "Character Skin", ['fist'], 2048, 70, 2, "atlas"),
+ ("HAR03", B.hair_braids, "ผมถักเปีย", "Hair and Fur", [], 4096, 120, 5, "UV"),
+ ("HAR04", B.fur_spotted_short, "ขนสั้นลายดอก", "Hair and Fur", ['rogue', 'archer'], 2048, 300, 3, "UV"),
+ ("FAB05", B.fabric_gambeson, "ผ้าบุนวมเดินตะเข็บ (Gambeson)", "Fabric", ['sword', 'knight', 'tank'], 2048, 300, 9, "UV"),
+ ("FAB06", B.fabric_embroidered_band, "Trim Sheet แถบผ้าปัก", "Fabric", ['healer', 'mage'], 4096, 160, 1.2, "U"),
+ ("FAB07", B.fabric_velvet_crushed, "กำมะหยี่ยับ", "Fabric", ['mage', 'healer'], 2048, 250, 3, "UV"),
+ ("FAB08", B.fabric_waxed_canvas_apron, "ผ้าใบเคลือบไข ผ้ากันเปื้อนเชฟ", "Fabric", ['chef'], 2048, 350, 2.5, "UV"),
+ ("LEA04", B.leather_reptile, "หนังสัตว์เลื้อยคลาน", "Leather", ['rogue', 'sword'], 2048, 180, 2, "UV"),
+ ("LEA05", B.leather_boiled_lamellar, "หนังต้มแข็ง แผ่นร้อยเชือก", "Leather", ['archer', 'sword', 'katana'], 2048, 300, 6, "UV"),
+ ("LEA06", B.leather_patchwork, "หนังปะเย็บซ่อม", "Leather", ['rogue', 'chef'], 2048, 250, 2.5, "UV"),
+ ("MET05", B.metal_scale_armor, "เกราะเกล็ดเหล็ก", "Metal and Armor", ['sword', 'tank'], 2048, 200, 4, "UV"),
+ ("MET06", B.metal_bronze_verdigris, "สำริดหล่อลายนูน สนิมเขียว", "Metal and Armor", ['knight', 'tank', 'healer'], 2048, 200, 4, "UV"),
+ ("MET07", B.metal_gold_filigree, "ลวดทองฉลุลายบนเหล็กรมดำ", "Metal and Armor", ['healer', 'spellblade', 'knight'], 4096, 90, 1.5, "UV"),
+ ("MET08", B.metal_copper_cookware, "ทองแดงตีผิว เครื่องครัว", "Metal and Armor", ['chef'], 2048, 300, 2, "U"),
+ ("WPN04", B.weapon_cord_grip, "ด้ามคันธนูพันเชือกป่าน", "Weapons", ['archer', 'marcher'], 4096, 90, 2.5, "UV"),
+ ("WPN05", B.weapon_urushi_saya, "ฝักดาบลงรักโรยทอง", "Weapons", ['katana'], 4096, 160, 0.6, "UV"),
+ ("WPN06", B.weapon_wire_grip, "ด้ามดาบหนังพันลวด", "Weapons", ['knight', 'sword', 'spellblade'], 4096, 110, 4, "UV"),
+ ("WOD03", B.wood_banded_shield, "ไม้โล่รัดแถบเหล็ก", "Wood", ['tank', 'knight'], 2048, 700, 12, "UV"),
+ ("WOD04", B.wood_carved_rosewood, "ไม้เข้มแกะสลักลายห่วง", "Wood", ['marcher', 'mage'], 4096, 160, 4, "UV"),
+ ("STN04", B.stone_veined_marble, "หินอ่อนลายเส้น", "Stone and Architecture", [], 2048, 1200, 3, "UV"),
+ ("STN05", B.stone_old_brick, "กำแพงอิฐเก่า", "Stone and Architecture", [], 2048, 1000, 18, "UV"),
+ ("STN06", B.stone_ritual_hex, "พื้นวิหารหกเหลี่ยมสลักตรา", "Stone and Architecture", ['healer'], 2048, 1600, 30, "UV"),
+ ("GRD04", B.ground_meadow_grass, "ทุ่งหญ้าและดอกไม้", "Ground and Nature", [], 2048, 800, 50, "UV"),
+ ("GRD05", B.ground_dune_sand, "ทรายเป็นริ้วคลื่น", "Ground and Nature", [], 2048, 1500, 40, "UV"),
+ ("GRD06", B.ground_mossy_roots, "รากไม้และมอส", "Ground and Nature", [], 2048, 1500, 90, "UV"),
+ ("MAG04", B.magic_frost_rime, "น้ำแข็งเกล็ดเวท", "Magical Materials", ['mage', 'marcher'], 2048, 300, 6, "UV"),
+ ("MAG05", B.magic_heartwood_veins, "เปลือกไม้มีชีวิต เส้นยางเรืองแสง", "Magical Materials", ['marcher', 'healer'], 2048, 400, 20, "UV"),
+ ("MAG06", B.magic_astral_cloth, "ผ้าดาราจักร ปักกลุ่มดาว", "Magical Materials", ['mage', 'healer'], 4096, 300, 1, "UV"),
 ]
 
 
@@ -134,7 +166,7 @@ def one(args):
     bpp = dict(BaseColor=1, Normal=1, ORM=1, Height=.5, Mask=1, Opacity=.5, Emissive=1, Subsurface=.5)
     vram = lambda r: round(sum(bpp[n] for n in maps) * r * r * 4 / 3 / 2 ** 20, 2)
     entry = dict(
-        id=mid, name_th=th, category=cat, classes=classes, generator=f"{fn.__module__}.{fn.__name__}",
+        id=mid, batch=1 if idx < 30 else 2, name_th=th, category=cat, classes=classes, generator=f"{fn.__module__}.{fn.__name__}",
         seed=4100 + idx, source="Original procedural code (NumPy). No photos, scans, third-party textures or "
         "image-generation model. Code written with an AI assistant.",
         license="No third-party material included; project owner to decide licence terms.",
@@ -203,7 +235,7 @@ def main():
     # positive control: a recoloured + shifted copy must be caught
     control = similarity(res[0][1], tuple(np.roll(t * .7, (17, 41), (0, 1)) / .7 for t in res[0][1]))
     manifest = dict(
-        project="Frostfall", batch="01", materials=len(entries), goal=375,
+        project="Frostfall", batch="01-02", materials=len(entries), goal=375,
         tools="Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
         packing="ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). "
                 "Height: 16-bit, also use for displacement.",
@@ -216,8 +248,8 @@ def main():
         json.dump(manifest, f, ensure_ascii=False, indent=1)
     with open(os.path.join(ROOT, "preview", "manifest.json"), "w") as f:
         json.dump(manifest, f, ensure_ascii=False, separators=(",", ":"))
-    sheet = Image.new("RGB", (6 * 320, 5 * 320))
-    thumbs = Image.new("RGB", (6 * 192, 5 * 192))
+    sheet = Image.new("RGB", (6 * 320, (len(entries) + 5) // 6 * 320))
+    thumbs = Image.new("RGB", (6 * 192, (len(entries) + 5) // 6 * 192))
     for i, e in enumerate(entries):
         base = Image.open(os.path.join(ROOT, e["maps"]["BaseColor"]["file"]))
         sheet.paste(base.resize((320, 320), Image.LANCZOS), ((i % 6) * 320, (i // 6) * 320))
