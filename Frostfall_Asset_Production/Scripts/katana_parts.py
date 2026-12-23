@@ -24,12 +24,17 @@ CORE_RX, CORE_RY = .0158, .0112
 PARTS = {}                    # part id -> empty
 
 
+SORI_R = LEN**2/(8*.017)      # one circular-like arc, 17 mm of sori over the blade
+
+
 def bend(z):
-    return .017*math.sin(PI*min(max((z - G)/LEN, 0), 1)) - .012*((z - G)/LEN)**2
+    """Single curve for the whole sword. Zero offset and zero slope at the guard,
+    so blade and handle leave the tsuba square to it, both sweeping to the spine."""
+    return -(z - G)**2/(2*SORI_R)
 
 
-def hx(z):                    # handle curve continues the blade's sori
-    return bend(G)*max(0.0, (z + .13)/.25)
+def hx(z):
+    return bend(z)
 
 
 def part(pid):
@@ -468,7 +473,7 @@ def export():
     print("EXPORTED", len(manifest), sum(p["tris"] for p in manifest), flush=True)
 
 
-SHOTS = {"assembled": ((.335, .035, 0), 2.14, 68, 0, 70, -9),
+SHOTS = {"assembled": ((.345, .005, 0), 2.14, 82, 0, 70, 0),
          "hilt": ((.050, -.004, 0), .62, 52, -24, 85, -12),
          "parts": ((.290, -.008, -.02), 2.20, 88, 0, 70, 0)}
 

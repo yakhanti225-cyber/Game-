@@ -48,7 +48,7 @@
   },
   {
    "part": "07_tsuka_core",
-   "tris": 20308,
+   "tris": 20310,
    "materials": [
     "kp_hoo"
    ]
@@ -97,7 +97,7 @@
   },
   {
    "part": "13_saya",
-   "tris": 104584,
+   "tris": 104558,
    "materials": [
     "kp_urushi"
    ]

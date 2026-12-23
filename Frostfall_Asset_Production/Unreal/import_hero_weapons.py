@@ -61,6 +61,9 @@ def material(name):
 
 
 for name in NAMES:
+    if not os.path.exists(f"{SRC}/FBX/SM_{name}.fbx"):
+        unreal.log_warning(f"Skipped {name}: no FBX")
+        continue
     ui = unreal.FbxImportUI()
     ui.import_mesh, ui.import_materials, ui.import_textures, ui.import_as_skeletal = True, False, False, False
     ui.static_mesh_import_data.combine_meshes = False

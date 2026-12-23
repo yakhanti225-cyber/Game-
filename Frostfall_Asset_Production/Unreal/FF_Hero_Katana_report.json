@@ -1,0 +1,26 @@
+{
+ "FF_Hero_Katana": {
+  "tris_hero": 467657,
+  "tris_LOD0_1_2": [
+   22375,
+   10068,
+   3355
+  ],
+  "texture_res": 2048,
+  "max_bake_miss": 0.0,
+  "low_poly": "automatic decimation, not hand retopology",
+  "unreal_tested": false
+ },
+ "FF_Hero_Katana_Saya": {
+  "tris_hero": 136094,
+  "tris_LOD0_1_2": [
+   4596,
+   2068,
+   688
+  ],
+  "texture_res": 2048,
+  "max_bake_miss": 0.0,
+  "low_poly": "automatic decimation, not hand retopology",
+  "unreal_tested": false
+ }
+}

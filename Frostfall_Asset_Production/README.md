@@ -33,6 +33,8 @@ Blender 5.3 (โมดูล `bpy` แบบไม่มีหน้าจอ) �
 `Weapons/` `Armor/` (.blend + Textures) · `Exports/FBX` `Exports/GLB` · `Previews/` · `Viewer/` (พรีวิวมือถือ) · `Manifests/` · `ASSET_REGISTRY.json` `PROGRESS.json` `PRODUCTION_QUEUE.json` `BLOCKED_TASKS.json` `QUALITY_REPORT.json` `NEXT_ACTIONS.md`
 
 ## Hero swords (work in progress, not approved)
-- `Scripts/hero.py` -> `Hero/katana`, `Hero/sword` (first version; sword has only the full 4K render)
-- `Scripts/katana_parts.py` -> `Hero/katana_parts` (katana as 18 separate parts, high poly, not game ready)
-- `Scripts/game.py` and `Unreal/import_hero_weapons.py`: written but **never run**; no Unreal files exist yet
+- `Scripts/hero.py` -> `Hero/katana`, `Hero/sword` (first version; sword has only the full 4K render; katana renders here still have the old bent-at-guard blade)
+- `Scripts/katana_parts.py` -> `Hero/katana_parts` (current katana: 18 separate parts, single continuous curve, high poly)
+- `Scripts/game_katana.py` -> `Unreal/` (game katana + scabbard: LOD0/1/2, 2K textures, UCX, sockets; low poly is automatic decimation; no automated QA)
+- `Unreal/Preview_simulated/` third-person view rendered in **Blender**, not Unreal; the figure is a scale dummy only
+- `Unreal/import_hero_weapons.py`: **never run in Unreal**. No game version of the European sword yet
