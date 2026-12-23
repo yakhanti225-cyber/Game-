@@ -14,6 +14,7 @@ import mat_b2 as B
 import mat_b3 as D
 import mat_b4 as E
 import mat_b5 as G5
+import mat_b6 as G6
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -174,6 +175,37 @@ M = [
  ("GRD13", G5.ground_tracks_mud, "โคลนมีรอยเกือกม้า", "Ground and Nature", [], 2048, 2000, 60, "UV"),
  ("GRD14", G5.ground_fungi_floor, "พื้นป่าเห็ดและมอส", "Ground and Nature", [], 2048, 1000, 60, "UV"),
  ("GRD15", G5.ground_pahoehoe, "ลาวาเย็นตัวเป็นเกลียวเชือก", "Ground and Nature", [], 2048, 3000, 200, "UV"),
+ # ---- batch 06 (index >= 150)
+ ("SKN13", G6.skin_scarification, "ผิวลายแผลนูนประดับ", "Character Skin", ['tank', 'rogue'], 4096, 120, 2, "UV"),
+ ("SKN14", G6.skin_cold_wet, "ผิวขนลุกเปียกหยดน้ำ", "Character Skin", [], 4096, 70, 1.5, "UV"),
+ ("HAR09", G6.hair_horse_mane, "แผงคอม้า", "Hair and Fur", ['knight', 'marcher'], 4096, 300, 5, "UV"),
+ ("HAR10", G6.hair_boar_bristle, "ขนหมูป่าแข็ง", "Hair and Fur", ['tank'], 2048, 200, 8, "UV"),
+ ("FAB25", G6.fabric_ruffles, "ผ้าชีฟองระบายซ้อนชั้น", "Fabric", ['healer', 'mage'], 2048, 300, 12, "UV"),
+ ("FAB26", G6.fabric_crewel, "ผ้าปักดอกด้วยไหมพรม", "Fabric", ['healer', 'chef'], 4096, 300, 3, "UV"),
+ ("FAB27", G6.fabric_wrap_bandage, "ผ้าพันแผลพันไขว้", "Fabric", ['fist', 'rogue'], 2048, 160, 5, "UV"),
+ ("FAB28", G6.fabric_sequin, "ผ้าเกล็ดเลื่อม", "Fabric", ['mage'], 4096, 150, 3, "UV"),
+ ("FAB29", G6.fabric_frogging, "เสื้อเครื่องแบบกระดุมเชือกถัก", "Fabric", ['knight', 'marcher'], 4096, 450, 8, "UV"),
+ ("LEA16", G6.leather_painted_shield, "หนังหุ้มโล่เขียนสี", "Leather", ['knight', 'sword'], 2048, 600, 3, "UV"),
+ ("LEA17", G6.leather_cutwork, "หนังฉลุลายรองผ้า", "Leather", ['spellblade', 'archer'], 2048, 250, 4, "UV"),
+ ("MET21", G6.metal_sabaton_lames, "แผ่นเกราะซ้อนข้อต่อ", "Metal and Armor", ['knight', 'tank'], 4096, 250, 12, "UV"),
+ ("MET22", G6.metal_plated_mail, "เกราะห่วงเสริมแผ่น", "Metal and Armor", ['sword', 'spellblade'], 4096, 250, 6, "UV"),
+ ("MET23", G6.metal_clockwork, "กลไกเฟือง", "Metal and Armor", ['marcher', 'mage'], 2048, 300, 20, "UV"),
+ ("MET24", G6.metal_inscribed_bronze, "สำริดหล่อจารึก", "Metal and Armor", ['healer'], 2048, 400, 5, "UV"),
+ ("WPN19", G6.weapon_tsuchime_cleaver, "ใบมีดครัวตีรอยค้อน", "Weapons", ['chef'], 4096, 200, 2, "U"),
+ ("WPN20", G6.weapon_flame_blade, "ใบดาบคมคลื่น", "Weapons", ['spellblade', 'sword'], 4096, 400, 8, "U"),
+ ("WPN21", G6.weapon_bow_serving, "สายธนูพันเชือกเคลือบขี้ผึ้ง", "Weapons", ['archer', 'marcher'], 2048, 60, 1.5, "U"),
+ ("WPN22", G6.weapon_flanged_mace, "หัวตะบองครีบเหล็ก", "Weapons", ['tank', 'knight'], 2048, 300, 30, "U"),
+ ("WOD13", G6.wood_deck_nailed, "พื้นกระดานตอกตะปู", "Wood", [], 2048, 1200, 12, "UV"),
+ ("WOD14", G6.wood_worm_rot, "ไม้ผุมอดกิน", "Wood", [], 2048, 400, 10, "UV"),
+ ("STN17", G6.stone_stained_glass, "กระจกสีเข้ากรอบตะกั่ว", "Stone and Architecture", [], 4096, 1200, 8, "UV"),
+ ("STN18", G6.stone_checker_floor, "พื้นหินอ่อนลายตาหมากรุก", "Stone and Architecture", [], 2048, 2400, 8, "UV"),
+ ("STN19", G6.stone_thatch_roof, "หลังคามุงฟาง", "Stone and Architecture", [], 2048, 2000, 80, "UV"),
+ ("GRD16", G6.ground_river_bed, "ท้องน้ำกรวดกลมใต้น้ำ", "Ground and Nature", [], 2048, 1500, 60, "UV"),
+ ("GRD17", G6.ground_ash_bones, "กองเถ้าและกระดูก", "Ground and Nature", [], 2048, 1500, 60, "UV"),
+ ("GRD18", G6.ground_swamp_reeds, "บึงน้ำมีกอกก", "Ground and Nature", [], 2048, 2000, 150, "UV"),
+ ("GRD19", G6.ground_fern_carpet, "พื้นป่าเฟิร์น", "Ground and Nature", [], 2048, 2000, 200, "UV"),
+ ("MAG11", G6.magic_vortex, "วังวนประตูมิติ", "Magical Materials", ['mage', 'spellblade'], 2048, 1500, 100, "atlas"),
+ ("MAG12", G6.magic_geode, "โพรงผลึกอเมทิสต์", "Magical Materials", ['mage'], 2048, 400, 40, "UV"),
 ]
 
 
@@ -331,7 +363,7 @@ def main():
     # positive control: a recoloured + shifted copy must be caught
     control = similarity(res[0][1], tuple(np.roll(t * .7, (17, 41), (0, 1)) / .7 for t in res[0][1]))
     manifest = dict(
-        project="Frostfall", batch="01-05", materials=len(entries), goal=375,
+        project="Frostfall", batch="01-06", materials=len(entries), goal=375,
         tools="Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
         packing="ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). "
                 "Height: 16-bit, also use for displacement.",
