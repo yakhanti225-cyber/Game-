@@ -20,6 +20,7 @@ import mat_b8 as G8
 import mat_b9 as G9
 import mat_b10 as G10
 import mat_b11 as G11
+import mat_b12 as G12
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -353,13 +354,51 @@ M = [
  ("MAG23", G11.magic_fate_web, "ใยชะตาหยดน้ำค้าง", "Magical Materials", ['mage', 'rogue'], 4096, 400, 3, "UV"),
  ("MAG24", G11.magic_ley_maze, "หินโกเลมร่องเส้นพลัง", "Magical Materials", ['tank'], 4096, 800, 12, "UV"),
  ("MAG25", G11.magic_shadow_flame, "เปลวไฟเงาดำม่วง", "Magical Materials", ['rogue', 'spellblade'], 4096, 500, 6, "UV"),
+ # ---- batch 12 (index >= 317)
+ ("WOD15", G12.wood_oak_bark, "เปลือกต้นโอ๊กร่องลึก", "Wood", [], 2048, 800, 40, "UV"),
+ ("WOD16", G12.wood_pine_bark, "เปลือกสนเป็นแผ่นซ้อน มียาง", "Wood", [], 2048, 600, 30, "UV"),
+ ("WOD17", G12.wood_wicker, "เครื่องสานหวาย", "Wood", ['chef'], 2048, 250, 10, "UV"),
+ ("WOD18", G12.wood_marquetry, "ไม้ฝังลายดาวแปดแฉก", "Wood", [], 4096, 500, 0.4, "UV"),
+ ("WOD19", G12.wood_log_wall, "ผนังซุงกลม", "Wood", [], 2048, 1500, 120, "UV"),
+ ("WOD20", G12.wood_log_stack, "กองฟืนหน้าตัด", "Wood", [], 2048, 1200, 150, "UV"),
+ ("WOD21", G12.wood_driftwood, "ไม้ลอยทะเลเกาะเพรียง", "Wood", [], 2048, 600, 14, "UV"),
+ ("WOD22", G12.wood_peeling_paint, "ไม้ทาสีลอก", "Wood", [], 2048, 800, 4, "UV"),
+ ("WOD23", G12.wood_linenfold, "แผงไม้สลักลายผ้าพับ", "Wood", [], 4096, 1000, 18, "UV"),
+ ("WOD24", G12.wood_coffer_ceiling, "ฝ้าไม้หลุมดอกทอง", "Wood", [], 4096, 2400, 180, "UV"),
+ ("WOD25", G12.wood_half_timber, "ผนังโครงไม้ปูนขาว", "Wood", [], 2048, 3000, 60, "UV"),
+ ("WOD26", G12.wood_kumiko, "ฉากไม้คุมิโกะ", "Wood", ['katana'], 4096, 500, 12, "UV"),
+ ("WOD27", G12.wood_chip_carved, "ไม้แกะลายดอกหกกลีบ", "Wood", ['chef'], 4096, 300, 5, "UV"),
+ ("WOD28", G12.wood_palm_trunk, "ลำต้นปาล์มโคนก้านใบ", "Wood", [], 2048, 900, 50, "UV"),
+ ("WOD29", G12.wood_living_weave, "ผนังต้นไม้สานเอลฟ์", "Wood", [], 4096, 1500, 120, "UV"),
+ ("WOD30", G12.wood_raden, "ไม้ลงรักฝังมุก", "Wood", ['katana'], 4096, 250, 0.3, "UV"),
+ ("STN20", G12.stone_cosmati, "พื้นโมเสกคอสมาติ", "Stone and Architecture", [], 4096, 1800, 3, "UV"),
+ ("STN21", G12.stone_travertine, "หินทราเวอร์ทีนมีโพรง", "Stone and Architecture", [], 2048, 1500, 6, "UV"),
+ ("STN22", G12.stone_flint_flushwork, "ผนังหินเหล็กไฟฝังลาย", "Stone and Architecture", [], 2048, 1200, 15, "UV"),
+ ("STN23", G12.stone_herringbone_brick, "พื้นอิฐก้างปลา", "Stone and Architecture", [], 2048, 1300, 10, "UV"),
+ ("STN24", G12.stone_vermiculated, "หินสลักลายหนอนไช", "Stone and Architecture", [], 4096, 1800, 40, "UV"),
+ ("STN25", G12.stone_blind_tracery, "หินสลักหน้าต่างกุหลาบ", "Stone and Architecture", [], 4096, 2400, 60, "UV"),
+ ("STN26", G12.stone_encaustic, "กระเบื้องยุคกลางฝังลาย", "Stone and Architecture", [], 4096, 900, 5, "UV"),
+ ("STN27", G12.stone_cyclopean, "กำแพงหินใหญ่หลายเหลี่ยม", "Stone and Architecture", [], 2048, 4000, 150, "UV"),
+ ("STN28", G12.stone_reticulatum, "กำแพงโรมันลายตาข่าย", "Stone and Architecture", [], 2048, 1500, 20, "UV"),
+ ("STN29", G12.stone_egg_dart, "คิ้วหินลายไข่และลูกศร", "Stone and Architecture", [], 4096, 1200, 50, "UV"),
+ ("STN30", G12.stone_scale_roof, "หลังคากระเบื้องหางบีเวอร์", "Stone and Architecture", [], 2048, 1600, 40, "UV"),
+ ("STN31", G12.stone_zellige, "กระเบื้องเซลลิจดาวแปดแฉก", "Stone and Architecture", [], 4096, 500, 4, "UV"),
+ ("STN32", G12.stone_ossuary, "กำแพงกะโหลกและกระดูก", "Stone and Architecture", [], 4096, 1400, 120, "UV"),
+ ("STN33", G12.stone_glyph_wall, "กำแพงอักษรภาพสลัก", "Stone and Architecture", [], 4096, 1500, 12, "UV"),
+ ("STN34", G12.stone_banded_agate, "หินโมราลายชั้น", "Stone and Architecture", ['mage'], 4096, 200, 1, "UV"),
+ ("STN35", G12.stone_puddingstone, "หินกรวดมนเชื่อม", "Stone and Architecture", [], 2048, 800, 25, "UV"),
+ ("STN36", G12.stone_jade_clouds, "หยกสลักลายเมฆ", "Stone and Architecture", ['katana'], 4096, 600, 15, "UV"),
+ ("STN37", G12.stone_flagstone_grass, "ลานหินแตกหญ้าแทรก", "Stone and Architecture", [], 2048, 2500, 50, "UV"),
+ ("STN38", G12.stone_coral_block, "กำแพงหินปะการัง", "Stone and Architecture", [], 2048, 1800, 18, "UV"),
+ ("STN39", G12.stone_boasted_ashlar, "หินปราสาทรอยสิ่วและตราช่าง", "Stone and Architecture", [], 2048, 2400, 18, "UV"),
+ ("STN40", G12.stone_muqarnas, "เพดานมุกัรนัสรังผึ้ง", "Stone and Architecture", [], 4096, 2000, 180, "UV"),
 ]
 
 
 def batch_of(idx):
     if idx < 180:
         return idx // 30 + 1
-    starts = {7: 180, 8: 203, 9: 233, 10: 260, 11: 286}            # later batches vary in size
+    starts = {7: 180, 8: 203, 9: 233, 10: 260, 11: 286, 12: 317, 13: 354}            # later batches vary in size
     return max(b for b, s in starts.items() if idx >= s)
 
 
@@ -569,7 +608,7 @@ def main():
     # positive control: a recoloured + shifted copy must be caught
     control = similarity(spec[0], spectrum(np.roll(t * .7, (17, 41), (0, 1)) / .7 for t in res[0][1]))
     manifest = dict(
-        project="Frostfall", batch="01-11", materials=len(entries), goal=375,
+        project="Frostfall", batch="01-12", materials=len(entries), goal=375,
         tools="Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
         packing="ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). "
                 "Height: 16-bit, also use for displacement.",

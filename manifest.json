@@ -1,7 +1,7 @@
 {
  "project": "Frostfall",
- "batch": "01-11",
- "materials": 317,
+ "batch": "01-12",
+ "materials": 354,
  "goal": 375,
  "tools": "Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
  "packing": "ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). Height: 16-bit, also use for displacement.",
@@ -55,6 +55,10 @@
     "WPN21"
    ],
    [
+    "STN18",
+    "STN26"
+   ],
+   [
     "WPN02",
     "WPN13"
    ],
@@ -99,6 +103,10 @@
     "WPN19"
    ],
    [
+    "FAB19",
+    "WOD28"
+   ],
+   [
     "WPN09",
     "WPN15"
    ],
@@ -131,12 +139,20 @@
     "WPN15"
    ],
    [
+    "STN19",
+    "WOD19"
+   ],
+   [
     "HAR07",
     "FAB15"
    ],
    [
     "MET12",
     "WPN44"
+   ],
+   [
+    "STN01",
+    "WOD19"
    ],
    [
     "WPN12",
@@ -171,6 +187,10 @@
     "MET48"
    ],
    [
+    "STN24",
+    "STN38"
+   ],
+   [
     "FAB15",
     "FAB57"
    ],
@@ -195,6 +215,10 @@
     "FAB33"
    ],
    [
+    "MET20",
+    "WOD23"
+   ],
+   [
     "WPN19",
     "LEA29"
    ],
@@ -205,6 +229,10 @@
    [
     "HAR03",
     "STN11"
+   ],
+   [
+    "FAB18",
+    "STN24"
    ],
    [
     "WOD02",
@@ -219,12 +247,20 @@
     "WPN19"
    ],
    [
+    "WPN40",
+    "STN36"
+   ],
+   [
     "WPN39",
     "WPN44"
    ],
    [
     "FAB41",
     "LEA18"
+   ],
+   [
+    "MET48",
+    "STN40"
    ]
   ],
   "positive_control_recolour_shift": 1.0
@@ -357,8 +393,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "LEA09",
-     "similarity": 0.201
+     "id": "STN40",
+     "similarity": 0.209
     }
    },
    "art_review": "pending",
@@ -1669,8 +1705,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "STN19",
-     "similarity": 0.57
+     "id": "WOD19",
+     "similarity": 0.722
     }
    },
    "art_review": "pending",
@@ -3730,8 +3766,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "LEA19",
-     "similarity": 0.387
+     "id": "STN23",
+     "similarity": 0.43
     }
    },
    "art_review": "pending",
@@ -3985,8 +4021,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MET28",
-     "similarity": 0.283
+     "id": "STN36",
+     "similarity": 0.285
     }
    },
    "art_review": "pending",
@@ -4797,8 +4833,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MET47",
-     "similarity": 0.383
+     "id": "WOD24",
+     "similarity": 0.436
     }
    },
    "art_review": "pending",
@@ -6711,8 +6747,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "LEA05",
-     "similarity": 0.621
+     "id": "STN24",
+     "similarity": 0.625
     }
    },
    "art_review": "pending",
@@ -6974,8 +7010,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "MET12",
-     "similarity": 0.467
+     "id": "WOD25",
+     "similarity": 0.486
     }
    },
    "art_review": "pending",
@@ -8166,8 +8202,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "MET46",
-     "similarity": 0.108
+     "id": "STN37",
+     "similarity": 0.11
     }
    },
    "art_review": "pending",
@@ -8435,8 +8471,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "FAB48",
-     "similarity": 0.385
+     "id": "WOD28",
+     "similarity": 0.82
     }
    },
    "art_review": "pending",
@@ -8640,8 +8676,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MET25",
-     "similarity": 0.238
+     "id": "STN28",
+     "similarity": 0.387
     }
    },
    "art_review": "pending",
@@ -9255,8 +9291,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "FAB46",
-     "similarity": 0.541
+     "id": "WOD23",
+     "similarity": 0.645
     }
    },
    "art_review": "pending",
@@ -10758,8 +10794,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MET37",
-     "similarity": 0.267
+     "id": "WOD19",
+     "similarity": 0.345
     }
    },
    "art_review": "pending",
@@ -10888,8 +10924,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "FAB19",
-     "similarity": 0.34
+     "id": "WOD28",
+     "similarity": 0.395
     }
    },
    "art_review": "pending",
@@ -11614,8 +11650,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "MET12",
-     "similarity": 0.356
+     "id": "WOD28",
+     "similarity": 0.372
     }
    },
    "art_review": "pending",
@@ -11676,8 +11712,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "STN04",
-     "similarity": 0.463
+     "id": "STN26",
+     "similarity": 0.861
     }
    },
    "art_review": "pending",
@@ -11738,8 +11774,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "STN01",
-     "similarity": 0.57
+     "id": "WOD19",
+     "similarity": 0.735
     }
    },
    "art_review": "pending",
@@ -13206,8 +13242,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "FAB26",
-     "similarity": 0.289
+     "id": "WOD24",
+     "similarity": 0.316
     }
    },
    "art_review": "pending",
@@ -13408,8 +13444,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "LEA32",
-     "similarity": 0.376
+     "id": "STN36",
+     "similarity": 0.613
     }
    },
    "art_review": "pending",
@@ -13548,8 +13584,8 @@
     ],
     "albedo_metal_in_range": true,
     "nearest_structure": {
-     "id": "MAG04",
-     "similarity": 0.18
+     "id": "STN36",
+     "similarity": 0.187
     }
    },
    "art_review": "pending",
@@ -14806,8 +14842,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "FAB21",
-     "similarity": 0.236
+     "id": "WOD25",
+     "similarity": 0.281
     }
    },
    "art_review": "pending",
@@ -16084,8 +16120,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "FAB23",
-     "similarity": 0.232
+     "id": "STN36",
+     "similarity": 0.242
     }
    },
    "art_review": "pending",
@@ -17867,8 +17903,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "LEA02",
-     "similarity": 0.173
+     "id": "STN38",
+     "similarity": 0.188
     }
    },
    "art_review": "pending",
@@ -17937,8 +17973,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "WOD12",
-     "similarity": 0.213
+     "id": "STN36",
+     "similarity": 0.255
     }
    },
    "art_review": "pending",
@@ -19680,8 +19716,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "STN11",
-     "similarity": 0.375
+     "id": "WOD25",
+     "similarity": 0.409
     }
    },
    "art_review": "pending",
@@ -20764,8 +20800,8 @@
     ],
     "albedo_dielectric_in_range": true,
     "nearest_structure": {
-     "id": "WPN26",
-     "similarity": 0.19
+     "id": "WOD25",
+     "similarity": 0.253
     }
    },
    "art_review": "pending",
@@ -21493,6 +21529,2359 @@
     "nearest_structure": {
      "id": "LEA31",
      "similarity": 0.28
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD15",
+   "batch": 12,
+   "name_th": "เปลือกต้นโอ๊กร่องลึก",
+   "category": "Wood",
+   "classes": [],
+   "generator": "mat_b12.wood_oak_bark",
+   "seed": 4417,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 800,
+   "relief_mm": 40,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD15/T_FF_WOD15_BaseColor.png",
+     "bytes": 788049,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD15/T_FF_WOD15_Height.png",
+     "bytes": 1705880,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD15/T_FF_WOD15_Normal_DX.png",
+     "bytes": 1943143,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD15/T_FF_WOD15_ORM.png",
+     "bytes": 547425,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD15/T_FF_WOD15_Mask.png",
+     "bytes": 1006591,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 678378,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.81,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     50,
+     95,
+     147
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "GRD07",
+     "similarity": 0.168
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD16",
+   "batch": 12,
+   "name_th": "เปลือกสนเป็นแผ่นซ้อน มียาง",
+   "category": "Wood",
+   "classes": [],
+   "generator": "mat_b12.wood_pine_bark",
+   "seed": 4418,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 600,
+   "relief_mm": 30,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD16/T_FF_WOD16_BaseColor.png",
+     "bytes": 1097810,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD16/T_FF_WOD16_Height.png",
+     "bytes": 1561093,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD16/T_FF_WOD16_Normal_DX.png",
+     "bytes": 1817949,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD16/T_FF_WOD16_ORM.png",
+     "bytes": 541044,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD16/T_FF_WOD16_Mask.png",
+     "bytes": 942044,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/WOD16/T_FF_WOD16_Subsurface.png",
+     "bytes": 9631,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 654259,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 26.67,
+   "checks": {
+    "seam_max_ratio": 0.82,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     31,
+     88,
+     115
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB52",
+     "similarity": 0.193
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD17",
+   "batch": 12,
+   "name_th": "เครื่องสานหวาย",
+   "category": "Wood",
+   "classes": [
+    "chef"
+   ],
+   "generator": "mat_b12.wood_wicker",
+   "seed": 4419,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 250,
+   "relief_mm": 10,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD17/T_FF_WOD17_BaseColor.png",
+     "bytes": 476294,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD17/T_FF_WOD17_Height.png",
+     "bytes": 1000926,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD17/T_FF_WOD17_Normal_DX.png",
+     "bytes": 390993,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD17/T_FF_WOD17_ORM.png",
+     "bytes": 197497,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD17/T_FF_WOD17_Mask.png",
+     "bytes": 299689,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 468948,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.16,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     62,
+     103,
+     152
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB34",
+     "similarity": 0.235
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD18",
+   "batch": 12,
+   "name_th": "ไม้ฝังลายดาวแปดแฉก",
+   "category": "Wood",
+   "classes": [],
+   "generator": "mat_b12.wood_marquetry",
+   "seed": 4420,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 500,
+   "relief_mm": 0.4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD18/T_FF_WOD18_BaseColor.png",
+     "bytes": 1082760,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD18/T_FF_WOD18_Height.png",
+     "bytes": 1475012,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD18/T_FF_WOD18_Normal_DX.png",
+     "bytes": 377064,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD18/T_FF_WOD18_ORM.png",
+     "bytes": 507424,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD18/T_FF_WOD18_Mask.png",
+     "bytes": 605046,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 484153,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.08,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     31,
+     119,
+     209
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB05",
+     "similarity": 0.264
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD19",
+   "batch": 12,
+   "name_th": "ผนังซุงกลม",
+   "category": "Wood",
+   "classes": [],
+   "generator": "mat_b12.wood_log_wall",
+   "seed": 4421,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 1500,
+   "relief_mm": 120,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD19/T_FF_WOD19_BaseColor.png",
+     "bytes": 655503,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD19/T_FF_WOD19_Height.png",
+     "bytes": 1112551,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD19/T_FF_WOD19_Normal_DX.png",
+     "bytes": 865643,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD19/T_FF_WOD19_ORM.png",
+     "bytes": 283973,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD19/T_FF_WOD19_Mask.png",
+     "bytes": 443638,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 451316,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.49,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     49,
+     94,
+     125
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN19",
+     "similarity": 0.735
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD20",
+   "batch": 12,
+   "name_th": "กองฟืนหน้าตัด",
+   "category": "Wood",
+   "classes": [],
+   "generator": "mat_b12.wood_log_stack",
+   "seed": 4422,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 1200,
+   "relief_mm": 150,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD20/T_FF_WOD20_BaseColor.png",
+     "bytes": 1122136,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD20/T_FF_WOD20_Height.png",
+     "bytes": 1222943,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD20/T_FF_WOD20_Normal_DX.png",
+     "bytes": 1851053,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD20/T_FF_WOD20_ORM.png",
+     "bytes": 548332,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD20/T_FF_WOD20_Mask.png",
+     "bytes": 707994,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 812787,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.56,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     21,
+     113,
+     157
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB43",
+     "similarity": 0.254
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD21",
+   "batch": 12,
+   "name_th": "ไม้ลอยทะเลเกาะเพรียง",
+   "category": "Wood",
+   "classes": [],
+   "generator": "mat_b12.wood_driftwood",
+   "seed": 4423,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 600,
+   "relief_mm": 14,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD21/T_FF_WOD21_BaseColor.png",
+     "bytes": 869896,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD21/T_FF_WOD21_Height.png",
+     "bytes": 1464051,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD21/T_FF_WOD21_Normal_DX.png",
+     "bytes": 1184814,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD21/T_FF_WOD21_ORM.png",
+     "bytes": 323413,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD21/T_FF_WOD21_Mask.png",
+     "bytes": 604570,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 535939,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.69,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     91,
+     149,
+     202
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN27",
+     "similarity": 0.222
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD22",
+   "batch": 12,
+   "name_th": "ไม้ทาสีลอก",
+   "category": "Wood",
+   "classes": [],
+   "generator": "mat_b12.wood_peeling_paint",
+   "seed": 4424,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 800,
+   "relief_mm": 4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD22/T_FF_WOD22_BaseColor.png",
+     "bytes": 763151,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD22/T_FF_WOD22_Height.png",
+     "bytes": 1324245,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD22/T_FF_WOD22_Normal_DX.png",
+     "bytes": 767062,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD22/T_FF_WOD22_ORM.png",
+     "bytes": 288836,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD22/T_FF_WOD22_Mask.png",
+     "bytes": 629529,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 559284,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.74,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     24,
+     104,
+     169
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "HAR13",
+     "similarity": 0.469
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD23",
+   "batch": 12,
+   "name_th": "แผงไม้สลักลายผ้าพับ",
+   "category": "Wood",
+   "classes": [],
+   "generator": "mat_b12.wood_linenfold",
+   "seed": 4425,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1000,
+   "relief_mm": 18,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD23/T_FF_WOD23_BaseColor.png",
+     "bytes": 679698,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD23/T_FF_WOD23_Height.png",
+     "bytes": 1148672,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD23/T_FF_WOD23_Normal_DX.png",
+     "bytes": 571038,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD23/T_FF_WOD23_ORM.png",
+     "bytes": 406487,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD23/T_FF_WOD23_Mask.png",
+     "bytes": 326292,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 371111,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.14,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     37,
+     64,
+     92
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET20",
+     "similarity": 0.645
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD24",
+   "batch": 12,
+   "name_th": "ฝ้าไม้หลุมดอกทอง",
+   "category": "Wood",
+   "classes": [],
+   "generator": "mat_b12.wood_coffer_ceiling",
+   "seed": 4426,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 2400,
+   "relief_mm": 180,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD24/T_FF_WOD24_BaseColor.png",
+     "bytes": 813150,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD24/T_FF_WOD24_Height.png",
+     "bytes": 1176139,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD24/T_FF_WOD24_Normal_DX.png",
+     "bytes": 1059143,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD24/T_FF_WOD24_ORM.png",
+     "bytes": 354841,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD24/T_FF_WOD24_Mask.png",
+     "bytes": 457883,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 601398,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.16,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     41,
+     55,
+     106
+    ],
+    "albedo_dielectric_in_range": true,
+    "albedo_metal_p2_p50_p98": [
+     107,
+     152,
+     188
+    ],
+    "albedo_metal_in_range": true,
+    "nearest_structure": {
+     "id": "FAB13",
+     "similarity": 0.436
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD25",
+   "batch": 12,
+   "name_th": "ผนังโครงไม้ปูนขาว",
+   "category": "Wood",
+   "classes": [],
+   "generator": "mat_b12.wood_half_timber",
+   "seed": 4427,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 3000,
+   "relief_mm": 60,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD25/T_FF_WOD25_BaseColor.png",
+     "bytes": 752907,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD25/T_FF_WOD25_Height.png",
+     "bytes": 1332112,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD25/T_FF_WOD25_Normal_DX.png",
+     "bytes": 833265,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD25/T_FF_WOD25_ORM.png",
+     "bytes": 257432,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD25/T_FF_WOD25_Mask.png",
+     "bytes": 473961,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 324769,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.06,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     42,
+     165,
+     197
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET13",
+     "similarity": 0.486
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD26",
+   "batch": 12,
+   "name_th": "ฉากไม้คุมิโกะ",
+   "category": "Wood",
+   "classes": [
+    "katana"
+   ],
+   "generator": "mat_b12.wood_kumiko",
+   "seed": 4428,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 500,
+   "relief_mm": 12,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD26/T_FF_WOD26_BaseColor.png",
+     "bytes": 948171,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD26/T_FF_WOD26_Height.png",
+     "bytes": 1152203,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD26/T_FF_WOD26_Normal_DX.png",
+     "bytes": 924547,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD26/T_FF_WOD26_ORM.png",
+     "bytes": 322222,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD26/T_FF_WOD26_Mask.png",
+     "bytes": 544174,
+     "res": 1024
+    },
+    "Opacity": {
+     "file": "textures/WOD26/T_FF_WOD26_Opacity.png",
+     "bytes": 38491,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 1018729,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.21,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     127,
+     150,
+     184
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB48",
+     "similarity": 0.381
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD27",
+   "batch": 12,
+   "name_th": "ไม้แกะลายดอกหกกลีบ",
+   "category": "Wood",
+   "classes": [
+    "chef"
+   ],
+   "generator": "mat_b12.wood_chip_carved",
+   "seed": 4429,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 300,
+   "relief_mm": 5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD27/T_FF_WOD27_BaseColor.png",
+     "bytes": 1013285,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD27/T_FF_WOD27_Height.png",
+     "bytes": 1405778,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD27/T_FF_WOD27_Normal_DX.png",
+     "bytes": 960054,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD27/T_FF_WOD27_ORM.png",
+     "bytes": 349228,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD27/T_FF_WOD27_Mask.png",
+     "bytes": 654292,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 497883,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.7,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     97,
+     149,
+     180
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN14",
+     "similarity": 0.384
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD28",
+   "batch": 12,
+   "name_th": "ลำต้นปาล์มโคนก้านใบ",
+   "category": "Wood",
+   "classes": [],
+   "generator": "mat_b12.wood_palm_trunk",
+   "seed": 4430,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 900,
+   "relief_mm": 50,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD28/T_FF_WOD28_BaseColor.png",
+     "bytes": 1534691,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD28/T_FF_WOD28_Height.png",
+     "bytes": 1755626,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD28/T_FF_WOD28_Normal_DX.png",
+     "bytes": 2271567,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD28/T_FF_WOD28_ORM.png",
+     "bytes": 753555,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD28/T_FF_WOD28_Mask.png",
+     "bytes": 1195907,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 847372,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.82,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     40,
+     98,
+     157
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB19",
+     "similarity": 0.82
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD29",
+   "batch": 12,
+   "name_th": "ผนังต้นไม้สานเอลฟ์",
+   "category": "Wood",
+   "classes": [],
+   "generator": "mat_b12.wood_living_weave",
+   "seed": 4431,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1500,
+   "relief_mm": 120,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD29/T_FF_WOD29_BaseColor.png",
+     "bytes": 600152,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD29/T_FF_WOD29_Height.png",
+     "bytes": 1315793,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD29/T_FF_WOD29_Normal_DX.png",
+     "bytes": 1009918,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD29/T_FF_WOD29_ORM.png",
+     "bytes": 357962,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD29/T_FF_WOD29_Mask.png",
+     "bytes": 378491,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/WOD29/T_FF_WOD29_Subsurface.png",
+     "bytes": 16071,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 466802,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.53,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     30,
+     60,
+     137
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD04",
+     "similarity": 0.483
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "WOD30",
+   "batch": 12,
+   "name_th": "ไม้ลงรักฝังมุก",
+   "category": "Wood",
+   "classes": [
+    "katana"
+   ],
+   "generator": "mat_b12.wood_raden",
+   "seed": 4432,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 250,
+   "relief_mm": 0.3,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/WOD30/T_FF_WOD30_BaseColor.png",
+     "bytes": 399650,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/WOD30/T_FF_WOD30_Height.png",
+     "bytes": 218650,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/WOD30/T_FF_WOD30_Normal_DX.png",
+     "bytes": 209443,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/WOD30/T_FF_WOD30_ORM.png",
+     "bytes": 178206,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/WOD30/T_FF_WOD30_Mask.png",
+     "bytes": 356105,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 338204,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.32,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     30,
+     33,
+     204
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "GRD12",
+     "similarity": 0.228
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN20",
+   "batch": 12,
+   "name_th": "พื้นโมเสกคอสมาติ",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_cosmati",
+   "seed": 4433,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1800,
+   "relief_mm": 3,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN20/T_FF_STN20_BaseColor.png",
+     "bytes": 369633,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN20/T_FF_STN20_Height.png",
+     "bytes": 185558,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN20/T_FF_STN20_Normal_DX.png",
+     "bytes": 155263,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN20/T_FF_STN20_ORM.png",
+     "bytes": 197855,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN20/T_FF_STN20_Mask.png",
+     "bytes": 568184,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 761892,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.33,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     57,
+     117,
+     220
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN23",
+     "similarity": 0.256
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN21",
+   "batch": 12,
+   "name_th": "หินทราเวอร์ทีนมีโพรง",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_travertine",
+   "seed": 4434,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 1500,
+   "relief_mm": 6,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN21/T_FF_STN21_BaseColor.png",
+     "bytes": 607961,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN21/T_FF_STN21_Height.png",
+     "bytes": 750312,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN21/T_FF_STN21_Normal_DX.png",
+     "bytes": 544298,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN21/T_FF_STN21_ORM.png",
+     "bytes": 336787,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN21/T_FF_STN21_Mask.png",
+     "bytes": 675031,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 527914,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.32,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     103,
+     179,
+     208
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN21",
+     "similarity": 0.204
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN22",
+   "batch": 12,
+   "name_th": "ผนังหินเหล็กไฟฝังลาย",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_flint_flushwork",
+   "seed": 4435,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 1200,
+   "relief_mm": 15,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN22/T_FF_STN22_BaseColor.png",
+     "bytes": 1260393,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN22/T_FF_STN22_Height.png",
+     "bytes": 1609980,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN22/T_FF_STN22_Normal_DX.png",
+     "bytes": 1445734,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN22/T_FF_STN22_ORM.png",
+     "bytes": 696909,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN22/T_FF_STN22_Mask.png",
+     "bytes": 989973,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 688091,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.52,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     52,
+     154,
+     208
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD23",
+     "similarity": 0.352
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN23",
+   "batch": 12,
+   "name_th": "พื้นอิฐก้างปลา",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_herringbone_brick",
+   "seed": 4436,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 1300,
+   "relief_mm": 10,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN23/T_FF_STN23_BaseColor.png",
+     "bytes": 1068912,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN23/T_FF_STN23_Height.png",
+     "bytes": 1464281,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN23/T_FF_STN23_Normal_DX.png",
+     "bytes": 1067302,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN23/T_FF_STN23_ORM.png",
+     "bytes": 326798,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN23/T_FF_STN23_Mask.png",
+     "bytes": 683236,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 396650,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.15,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     71,
+     109,
+     152
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN18",
+     "similarity": 0.477
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN24",
+   "batch": 12,
+   "name_th": "หินสลักลายหนอนไช",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_vermiculated",
+   "seed": 4437,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1800,
+   "relief_mm": 40,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN24/T_FF_STN24_BaseColor.png",
+     "bytes": 816627,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN24/T_FF_STN24_Height.png",
+     "bytes": 1337195,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN24/T_FF_STN24_Normal_DX.png",
+     "bytes": 1011634,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN24/T_FF_STN24_ORM.png",
+     "bytes": 276530,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN24/T_FF_STN24_Mask.png",
+     "bytes": 657216,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 492220,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.4,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     85,
+     154,
+     186
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN38",
+     "similarity": 0.678
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN25",
+   "batch": 12,
+   "name_th": "หินสลักหน้าต่างกุหลาบ",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_blind_tracery",
+   "seed": 4438,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 2400,
+   "relief_mm": 60,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN25/T_FF_STN25_BaseColor.png",
+     "bytes": 974839,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN25/T_FF_STN25_Height.png",
+     "bytes": 1549480,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN25/T_FF_STN25_Normal_DX.png",
+     "bytes": 1649220,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN25/T_FF_STN25_ORM.png",
+     "bytes": 522826,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN25/T_FF_STN25_Mask.png",
+     "bytes": 938128,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 716045,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.38,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     112,
+     164,
+     196
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN44",
+     "similarity": 0.28
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN26",
+   "batch": 12,
+   "name_th": "กระเบื้องยุคกลางฝังลาย",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_encaustic",
+   "seed": 4439,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 900,
+   "relief_mm": 5,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN26/T_FF_STN26_BaseColor.png",
+     "bytes": 930990,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN26/T_FF_STN26_Height.png",
+     "bytes": 905197,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN26/T_FF_STN26_Normal_DX.png",
+     "bytes": 439317,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN26/T_FF_STN26_ORM.png",
+     "bytes": 373139,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN26/T_FF_STN26_Mask.png",
+     "bytes": 464806,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 508521,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.65,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     58,
+     81,
+     185
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN18",
+     "similarity": 0.861
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN27",
+   "batch": 12,
+   "name_th": "กำแพงหินใหญ่หลายเหลี่ยม",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_cyclopean",
+   "seed": 4440,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 4000,
+   "relief_mm": 150,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN27/T_FF_STN27_BaseColor.png",
+     "bytes": 798635,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN27/T_FF_STN27_Height.png",
+     "bytes": 1613876,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN27/T_FF_STN27_Normal_DX.png",
+     "bytes": 1697682,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN27/T_FF_STN27_ORM.png",
+     "bytes": 438173,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN27/T_FF_STN27_Mask.png",
+     "bytes": 740669,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 563452,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.74,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     72,
+     118,
+     168
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MAG03",
+     "similarity": 0.192
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN28",
+   "batch": 12,
+   "name_th": "กำแพงโรมันลายตาข่าย",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_reticulatum",
+   "seed": 4441,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 1500,
+   "relief_mm": 20,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN28/T_FF_STN28_BaseColor.png",
+     "bytes": 1270450,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN28/T_FF_STN28_Height.png",
+     "bytes": 1632290,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN28/T_FF_STN28_Normal_DX.png",
+     "bytes": 1520389,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN28/T_FF_STN28_ORM.png",
+     "bytes": 378312,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN28/T_FF_STN28_Mask.png",
+     "bytes": 806289,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 629788,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.66,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     85,
+     144,
+     184
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB22",
+     "similarity": 0.387
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN29",
+   "batch": 12,
+   "name_th": "คิ้วหินลายไข่และลูกศร",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_egg_dart",
+   "seed": 4442,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1200,
+   "relief_mm": 50,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN29/T_FF_STN29_BaseColor.png",
+     "bytes": 792133,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN29/T_FF_STN29_Height.png",
+     "bytes": 1397679,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN29/T_FF_STN29_Normal_DX.png",
+     "bytes": 1185993,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN29/T_FF_STN29_ORM.png",
+     "bytes": 323974,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN29/T_FF_STN29_Mask.png",
+     "bytes": 447073,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 599877,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.93,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     129,
+     181,
+     208
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD23",
+     "similarity": 0.317
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN30",
+   "batch": 12,
+   "name_th": "หลังคากระเบื้องหางบีเวอร์",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_scale_roof",
+   "seed": 4443,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 1600,
+   "relief_mm": 40,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN30/T_FF_STN30_BaseColor.png",
+     "bytes": 934056,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN30/T_FF_STN30_Height.png",
+     "bytes": 1330791,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN30/T_FF_STN30_Normal_DX.png",
+     "bytes": 901887,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN30/T_FF_STN30_ORM.png",
+     "bytes": 352542,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN30/T_FF_STN30_Mask.png",
+     "bytes": 362883,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 461007,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.15,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     47,
+     107,
+     151
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "LEA19",
+     "similarity": 0.351
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN31",
+   "batch": 12,
+   "name_th": "กระเบื้องเซลลิจดาวแปดแฉก",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_zellige",
+   "seed": 4444,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 500,
+   "relief_mm": 4,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN31/T_FF_STN31_BaseColor.png",
+     "bytes": 836486,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN31/T_FF_STN31_Height.png",
+     "bytes": 1208725,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN31/T_FF_STN31_Normal_DX.png",
+     "bytes": 803241,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN31/T_FF_STN31_ORM.png",
+     "bytes": 505983,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN31/T_FF_STN31_Mask.png",
+     "bytes": 611861,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 594099,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.17,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     62,
+     164,
+     236
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "MET35",
+     "similarity": 0.313
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN32",
+   "batch": 12,
+   "name_th": "กำแพงกะโหลกและกระดูก",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_ossuary",
+   "seed": 4445,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1400,
+   "relief_mm": 120,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN32/T_FF_STN32_BaseColor.png",
+     "bytes": 695610,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN32/T_FF_STN32_Height.png",
+     "bytes": 865183,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN32/T_FF_STN32_Normal_DX.png",
+     "bytes": 618739,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN32/T_FF_STN32_ORM.png",
+     "bytes": 339229,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN32/T_FF_STN32_Mask.png",
+     "bytes": 390760,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/STN32/T_FF_STN32_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 712478,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.71,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     33,
+     113,
+     187
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD24",
+     "similarity": 0.337
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN33",
+   "batch": 12,
+   "name_th": "กำแพงอักษรภาพสลัก",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_glyph_wall",
+   "seed": 4446,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 1500,
+   "relief_mm": 12,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN33/T_FF_STN33_BaseColor.png",
+     "bytes": 786426,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN33/T_FF_STN33_Height.png",
+     "bytes": 1397778,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN33/T_FF_STN33_Normal_DX.png",
+     "bytes": 713346,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN33/T_FF_STN33_ORM.png",
+     "bytes": 160676,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN33/T_FF_STN33_Mask.png",
+     "bytes": 589813,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 348360,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.28,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     116,
+     170,
+     193
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD24",
+     "similarity": 0.298
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN34",
+   "batch": 12,
+   "name_th": "หินโมราลายชั้น",
+   "category": "Stone and Architecture",
+   "classes": [
+    "mage"
+   ],
+   "generator": "mat_b12.stone_banded_agate",
+   "seed": 4447,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 200,
+   "relief_mm": 1,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN34/T_FF_STN34_BaseColor.png",
+     "bytes": 1660383,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN34/T_FF_STN34_Height.png",
+     "bytes": 1446195,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN34/T_FF_STN34_Normal_DX.png",
+     "bytes": 550069,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN34/T_FF_STN34_ORM.png",
+     "bytes": 76125,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN34/T_FF_STN34_Mask.png",
+     "bytes": 1023828,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/STN34/T_FF_STN34_Subsurface.png",
+     "bytes": 24451,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 443403,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.88,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     75,
+     114,
+     224
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "FAB23",
+     "similarity": 0.322
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN35",
+   "batch": 12,
+   "name_th": "หินกรวดมนเชื่อม",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_puddingstone",
+   "seed": 4448,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 800,
+   "relief_mm": 25,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN35/T_FF_STN35_BaseColor.png",
+     "bytes": 1178650,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN35/T_FF_STN35_Height.png",
+     "bytes": 1326262,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN35/T_FF_STN35_Normal_DX.png",
+     "bytes": 1437075,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN35/T_FF_STN35_ORM.png",
+     "bytes": 438719,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN35/T_FF_STN35_Mask.png",
+     "bytes": 623989,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 719225,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 1.03,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     57,
+     121,
+     183
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN24",
+     "similarity": 0.182
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN36",
+   "batch": 12,
+   "name_th": "หยกสลักลายเมฆ",
+   "category": "Stone and Architecture",
+   "classes": [
+    "katana"
+   ],
+   "generator": "mat_b12.stone_jade_clouds",
+   "seed": 4449,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 600,
+   "relief_mm": 15,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN36/T_FF_STN36_BaseColor.png",
+     "bytes": 819944,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN36/T_FF_STN36_Height.png",
+     "bytes": 395368,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN36/T_FF_STN36_Normal_DX.png",
+     "bytes": 294667,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN36/T_FF_STN36_ORM.png",
+     "bytes": 148288,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN36/T_FF_STN36_Mask.png",
+     "bytes": 172755,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/STN36/T_FF_STN36_Subsurface.png",
+     "bytes": 3158,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 587119,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 106.67,
+   "checks": {
+    "seam_max_ratio": 0.82,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     98,
+     142,
+     204
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WPN40",
+     "similarity": 0.613
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN37",
+   "batch": 12,
+   "name_th": "ลานหินแตกหญ้าแทรก",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_flagstone_grass",
+   "seed": 4450,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 2500,
+   "relief_mm": 50,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN37/T_FF_STN37_BaseColor.png",
+     "bytes": 1086707,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN37/T_FF_STN37_Height.png",
+     "bytes": 1517617,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN37/T_FF_STN37_Normal_DX.png",
+     "bytes": 1380762,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN37/T_FF_STN37_ORM.png",
+     "bytes": 426376,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN37/T_FF_STN37_Mask.png",
+     "bytes": 710726,
+     "res": 1024
+    },
+    "Subsurface": {
+     "file": "textures/STN37/T_FF_STN37_Subsurface.png",
+     "bytes": 99801,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 634796,
+   "vram_mib_delivered_est": 6.67,
+   "vram_mib_target_est": 26.67,
+   "checks": {
+    "seam_max_ratio": 0.65,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     58,
+     142,
+     178
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "WOD25",
+     "similarity": 0.233
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN38",
+   "batch": 12,
+   "name_th": "กำแพงหินปะการัง",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_coral_block",
+   "seed": 4451,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 1800,
+   "relief_mm": 18,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN38/T_FF_STN38_BaseColor.png",
+     "bytes": 882259,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN38/T_FF_STN38_Height.png",
+     "bytes": 1104530,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN38/T_FF_STN38_Normal_DX.png",
+     "bytes": 1379280,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN38/T_FF_STN38_ORM.png",
+     "bytes": 406228,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN38/T_FF_STN38_Mask.png",
+     "bytes": 821801,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 712132,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.26,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     96,
+     154,
+     188
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN24",
+     "similarity": 0.678
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN39",
+   "batch": 12,
+   "name_th": "หินปราสาทรอยสิ่วและตราช่าง",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_boasted_ashlar",
+   "seed": 4452,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 2048,
+   "tile_mm": 2400,
+   "relief_mm": 18,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN39/T_FF_STN39_BaseColor.png",
+     "bytes": 717811,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN39/T_FF_STN39_Height.png",
+     "bytes": 1511275,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN39/T_FF_STN39_Normal_DX.png",
+     "bytes": 759573,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN39/T_FF_STN39_ORM.png",
+     "bytes": 232372,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN39/T_FF_STN39_Mask.png",
+     "bytes": 578816,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 402481,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 24.0,
+   "checks": {
+    "seam_max_ratio": 0.39,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     97,
+     148,
+     183
+    ],
+    "albedo_dielectric_in_range": true,
+    "nearest_structure": {
+     "id": "STN01",
+     "similarity": 0.447
+    }
+   },
+   "art_review": "pending",
+   "unreal_test": "not tested"
+  },
+  {
+   "id": "STN40",
+   "batch": 12,
+   "name_th": "เพดานมุกัรนัสรังผึ้ง",
+   "category": "Stone and Architecture",
+   "classes": [],
+   "generator": "mat_b12.stone_muqarnas",
+   "seed": 4453,
+   "source": "Original procedural code (NumPy). No photos, scans, third-party textures or image-generation model. Code written with an AI assistant.",
+   "license": "No third-party material included; project owner to decide licence terms.",
+   "delivered_res": 1024,
+   "target_res": 4096,
+   "tile_mm": 2000,
+   "relief_mm": 180,
+   "tiling": "UV",
+   "maps": {
+    "BaseColor": {
+     "file": "textures/STN40/T_FF_STN40_BaseColor.png",
+     "bytes": 908858,
+     "res": 1024
+    },
+    "Height": {
+     "file": "textures/STN40/T_FF_STN40_Height.png",
+     "bytes": 644597,
+     "res": 1024
+    },
+    "Normal": {
+     "file": "textures/STN40/T_FF_STN40_Normal_DX.png",
+     "bytes": 616640,
+     "res": 1024
+    },
+    "ORM": {
+     "file": "textures/STN40/T_FF_STN40_ORM.png",
+     "bytes": 353943,
+     "res": 1024
+    },
+    "Mask": {
+     "file": "textures/STN40/T_FF_STN40_Mask.png",
+     "bytes": 258991,
+     "res": 1024
+    }
+   },
+   "preview_atlas_bytes": 613812,
+   "vram_mib_delivered_est": 6.0,
+   "vram_mib_target_est": 96.0,
+   "checks": {
+    "seam_max_ratio": 0.62,
+    "seam_pass": true,
+    "albedo_dielectric_p2_p50_p98": [
+     48,
+     100,
+     225
+    ],
+    "albedo_dielectric_in_range": true,
+    "albedo_metal_p2_p50_p98": [
+     131,
+     171,
+     177
+    ],
+    "albedo_metal_in_range": true,
+    "nearest_structure": {
+     "id": "MET48",
+     "similarity": 0.608
     }
    },
    "art_review": "pending",
