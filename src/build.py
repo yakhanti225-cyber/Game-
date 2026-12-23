@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Build Frostfall Batch 01.   python3 build.py [--res 1024] [--only ID,ID] [--out DIR]
+"""Build the Frostfall library.   python3 build.py [--res 1024] [--only ID,ID] [--out DIR] [--force]
 Needs numpy, scipy, Pillow. Deterministic: same code + seed = same textures."""
-import argparse, json, os, sys, zlib, struct
+import argparse, hashlib, inspect, json, os, pickle, sys, zlib, struct
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 from PIL import Image
@@ -16,6 +16,7 @@ import mat_b4 as E
 import mat_b5 as G5
 import mat_b6 as G6
 import mat_b7 as G7
+import mat_b8 as G8
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -231,7 +232,44 @@ M = [
  ("WPN43", G7.wpn_wave_inlay, "กระบังดาบเหล็กฝังลายคลื่น", "Weapons", ['katana'], 4096, 100, 1.2, "UV"),
  ("WPN44", G7.wpn_shield_boss, "โล่ครอบเหล็กกลาง", "Weapons", ['tank', 'knight', 'sword'], 2048, 900, 60, "UV"),
  ("WPN45", G7.wpn_quiver_nocks, "กระบอกลูกธนูมองจากปาก", "Weapons", ['archer', 'marcher'], 2048, 200, 25, "UV"),
+ # ---- batch 08 (index >= 203): cloth and armour
+ ("FAB30", G8.fab_cable_knit, "ผ้าไหมพรมถักลายเปีย", "Fabric", ['healer', 'chef'], 2048, 250, 7, "UV"),
+ ("FAB31", G8.fab_houndstooth, "ผ้าลายฟันหมา", "Fabric", ['marcher', 'rogue'], 2048, 160, 0.8, "UV"),
+ ("FAB32", G8.fab_boucle, "ผ้าบูเคล่ห่วงฟู", "Fabric", ['healer'], 2048, 150, 4, "UV"),
+ ("FAB33", G8.fab_seersucker, "ผ้าย่นลายริ้ว", "Fabric", ['chef'], 2048, 150, 1.2, "UV"),
+ ("FAB34", G8.fab_waffle, "ผ้าทอลายรังผึ้ง", "Fabric", ['chef', 'fist'], 2048, 130, 2.5, "UV"),
+ ("FAB35", G8.fab_bullion, "ผ้าปักดิ้นทองขดลาย", "Fabric", ['mage', 'knight'], 4096, 200, 2.5, "UV"),
+ ("FAB36", G8.fab_shibori, "ผ้ามัดย้อมชิโบริ", "Fabric", ['katana', 'fist'], 2048, 350, 4, "UV"),
+ ("FAB37", G8.fab_batik, "ผ้าบาติกเขียนเทียน", "Fabric", ['healer', 'archer'], 2048, 350, 0.5, "UV"),
+ ("FAB38", G8.fab_block_print, "ผ้าพิมพ์แม่พิมพ์ไม้", "Fabric", ['chef', 'archer'], 2048, 350, 0.6, "UV"),
+ ("FAB39", G8.fab_moire, "ผ้าไหมลายน้ำ", "Fabric", ['mage'], 2048, 300, 0.3, "UV"),
+ ("FAB40", G8.fab_candlewick, "ผ้าปักปุยเทียน", "Fabric", ['healer'], 2048, 220, 4, "UV"),
+ ("FAB41", G8.fab_macrame, "เชือกถักมาคราเม่", "Fabric", ['archer', 'healer'], 2048, 300, 8, "UV"),
+ ("FAB42", G8.fab_granny_square, "ผ้าโครเชต์สี่เหลี่ยม", "Fabric", ['chef', 'healer'], 2048, 300, 5, "UV"),
+ ("FAB43", G8.fab_ribbon_weave, "ผ้าริบบิ้นสานขัด", "Fabric", ['spellblade', 'mage'], 2048, 160, 2, "UV"),
+ ("FAB44", G8.fab_devore, "กำมะหยี่ฉลุลายใบไม้", "Fabric", ['mage', 'spellblade'], 4096, 300, 1.5, "UV"),
+ ("FAB45", G8.fab_beadwork, "ผ้าทอลูกปัด", "Fabric", ['archer', 'marcher'], 4096, 130, 2, "UV"),
+ ("MET25", G8.met_etched_gilt, "เกราะรมน้ำเงินกัดลายปิดทอง", "Metal and Armor", ['knight', 'spellblade'], 4096, 300, 0.8, "UV"),
+ ("MET26", G8.met_star_inlay, "เหล็กฝังลวดเงินลายดาวแปดแฉก", "Metal and Armor", ['sword', 'spellblade'], 4096, 200, 0.6, "UV"),
+ ("MET27", G8.met_battle_scarred, "เกราะผ่านศึก บุบ ฟัน เจาะ", "Metal and Armor", ['tank', 'knight', 'sword'], 4096, 400, 10, "UV"),
+ ("MET28", G8.met_temper_colours, "เหล็กอบคืนไฟสีรุ้ง", "Metal and Armor", ['spellblade', 'katana'], 2048, 300, 0.4, "UV"),
+ ("MET29", G8.met_wire_rosettes, "ลวดเงินขดลายดอก", "Metal and Armor", ['mage', 'healer'], 4096, 120, 3, "UV"),
+ ("MET30", G8.met_drake_scales, "เกราะเกล็ดมังกรโลหะ", "Metal and Armor", ['tank', 'spellblade'], 4096, 300, 9, "UV"),
+ ("MET31", G8.met_cloisonne, "โลหะลงยาคั่นลวด", "Metal and Armor", ['mage', 'healer'], 4096, 180, 0.8, "UV"),
+ ("MET32", G8.met_perlage, "เหล็กขัดลายวงซ้อน", "Metal and Armor", ['marcher'], 2048, 120, 0.2, "UV"),
+ ("MET33", G8.met_wire_gauze, "ตะแกรงลวดทอ", "Metal and Armor", ['chef', 'rogue'], 2048, 120, 2, "UV"),
+ ("MET34", G8.met_patched_hull, "เกราะปะซ่อมตอกหมุด", "Metal and Armor", ['tank'], 2048, 700, 14, "UV"),
+ ("MET35", G8.met_diamond_facets, "เกราะสลักเหลี่ยมเพชร", "Metal and Armor", ['knight', 'tank'], 4096, 300, 10, "UV"),
+ ("MET36", G8.met_gold_leaf, "แผ่นทองเปลวหลุดร่อน", "Metal and Armor", ['healer', 'mage'], 2048, 250, 0.4, "UV"),
+ ("MET37", G8.met_lead_sheet, "แผ่นตะกั่วตีพับตะเข็บ", "Metal and Armor", [], 2048, 900, 12, "UV"),
+ ("MET38", G8.met_forge_scale, "เหล็กติดคราบเตาตีเหล็ก", "Metal and Armor", ['fist', 'sword'], 2048, 200, 1.5, "UV"),
 ]
+
+
+def batch_of(idx):
+    if idx < 180:
+        return idx // 30 + 1
+    return 7 if idx < 203 else 8 + (idx - 203) // 30      # batch 07 holds 23 weapons
 
 
 def u8(a):
@@ -272,6 +310,52 @@ def seam_score(a, axis):
 
 PV = 768
 ATLAS = ["BaseColor", "Normal", "ORM", "Mask", "Emissive", "Subsurface", "Opacity", "Height"]
+
+
+def cache_key(idx, res):
+    """Hash of everything that determines a material: its code, every helper it can reach, and its row."""
+    seen, todo, parts = set(), [M[idx][1], compute, one], [repr((res, idx, M[idx][0], M[idx][2:], PV, ATLAS))]
+    while todo:
+        f = todo.pop()
+        if f in seen:
+            continue
+        seen.add(f)
+        parts.append(f.__module__ + inspect.getsource(f))
+        if inspect.isclass(f):
+            names = {n for k in vars(f).values() if inspect.isfunction(k) for n in k.__code__.co_names}
+            space = vars(sys.modules[f.__module__])
+        else:
+            codes, names = [f.__code__], set()
+            while codes:                                 # include nested functions and lambdas
+                k = codes.pop()
+                names |= set(k.co_names)
+                codes += [x for x in k.co_consts if inspect.iscode(x)]
+            space = f.__globals__
+        for n in names:
+            g = space.get(n)
+            if (inspect.isfunction(g) or inspect.isclass(g)) and str(getattr(sys.modules.get(g.__module__), "__file__", "")).startswith(os.path.dirname(os.path.abspath(__file__))):
+                todo.append(g)
+            elif isinstance(g, (int, float, str, tuple, list)) and n != "M":
+                parts.append(n + repr(g))
+    return hashlib.sha256("\n".join(sorted(parts)).encode()).hexdigest()
+
+
+def one_cached(args):
+    idx, res, out_root, preview, force = args
+    p, key = os.path.join(ROOT, ".cache", M[idx][0] + ".pkl"), cache_key(idx, res)
+    if preview and not force and os.path.exists(p):
+        with open(p, "rb") as f:
+            old, entry, sig = pickle.load(f)              # written by this script only
+        files = [v["file"] for v in entry["maps"].values()] + [f"preview/t/{M[idx][0]}.jpg"]
+        sizes = [v["bytes"] for v in entry["maps"].values()] + [entry["preview_atlas_bytes"]]
+        if old == key and all(os.path.exists(os.path.join(ROOT, x)) and os.path.getsize(os.path.join(ROOT, x)) == n for x, n in zip(files, sizes)):
+            return entry, sig, True
+    entry, sig = one((idx, res, out_root, preview))
+    if preview:
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, "wb") as f:
+            pickle.dump((key, entry, sig), f)
+    return entry, sig, False
 
 
 def one(args):
@@ -319,7 +403,7 @@ def one(args):
     bpp = dict(BaseColor=1, Normal=1, ORM=1, Height=.5, Mask=1, Opacity=.5, Emissive=1, Subsurface=.5)
     vram = lambda r: round(sum(bpp[n] for n in maps) * r * r * 4 / 3 / 2 ** 20, 2)
     entry = dict(
-        id=mid, batch=idx // 30 + 1, name_th=th, category=cat, classes=classes, generator=f"{fn.__module__}.{fn.__name__}",
+        id=mid, batch=batch_of(idx), name_th=th, category=cat, classes=classes, generator=f"{fn.__module__}.{fn.__name__}",
         seed=4100 + idx, source="Original procedural code (NumPy). No photos, scans, third-party textures or "
         "image-generation model. Code written with an AI assistant.",
         license="No third-party material included; project owner to decide licence terms.",
@@ -329,10 +413,13 @@ def one(args):
     return entry, sig
 
 
+def spectrum(sig):
+    return [np.fft.rfft2(t) for t in sig]
+
+
 def similarity(a, b):
     """Peak circular cross-correlation: 1.0 = same structure (even if shifted or recoloured)."""
-    return max(float(np.fft.irfft2(np.fft.rfft2(x) * np.conj(np.fft.rfft2(y)), s=x.shape).max() / x.size)
-               for x, y in zip(a, b))
+    return max(float(np.fft.irfft2(x * np.conj(y), s=(128, 128)).max() / 16384) for x, y in zip(a, b))
 
 
 def shared_textures():
@@ -369,26 +456,29 @@ def main():
     ap.add_argument("--only", default="")
     ap.add_argument("--out", default=os.path.join(ROOT, "textures"))
     ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--force", action="store_true", help="rebuild everything, ignore .cache")
     a = ap.parse_args()
     ids = [i for i, m in enumerate(M) if not a.only or m[0] in a.only.split(",")]
     os.makedirs(os.path.join(ROOT, "preview", "t"), exist_ok=True)
     full = not a.only and os.path.abspath(a.out) == os.path.join(ROOT, "textures")
     with ProcessPoolExecutor(a.jobs) as ex:
-        res = list(ex.map(one, [(i, a.res, os.path.abspath(a.out), full) for i in ids]))
+        res = list(ex.map(one_cached, [(i, a.res, os.path.abspath(a.out), full, a.force) for i in ids]))
+    print("rebuilt", [r[0]["id"] for r in res if not r[2]])
     if not full:
         print(json.dumps([r[0]["checks"] for r in res], indent=1))
         return
     shared_textures()
     entries = [r[0] for r in res]
-    pairs = sorted(((similarity(res[i][1], res[j][1]), entries[i]["id"], entries[j]["id"])
+    spec = [spectrum(r[1]) for r in res]
+    pairs = sorted(((similarity(spec[i], spec[j]), entries[i]["id"], entries[j]["id"])
                     for i in range(len(res)) for j in range(i + 1, len(res))), reverse=True)
     for e in entries:
         s, x, y = next(p for p in pairs if e["id"] in p[1:])
         e["checks"]["nearest_structure"] = dict(id=y if x == e["id"] else x, similarity=round(s, 3))
     # positive control: a recoloured + shifted copy must be caught
-    control = similarity(res[0][1], tuple(np.roll(t * .7, (17, 41), (0, 1)) / .7 for t in res[0][1]))
+    control = similarity(spec[0], spectrum(np.roll(t * .7, (17, 41), (0, 1)) / .7 for t in res[0][1]))
     manifest = dict(
-        project="Frostfall", batch="01-07", materials=len(entries), goal=375,
+        project="Frostfall", batch="01-08", materials=len(entries), goal=375,
         tools="Python + NumPy + SciPy + Pillow. Blender, Photoshop and Unreal Engine were NOT used.",
         packing="ORM: R=AO G=Roughness B=Metallic. Mask: R=MaterialID G=Cavity. Normal: DirectX (-Y). "
                 "Height: 16-bit, also use for displacement.",
