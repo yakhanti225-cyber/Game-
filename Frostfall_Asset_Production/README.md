@@ -31,3 +31,8 @@ Blender 5.3 (โมดูล `bpy` แบบไม่มีหน้าจอ) �
 
 ### ไฟล์
 `Weapons/` `Armor/` (.blend + Textures) · `Exports/FBX` `Exports/GLB` · `Previews/` · `Viewer/` (พรีวิวมือถือ) · `Manifests/` · `ASSET_REGISTRY.json` `PROGRESS.json` `PRODUCTION_QUEUE.json` `BLOCKED_TASKS.json` `QUALITY_REPORT.json` `NEXT_ACTIONS.md`
+
+## Hero swords (work in progress, not approved)
+- `Scripts/hero.py` -> `Hero/katana`, `Hero/sword` (first version; sword has only the full 4K render)
+- `Scripts/katana_parts.py` -> `Hero/katana_parts` (katana as 18 separate parts, high poly, not game ready)
+- `Scripts/game.py` and `Unreal/import_hero_weapons.py`: written but **never run**; no Unreal files exist yet

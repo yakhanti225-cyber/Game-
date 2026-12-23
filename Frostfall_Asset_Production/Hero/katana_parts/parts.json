@@ -1,0 +1,134 @@
+{
+ "assembly": "every part shares one origin; import all at (0,0,0)",
+ "game_ready": false,
+ "parts": [
+  {
+   "part": "01_blade",
+   "tris": 171752,
+   "materials": [
+    "kp_blade",
+    "kp_tang"
+   ]
+  },
+  {
+   "part": "02_habaki",
+   "tris": 62876,
+   "materials": [
+    "kp_brass"
+   ]
+  },
+  {
+   "part": "03_seppa_blade",
+   "tris": 3240,
+   "materials": [
+    "kp_seppa"
+   ]
+  },
+  {
+   "part": "04_tsuba",
+   "tris": 10589,
+   "materials": [
+    "kp_gold",
+    "kp_iron"
+   ]
+  },
+  {
+   "part": "05_seppa_handle",
+   "tris": 3240,
+   "materials": [
+    "kp_seppa"
+   ]
+  },
+  {
+   "part": "06_fuchi",
+   "tris": 14796,
+   "materials": [
+    "kp_fitting"
+   ]
+  },
+  {
+   "part": "07_tsuka_core",
+   "tris": 20308,
+   "materials": [
+    "kp_hoo"
+   ]
+  },
+  {
+   "part": "08_samegawa",
+   "tris": 77440,
+   "materials": [
+    "kp_same"
+   ]
+  },
+  {
+   "part": "09_ito",
+   "tris": 95616,
+   "materials": [
+    "kp_ito"
+   ]
+  },
+  {
+   "part": "10_kashira",
+   "tris": 14796,
+   "materials": [
+    "kp_fitting"
+   ]
+  },
+  {
+   "part": "11_menuki_a",
+   "tris": 11644,
+   "materials": [
+    "kp_menuki"
+   ]
+  },
+  {
+   "part": "11_menuki_b",
+   "tris": 11644,
+   "materials": [
+    "kp_menuki"
+   ]
+  },
+  {
+   "part": "12_mekugi",
+   "tris": 828,
+   "materials": [
+    "kp_bamboo"
+   ]
+  },
+  {
+   "part": "13_saya",
+   "tris": 104584,
+   "materials": [
+    "kp_urushi"
+   ]
+  },
+  {
+   "part": "14_koiguchi",
+   "tris": 4960,
+   "materials": [
+    "kp_horn"
+   ]
+  },
+  {
+   "part": "15_kojiri",
+   "tris": 7996,
+   "materials": [
+    "kp_horn"
+   ]
+  },
+  {
+   "part": "16_kurikata",
+   "tris": 6544,
+   "materials": [
+    "kp_horn"
+   ]
+  },
+  {
+   "part": "17_sageo",
+   "tris": 12036,
+   "materials": [
+    "kp_sageo"
+   ]
+  }
+ ]
+}

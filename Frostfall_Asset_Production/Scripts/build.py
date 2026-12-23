@@ -15,8 +15,8 @@ import weapons
 
 RES = 1024
 RES_2K = {"ArmingSword", "Katana", "Longsword", "MageStaff", "HunterBow", "ArcaneBow", "HeaterShield"}
-TILE = {i["id"]: i["tile_mm"]/1000 for i in json.load(open(REPO + "/manifest.json"))["items"]}
-RELIEF = {i["id"]: i["relief_mm"]/1000 for i in json.load(open(REPO + "/manifest.json"))["items"]}
+TILE = {i["id"]: float(i["tile_mm"])/1000 for i in json.load(open(REPO + "/manifest.json"))["items"] if not i["id"].startswith("PH_")}
+RELIEF = {i["id"]: i["relief_mm"]/1000 for i in json.load(open(REPO + "/manifest.json"))["items"] if not i["id"].startswith("PH_")}
 # density kg/m3 used for the balance point / mass estimate
 DENSITY = {"MET": 7850, "WPN": 7850, "WOD": 670, "LEA": 900, "FAB": 500, "MAG": 2650}
 EDGE_TINT = {"MET": (.12, -.12), "WPN": (.08, -.05), "WOD": (.10, .06), "LEA": (.09, .05),
