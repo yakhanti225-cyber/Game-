@@ -1,0 +1,181 @@
+﻿batch,name,category,label_th,unique,performer,personality,loop,seconds,file,verified_in_blender,imported_in_unreal,tested_in_unreal
+01,A_FF_Loco_Idle,Locomotion,ยืนพัก,True,,,True,4.0,Batch01/FBX/Animations/A_FF_Loco_Idle.fbx,True,False,False
+01,A_FF_Loco_Walk_F,Locomotion,เดินไปหน้า,True,,,True,1.05,Batch01/FBX/Animations/A_FF_Loco_Walk_F.fbx,True,False,False
+01,A_FF_Loco_Walk_B,Locomotion,เดินถอยหลัง,True,,,True,1.05,Batch01/FBX/Animations/A_FF_Loco_Walk_B.fbx,True,False,False
+01,A_FF_Loco_Jog_F,Locomotion,วิ่งเหยาะไปหน้า,True,,,True,0.7,Batch01/FBX/Animations/A_FF_Loco_Jog_F.fbx,True,False,False
+01,A_FF_Loco_Jog_FL,Locomotion,วิ่งเหยาะเฉียงหน้าซ้าย,True,,,True,0.7,Batch01/FBX/Animations/A_FF_Loco_Jog_FL.fbx,True,False,False
+01,A_FF_Loco_Jog_FR,Locomotion,วิ่งเหยาะเฉียงหน้าขวา,False,,,True,0.7,Batch01/FBX/Animations/A_FF_Loco_Jog_FR.fbx,True,False,False
+01,A_FF_Loco_Jog_L,Locomotion,วิ่งเหยาะไปทางซ้าย,True,,,True,0.617,Batch01/FBX/Animations/A_FF_Loco_Jog_L.fbx,True,False,False
+01,A_FF_Loco_Jog_R,Locomotion,วิ่งเหยาะไปทางขวา,False,,,True,0.617,Batch01/FBX/Animations/A_FF_Loco_Jog_R.fbx,True,False,False
+01,A_FF_Loco_Jog_BL,Locomotion,วิ่งเหยาะเฉียงหลังซ้าย,True,,,True,0.617,Batch01/FBX/Animations/A_FF_Loco_Jog_BL.fbx,True,False,False
+01,A_FF_Loco_Jog_BR,Locomotion,วิ่งเหยาะเฉียงหลังขวา,False,,,True,0.617,Batch01/FBX/Animations/A_FF_Loco_Jog_BR.fbx,True,False,False
+01,A_FF_Loco_Jog_B,Locomotion,วิ่งเหยาะถอยหลัง,True,,,True,0.617,Batch01/FBX/Animations/A_FF_Loco_Jog_B.fbx,True,False,False
+01,A_FF_Loco_Sprint_F,Locomotion,วิ่งเต็มฝีเท้า,True,,,True,0.517,Batch01/FBX/Animations/A_FF_Loco_Sprint_F.fbx,True,False,False
+01,A_FF_Loco_Jog_Start,Locomotion,ออกตัววิ่ง,True,,,False,1.117,Batch01/FBX/Animations/A_FF_Loco_Jog_Start.fbx,True,False,False
+01,A_FF_Loco_Jog_Stop,Locomotion,หยุดวิ่ง,True,,,False,1.5,Batch01/FBX/Animations/A_FF_Loco_Jog_Stop.fbx,True,False,False
+01,A_FF_Loco_Turn_L90,Locomotion,หมุนตัวซ้าย 90°,True,,,False,1.2,Batch01/FBX/Animations/A_FF_Loco_Turn_L90.fbx,True,False,False
+01,A_FF_Loco_Turn_R90,Locomotion,หมุนตัวขวา 90°,False,,,False,1.2,Batch01/FBX/Animations/A_FF_Loco_Turn_R90.fbx,True,False,False
+01,A_FF_Crouch_Idle,Locomotion,ย่อตัวอยู่กับที่,True,,,True,3.0,Batch01/FBX/Animations/A_FF_Crouch_Idle.fbx,True,False,False
+01,A_FF_Crouch_Walk_F,Locomotion,ย่อตัวเดิน,True,,,True,1.0,Batch01/FBX/Animations/A_FF_Crouch_Walk_F.fbx,True,False,False
+01,A_FF_Jump_Start,Locomotion,กระโดด: ออกตัว,True,,,False,0.8,Batch01/FBX/Animations/A_FF_Jump_Start.fbx,True,False,False
+01,A_FF_Jump_Loop,Locomotion,กระโดด: ลอยตัว,True,,,True,0.8,Batch01/FBX/Animations/A_FF_Jump_Loop.fbx,True,False,False
+01,A_FF_Jump_Land,Locomotion,กระโดด: ลงพื้น,True,,,False,1.0,Batch01/FBX/Animations/A_FF_Jump_Land.fbx,True,False,False
+01,A_FF_Sword_Idle,Combat,ตั้งท่าดาบ,True,,,True,4.8,Batch01/FBX/Animations/A_FF_Sword_Idle.fbx,True,False,False
+01,A_FF_Sword_Light_01,Combat,ฟันเบา 1 เฉียงลง,True,,,False,1.3,Batch01/FBX/Animations/A_FF_Sword_Light_01.fbx,True,False,False
+01,A_FF_Sword_Light_02,Combat,ฟันเบา 2 กวาดกลับ,True,,,False,1.317,Batch01/FBX/Animations/A_FF_Sword_Light_02.fbx,True,False,False
+01,A_FF_Sword_Light_03,Combat,ฟันเบา 3 ผ่าลง,True,,,False,1.5,Batch01/FBX/Animations/A_FF_Sword_Light_03.fbx,True,False,False
+01,A_FF_Sword_Heavy_01,Combat,ฟันหนัก ก้าวพุ่ง,True,,,False,2.3,Batch01/FBX/Animations/A_FF_Sword_Heavy_01.fbx,True,False,False
+01,A_FF_Sword_Guard_Enter,Combat,ยกดาบกัน,True,,,False,0.35,Batch01/FBX/Animations/A_FF_Sword_Guard_Enter.fbx,True,False,False
+01,A_FF_Sword_Guard_Loop,Combat,กันค้าง,True,,,True,4.0,Batch01/FBX/Animations/A_FF_Sword_Guard_Loop.fbx,True,False,False
+01,A_FF_Sword_Guard_Hit,Combat,กันแล้วโดนกระแทก,True,,,False,0.65,Batch01/FBX/Animations/A_FF_Sword_Guard_Hit.fbx,True,False,False
+01,A_FF_Sword_Backstep,Combat,กระโดดถอยหลบ,True,,,False,1.05,Batch01/FBX/Animations/A_FF_Sword_Backstep.fbx,True,False,False
+01,A_FF_Sword_Hit_Front,Damage & Death,โดนตีจากด้านหน้า,True,,,False,1.0,Batch01/FBX/Animations/A_FF_Sword_Hit_Front.fbx,True,False,False
+02,A_FF_M_Idle_Neutral,Male/Female variants,ยืนพักปกติ (ชาย),True,M,,True,8.0,Batch02/FBX/Animations/A_FF_M_Idle_Neutral.fbx,True,False,False
+02,A_FF_F_Idle_Neutral,Male/Female variants,ยืนพักปกติ (หญิง),True,F,,True,7.2,Batch02/FBX/Animations/A_FF_F_Idle_Neutral.fbx,True,False,False
+02,A_FF_M_Idle_WeightShift,Male/Female variants,ยืนถ่ายน้ำหนักสลับขา (ชาย),True,M,,True,9.6,Batch02/FBX/Animations/A_FF_M_Idle_WeightShift.fbx,True,False,False
+02,A_FF_F_Idle_WeightShift,Male/Female variants,ยืนถ่ายน้ำหนักสลับขา (หญิง),True,F,,True,8.4,Batch02/FBX/Animations/A_FF_F_Idle_WeightShift.fbx,True,False,False
+02,A_FF_M_Idle_HandOnHip,Male/Female variants,ยืนเท้าเอว (ชาย),True,M,,True,7.6,Batch02/FBX/Animations/A_FF_M_Idle_HandOnHip.fbx,True,False,False
+02,A_FF_F_Idle_HandOnHip,Male/Female variants,ยืนเท้าเอว (หญิง),True,F,,True,7.2,Batch02/FBX/Animations/A_FF_F_Idle_HandOnHip.fbx,True,False,False
+02,A_FF_M_Idle_LookAround,Male/Female variants,ยืนมองรอบตัว (ชาย),True,M,,True,6.8,Batch02/FBX/Animations/A_FF_M_Idle_LookAround.fbx,True,False,False
+02,A_FF_F_Idle_LookAround,Male/Female variants,ยืนมองรอบตัว (หญิง),True,F,,True,6.2,Batch02/FBX/Animations/A_FF_F_Idle_LookAround.fbx,True,False,False
+02,A_FF_M_Walk_Neutral,Male/Female variants,เดินปกติ (ชาย),True,M,,True,4.4,Batch02/FBX/Animations/A_FF_M_Walk_Neutral.fbx,True,False,False
+02,A_FF_F_Walk_Neutral,Male/Female variants,เดินปกติ (หญิง),True,F,,True,4.0,Batch02/FBX/Animations/A_FF_F_Walk_Neutral.fbx,True,False,False
+02,A_FF_M_Walk_Relaxed,Male/Female variants,เดินทอดน่อง (ชาย),True,M,,True,3.9,Batch02/FBX/Animations/A_FF_M_Walk_Relaxed.fbx,True,False,False
+02,A_FF_F_Walk_Relaxed,Male/Female variants,เดินทอดน่อง (หญิง),True,F,,True,3.6,Batch02/FBX/Animations/A_FF_F_Walk_Relaxed.fbx,True,False,False
+02,A_FF_M_Walk_Brisk,Male/Female variants,เดินเร็ว (ชาย),True,M,,True,3.8,Batch02/FBX/Animations/A_FF_M_Walk_Brisk.fbx,True,False,False
+02,A_FF_F_Walk_Brisk,Male/Female variants,เดินเร็ว (หญิง),True,F,,True,3.467,Batch02/FBX/Animations/A_FF_F_Walk_Brisk.fbx,True,False,False
+02,A_FF_M_Jog,Male/Female variants,วิ่งเหยาะ (ชาย),True,M,,True,2.933,Batch02/FBX/Animations/A_FF_M_Jog.fbx,True,False,False
+02,A_FF_F_Jog,Male/Female variants,วิ่งเหยาะ (หญิง),True,F,,True,2.8,Batch02/FBX/Animations/A_FF_F_Jog.fbx,True,False,False
+02,A_FF_M_Run,Male/Female variants,วิ่งเร็ว (ชาย),True,M,,True,2.133,Batch02/FBX/Animations/A_FF_M_Run.fbx,True,False,False
+02,A_FF_F_Run,Male/Female variants,วิ่งเร็ว (หญิง),True,F,,True,2.067,Batch02/FBX/Animations/A_FF_F_Run.fbx,True,False,False
+02,A_FF_M_Sit_Down,Male/Female variants,นั่งลง (ชาย),True,M,,False,2.3,Batch02/FBX/Animations/A_FF_M_Sit_Down.fbx,True,False,False
+02,A_FF_F_Sit_Down,Male/Female variants,นั่งลง (หญิง),True,F,,False,2.5,Batch02/FBX/Animations/A_FF_F_Sit_Down.fbx,True,False,False
+02,A_FF_M_Sit_Idle,Male/Female variants,นั่งพัก (ชาย),True,M,,True,8.8,Batch02/FBX/Animations/A_FF_M_Sit_Idle.fbx,True,False,False
+02,A_FF_F_Sit_Idle,Male/Female variants,นั่งพัก (หญิง),True,F,,True,8.0,Batch02/FBX/Animations/A_FF_F_Sit_Idle.fbx,True,False,False
+02,A_FF_M_Sit_Up,Male/Female variants,ลุกขึ้นยืน (ชาย),True,M,,False,2.2,Batch02/FBX/Animations/A_FF_M_Sit_Up.fbx,True,False,False
+02,A_FF_F_Sit_Up,Male/Female variants,ลุกขึ้นยืน (หญิง),True,F,,False,2.35,Batch02/FBX/Animations/A_FF_F_Sit_Up.fbx,True,False,False
+02,A_FF_M_Emote_Greet,Male/Female variants,โบกมือทักทาย (ชาย),True,M,,False,2.7,Batch02/FBX/Animations/A_FF_M_Emote_Greet.fbx,True,False,False
+02,A_FF_F_Emote_Greet,Male/Female variants,โบกมือทักทาย (หญิง),True,F,,False,2.75,Batch02/FBX/Animations/A_FF_F_Emote_Greet.fbx,True,False,False
+02,A_FF_M_Emote_Laugh,Male/Female variants,หัวเราะ (ชาย),True,M,,False,3.5,Batch02/FBX/Animations/A_FF_M_Emote_Laugh.fbx,True,False,False
+02,A_FF_F_Emote_Laugh,Male/Female variants,หัวเราะ (หญิง),True,F,,False,3.3,Batch02/FBX/Animations/A_FF_F_Emote_Laugh.fbx,True,False,False
+02,A_FF_M_Emote_Sad,Male/Female variants,เศร้า (ชาย),True,M,,True,7.6,Batch02/FBX/Animations/A_FF_M_Emote_Sad.fbx,True,False,False
+02,A_FF_F_Emote_Sad,Male/Female variants,เศร้า (หญิง),True,F,,True,7.0,Batch02/FBX/Animations/A_FF_F_Emote_Sad.fbx,True,False,False
+02,A_FF_M_Emote_Angry,Male/Female variants,โกรธ (ชาย),True,M,,False,3.1,Batch02/FBX/Animations/A_FF_M_Emote_Angry.fbx,True,False,False
+02,A_FF_F_Emote_Angry,Male/Female variants,โกรธ (หญิง),True,F,,False,3.2,Batch02/FBX/Animations/A_FF_F_Emote_Angry.fbx,True,False,False
+02,A_FF_M_Emote_Surprised,Male/Female variants,ตกใจ (ชาย),True,M,,False,2.5,Batch02/FBX/Animations/A_FF_M_Emote_Surprised.fbx,True,False,False
+02,A_FF_F_Emote_Surprised,Male/Female variants,ตกใจ (หญิง),True,F,,False,2.7,Batch02/FBX/Animations/A_FF_F_Emote_Surprised.fbx,True,False,False
+02,A_FF_M_Emote_Think,Male/Female variants,ครุ่นคิด (ชาย),True,M,,True,7.6,Batch02/FBX/Animations/A_FF_M_Emote_Think.fbx,True,False,False
+02,A_FF_F_Emote_Think,Male/Female variants,ครุ่นคิด (หญิง),True,F,,True,7.0,Batch02/FBX/Animations/A_FF_F_Emote_Think.fbx,True,False,False
+02,A_FF_M_Ready_Enter,Male/Female variants,เข้าท่าเตรียมต่อสู้ (ชาย),True,M,,False,1.55,Batch02/FBX/Animations/A_FF_M_Ready_Enter.fbx,True,False,False
+02,A_FF_F_Ready_Enter,Male/Female variants,เข้าท่าเตรียมต่อสู้ (หญิง),True,F,,False,1.25,Batch02/FBX/Animations/A_FF_F_Ready_Enter.fbx,True,False,False
+02,A_FF_M_Ready_Idle,Male/Female variants,เตรียมต่อสู้ค้าง (ชาย),True,M,,True,4.8,Batch02/FBX/Animations/A_FF_M_Ready_Idle.fbx,True,False,False
+02,A_FF_F_Ready_Idle,Male/Female variants,เตรียมต่อสู้ค้าง (หญิง),True,F,,True,4.0,Batch02/FBX/Animations/A_FF_F_Ready_Idle.fbx,True,False,False
+03,A_FF_Emo_Nod,Emotion & Body Language,พยักหน้าตกลง,True,F,Neutral,False,1.9,Batch03/FBX/Animations/A_FF_Emo_Nod.fbx,True,False,False
+03,A_FF_Emo_Refuse,Emotion & Body Language,ส่ายหน้าปฏิเสธ,True,F,Neutral,False,2.5,Batch03/FBX/Animations/A_FF_Emo_Refuse.fbx,True,False,False
+03,A_FF_Emo_Shrug,Emotion & Body Language,ยักไหล่ไม่รู้,True,M,Relaxed,False,2.4,Batch03/FBX/Animations/A_FF_Emo_Shrug.fbx,True,False,False
+03,A_FF_Emo_Point,Emotion & Body Language,ชี้ไปข้างหน้า,True,M,Aggressive,False,2.95,Batch03/FBX/Animations/A_FF_Emo_Point.fbx,True,False,False
+03,A_FF_Emo_Beckon,Emotion & Body Language,กวักมือเรียก,True,F,Elegant,False,2.65,Batch03/FBX/Animations/A_FF_Emo_Beckon.fbx,True,False,False
+03,A_FF_Emo_Halt,Emotion & Body Language,ยกมือห้าม,True,M,Disciplined,False,2.75,Batch03/FBX/Animations/A_FF_Emo_Halt.fbx,True,False,False
+03,A_FF_Emo_Dismiss,Emotion & Body Language,โบกมือไล่,True,M,Relaxed,False,2.45,Batch03/FBX/Animations/A_FF_Emo_Dismiss.fbx,True,False,False
+03,A_FF_Emo_ArmsCrossed,Emotion & Body Language,ยืนกอดอก,True,M,Disciplined,True,7.6,Batch03/FBX/Animations/A_FF_Emo_ArmsCrossed.fbx,True,False,False
+03,A_FF_Emo_Talk_Calm,Emotion & Body Language,คุยแบบใจเย็น,True,M,Neutral,True,8.2,Batch03/FBX/Animations/A_FF_Emo_Talk_Calm.fbx,True,False,False
+03,A_FF_Emo_Talk_Excited,Emotion & Body Language,คุยแบบตื่นเต้น,True,F,Agile,True,5.6,Batch03/FBX/Animations/A_FF_Emo_Talk_Excited.fbx,True,False,False
+03,A_FF_Emo_Bow_Formal,Emotion & Body Language,โค้งคำนับทางการ,True,M,Disciplined,False,4.2,Batch03/FBX/Animations/A_FF_Emo_Bow_Formal.fbx,True,False,False
+03,A_FF_Emo_Bow_Elegant,Emotion & Body Language,ถอนสายบัว,True,F,Elegant,False,3.85,Batch03/FBX/Animations/A_FF_Emo_Bow_Elegant.fbx,True,False,False
+03,A_FF_Emo_Wai,Emotion & Body Language,ไหว้,True,F,Elegant,False,3.4,Batch03/FBX/Animations/A_FF_Emo_Wai.fbx,True,False,False
+03,A_FF_Emo_Salute_Chest,Emotion & Body Language,กำหมัดแตะอก,True,M,Disciplined,False,3.1,Batch03/FBX/Animations/A_FF_Emo_Salute_Chest.fbx,True,False,False
+03,A_FF_Emo_Kneel_Respect,Emotion & Body Language,คุกเข่าแสดงความเคารพ,True,M,Heavy,False,6.1,Batch03/FBX/Animations/A_FF_Emo_Kneel_Respect.fbx,True,False,False
+03,A_FF_Emo_Applaud,Emotion & Body Language,ปรบมือ,True,F,Neutral,True,4.0,Batch03/FBX/Animations/A_FF_Emo_Applaud.fbx,True,False,False
+03,A_FF_Emo_Cheer,Emotion & Body Language,กระโดดเชียร์,True,M,Agile,False,3.4,Batch03/FBX/Animations/A_FF_Emo_Cheer.fbx,True,False,False
+03,A_FF_Emo_FistPump,Emotion & Body Language,กำหมัดดีใจ,True,F,Agile,False,2.55,Batch03/FBX/Animations/A_FF_Emo_FistPump.fbx,True,False,False
+03,A_FF_Emo_ChestThump,Emotion & Body Language,ทุบอกข่ม,True,M,Heavy,False,3.2,Batch03/FBX/Animations/A_FF_Emo_ChestThump.fbx,True,False,False
+03,A_FF_Emo_Taunt,Emotion & Body Language,กางแขนท้าทาย,True,M,Aggressive,False,3.2,Batch03/FBX/Animations/A_FF_Emo_Taunt.fbx,True,False,False
+03,A_FF_Emo_Cry,Emotion & Body Language,ร้องไห้ปิดหน้า,True,F,Neutral,True,6.4,Batch03/FBX/Animations/A_FF_Emo_Cry.fbx,True,False,False
+03,A_FF_Emo_Fear,Emotion & Body Language,หวาดกลัวตัวสั่น,True,F,Agile,True,4.8,Batch03/FBX/Animations/A_FF_Emo_Fear.fbx,True,False,False
+03,A_FF_Emo_Nervous,Emotion & Body Language,กังวลบีบมือ,True,F,Neutral,True,7.0,Batch03/FBX/Animations/A_FF_Emo_Nervous.fbx,True,False,False
+03,A_FF_Emo_Bored,Emotion & Body Language,เบื่อหน่าย,True,M,Relaxed,True,9.0,Batch03/FBX/Animations/A_FF_Emo_Bored.fbx,True,False,False
+03,A_FF_Emo_Exhausted,Emotion & Body Language,หอบค้ำเข่า,True,M,Heavy,True,5.6,Batch03/FBX/Animations/A_FF_Emo_Exhausted.fbx,True,False,False
+03,A_FF_Emo_Shiver,Emotion & Body Language,หนาวสั่นกอดตัว,True,M,Neutral,True,6.0,Batch03/FBX/Animations/A_FF_Emo_Shiver.fbx,True,False,False
+03,A_FF_Emo_WarmHands,Emotion & Body Language,เป่ามือคลายหนาว,True,F,Neutral,True,6.6,Batch03/FBX/Animations/A_FF_Emo_WarmHands.fbx,True,False,False
+03,A_FF_Emo_WipeBrow,Emotion & Body Language,ปาดเหงื่อ,True,M,Heavy,False,2.95,Batch03/FBX/Animations/A_FF_Emo_WipeBrow.fbx,True,False,False
+03,A_FF_Emo_Facepalm,Emotion & Body Language,เอามือกุมหน้าผาก,True,F,Neutral,False,3.7,Batch03/FBX/Animations/A_FF_Emo_Facepalm.fbx,True,False,False
+03,A_FF_Emo_ScratchHead,Emotion & Body Language,เกาหัวงง,True,M,Relaxed,False,3.4,Batch03/FBX/Animations/A_FF_Emo_ScratchHead.fbx,True,False,False
+03,A_FF_Emo_YawnStretch,Emotion & Body Language,หาวบิดขี้เกียจ,True,M,Relaxed,False,4.4,Batch03/FBX/Animations/A_FF_Emo_YawnStretch.fbx,True,False,False
+03,A_FF_Emo_Shy,Emotion & Body Language,เขินอาย,True,F,Elegant,True,6.4,Batch03/FBX/Animations/A_FF_Emo_Shy.fbx,True,False,False
+03,A_FF_Emo_Plead,Emotion & Body Language,อ้อนวอน,True,F,Neutral,True,4.6,Batch03/FBX/Animations/A_FF_Emo_Plead.fbx,True,False,False
+03,A_FF_Emo_LookFar,Emotion & Body Language,ป้องตามองไกล,True,F,Agile,False,4.55,Batch03/FBX/Animations/A_FF_Emo_LookFar.fbx,True,False,False
+03,A_FF_Emo_Disgust,Emotion & Body Language,รังเกียจ,True,F,Elegant,False,3.15,Batch03/FBX/Animations/A_FF_Emo_Disgust.fbx,True,False,False
+04,A_FF_Dmg_Hit_Light_Front,Damage & Death,โดนตีเบาจากด้านหน้า,True,M,Neutral,False,1.25,Batch04/FBX/Animations/A_FF_Dmg_Hit_Light_Front.fbx,True,False,False
+04,A_FF_Dmg_Hit_Light_Back,Damage & Death,โดนตีเบาจากด้านหลัง,True,F,Neutral,False,1.4,Batch04/FBX/Animations/A_FF_Dmg_Hit_Light_Back.fbx,True,False,False
+04,A_FF_Dmg_Hit_Light_Left,Damage & Death,โดนตีที่สีข้างซ้าย,True,M,Neutral,False,1.5,Batch04/FBX/Animations/A_FF_Dmg_Hit_Light_Left.fbx,True,False,False
+04,A_FF_Dmg_Hit_Light_Right,Damage & Death,โดนกระแทกไหล่ขวา,True,F,Agile,False,1.45,Batch04/FBX/Animations/A_FF_Dmg_Hit_Light_Right.fbx,True,False,False
+04,A_FF_Dmg_Hit_Head,Damage & Death,โดนชกหน้า,True,M,Aggressive,False,2.35,Batch04/FBX/Animations/A_FF_Dmg_Hit_Head.fbx,True,False,False
+04,A_FF_Dmg_Hit_Gut,Damage & Death,โดนต่อยท้อง,True,F,Neutral,False,2.65,Batch04/FBX/Animations/A_FF_Dmg_Hit_Gut.fbx,True,False,False
+04,A_FF_Dmg_Hit_Leg,Damage & Death,โดนฟันขาซ้าย,True,M,Heavy,False,2.3,Batch04/FBX/Animations/A_FF_Dmg_Hit_Leg.fbx,True,False,False
+04,A_FF_Dmg_Hit_Shoulder,Damage & Death,โดนแทงไหล่ซ้าย,True,F,Disciplined,False,2.6,Batch04/FBX/Animations/A_FF_Dmg_Hit_Shoulder.fbx,True,False,False
+04,A_FF_Dmg_Hit_Heavy_Front,Damage & Death,เซถอยหลังหลายก้าว,True,M,Heavy,False,2.2,Batch04/FBX/Animations/A_FF_Dmg_Hit_Heavy_Front.fbx,True,False,False
+04,A_FF_Dmg_Hit_Heavy_Back,Damage & Death,เซพุ่งไปข้างหน้า,True,F,Agile,False,2.5,Batch04/FBX/Animations/A_FF_Dmg_Hit_Heavy_Back.fbx,True,False,False
+04,A_FF_Dmg_Hit_Heavy_Side,Damage & Death,เซไปทางซ้าย,True,M,Neutral,False,2.25,Batch04/FBX/Animations/A_FF_Dmg_Hit_Heavy_Side.fbx,True,False,False
+04,A_FF_Dmg_Stun_Loop,Damage & Death,มึนงงยืนโงนเงน,True,M,Heavy,True,4.8,Batch04/FBX/Animations/A_FF_Dmg_Stun_Loop.fbx,True,False,False
+04,A_FF_Dmg_Guard_Break,Damage & Death,การ์ดแตก,True,F,Neutral,False,2.35,Batch04/FBX/Animations/A_FF_Dmg_Guard_Break.fbx,True,False,False
+04,A_FF_Dmg_Burn_Loop,Damage & Death,ไฟลุกตัว ตบดับไฟ,True,M,Aggressive,True,3.2,Batch04/FBX/Animations/A_FF_Dmg_Burn_Loop.fbx,True,False,False
+04,A_FF_Dmg_Shock_Loop,Damage & Death,ถูกไฟฟ้าช็อต,True,F,Neutral,True,1.6,Batch04/FBX/Animations/A_FF_Dmg_Shock_Loop.fbx,True,False,False
+04,A_FF_Dmg_Poison_Loop,Damage & Death,ติดพิษ ไอตัวงอ,True,F,Relaxed,True,5.2,Batch04/FBX/Animations/A_FF_Dmg_Poison_Loop.fbx,True,False,False
+04,A_FF_Dmg_Injured_Idle,Damage & Death,ยืนบาดเจ็บ,True,M,Disciplined,True,5.6,Batch04/FBX/Animations/A_FF_Dmg_Injured_Idle.fbx,True,False,False
+04,A_FF_Dmg_Knockdown_Back,Damage & Death,ล้มหงายหลัง,True,M,Neutral,False,1.9,Batch04/FBX/Animations/A_FF_Dmg_Knockdown_Back.fbx,True,False,False
+04,A_FF_Dmg_Knockdown_Front,Damage & Death,ล้มคว่ำหน้า,True,M,Neutral,False,1.9,Batch04/FBX/Animations/A_FF_Dmg_Knockdown_Front.fbx,True,False,False
+04,A_FF_Dmg_Down_Back_Loop,Damage & Death,นอนหงายหายใจ,True,M,Neutral,True,4.6,Batch04/FBX/Animations/A_FF_Dmg_Down_Back_Loop.fbx,True,False,False
+04,A_FF_Dmg_Down_Front_Loop,Damage & Death,นอนคว่ำหายใจ,True,M,Neutral,True,5.0,Batch04/FBX/Animations/A_FF_Dmg_Down_Front_Loop.fbx,True,False,False
+04,A_FF_Dmg_GetUp_Back,Damage & Death,ลุกจากท่าหงาย,True,M,Agile,False,2.75,Batch04/FBX/Animations/A_FF_Dmg_GetUp_Back.fbx,True,False,False
+04,A_FF_Dmg_GetUp_Front,Damage & Death,ลุกจากท่าคว่ำ,True,M,Disciplined,False,3.0,Batch04/FBX/Animations/A_FF_Dmg_GetUp_Front.fbx,True,False,False
+04,A_FF_Dmg_Launch_Back,Damage & Death,ถูกซัดกระเด็น,True,F,Agile,False,2.2,Batch04/FBX/Animations/A_FF_Dmg_Launch_Back.fbx,True,False,False
+04,A_FF_Dmg_Death_Back,Damage & Death,ตายหงายหลัง,True,F,Elegant,False,2.9,Batch04/FBX/Animations/A_FF_Dmg_Death_Back.fbx,True,False,False
+04,A_FF_Dmg_Death_Front,Damage & Death,ตายคุกเข่าแล้วคว่ำ,True,M,Heavy,False,3.2,Batch04/FBX/Animations/A_FF_Dmg_Death_Front.fbx,True,False,False
+04,A_FF_Dmg_Death_Side,Damage & Death,ตายล้มตะแคงขวา,True,F,Neutral,False,2.8,Batch04/FBX/Animations/A_FF_Dmg_Death_Side.fbx,True,False,False
+04,A_FF_Dmg_Death_Spin,Damage & Death,ตายหมุนตัวล้ม,True,M,Aggressive,False,2.5,Batch04/FBX/Animations/A_FF_Dmg_Death_Spin.fbx,True,False,False
+04,A_FF_Dmg_Death_Slow,Damage & Death,ตายช้า ๆ,True,F,Elegant,False,5.5,Batch04/FBX/Animations/A_FF_Dmg_Death_Slow.fbx,True,False,False
+05,A_FF_Env_Door_Push,Environmental Interaction,ผลักประตูเดินผ่าน,True,M,Neutral,False,3.1,Batch05/FBX/Animations/A_FF_Env_Door_Push.fbx,True,False,False
+05,A_FF_Env_Door_Pull,Environmental Interaction,ดึงประตูเปิด,True,F,Elegant,False,3.3,Batch05/FBX/Animations/A_FF_Env_Door_Pull.fbx,True,False,False
+05,A_FF_Env_Door_Locked,Environmental Interaction,ประตูล็อก,True,M,Neutral,False,4.2,Batch05/FBX/Animations/A_FF_Env_Door_Locked.fbx,True,False,False
+05,A_FF_Env_Door_Kick,Environmental Interaction,ถีบประตูพัง,True,M,Aggressive,False,2.9,Batch05/FBX/Animations/A_FF_Env_Door_Kick.fbx,True,False,False
+05,A_FF_Env_Chest_Open,Environmental Interaction,เปิดหีบ,True,F,Agile,False,6.4,Batch05/FBX/Animations/A_FF_Env_Chest_Open.fbx,True,False,False
+05,A_FF_Env_Lever_Pull,Environmental Interaction,ดึงคันโยก,True,M,Heavy,False,3.7,Batch05/FBX/Animations/A_FF_Env_Lever_Pull.fbx,True,False,False
+05,A_FF_Env_Wall_Press,Environmental Interaction,กดแผ่นกลไกบนผนัง,True,F,Elegant,False,4.4,Batch05/FBX/Animations/A_FF_Env_Wall_Press.fbx,True,False,False
+05,A_FF_Env_Wheel_Turn_Loop,Environmental Interaction,หมุนพวงมาลัยกลไก,True,M,Heavy,True,2.6,Batch05/FBX/Animations/A_FF_Env_Wheel_Turn_Loop.fbx,True,False,False
+05,A_FF_Env_Lockpick_Loop,Environmental Interaction,สะเดาะกุญแจ,True,F,Agile,True,6.0,Batch05/FBX/Animations/A_FF_Env_Lockpick_Loop.fbx,True,False,False
+05,A_FF_Env_PickUp_Ground,Environmental Interaction,เก็บของจากพื้น,True,F,Neutral,False,4.4,Batch05/FBX/Animations/A_FF_Env_PickUp_Ground.fbx,True,False,False
+05,A_FF_Env_Shelf_Reach,Environmental Interaction,หยิบของบนชั้นสูง,True,F,Agile,False,5.1,Batch05/FBX/Animations/A_FF_Env_Shelf_Reach.fbx,True,False,False
+05,A_FF_Env_Crate_Lift,Environmental Interaction,ยกลังจากพื้น,True,M,Heavy,False,3.7,Batch05/FBX/Animations/A_FF_Env_Crate_Lift.fbx,True,False,False
+05,A_FF_Env_Crate_Hold_Loop,Environmental Interaction,ยืนอุ้มลัง,True,M,Heavy,True,5.6,Batch05/FBX/Animations/A_FF_Env_Crate_Hold_Loop.fbx,True,False,False
+05,A_FF_Env_Crate_Place,Environmental Interaction,วางลังบนโต๊ะ,True,M,Heavy,False,4.0,Batch05/FBX/Animations/A_FF_Env_Crate_Place.fbx,True,False,False
+05,A_FF_Env_Push_Loop,Environmental Interaction,ดันของหนัก,True,M,Heavy,True,1.8,Batch05/FBX/Animations/A_FF_Env_Push_Loop.fbx,True,False,False
+05,A_FF_Env_Drag_Loop,Environmental Interaction,ลากของถอยหลัง,True,F,Heavy,True,1.7,Batch05/FBX/Animations/A_FF_Env_Drag_Loop.fbx,True,False,False
+05,A_FF_Env_Rope_Haul_Loop,Environmental Interaction,สาวเชือก,True,M,Aggressive,True,2.4,Batch05/FBX/Animations/A_FF_Env_Rope_Haul_Loop.fbx,True,False,False
+05,A_FF_Env_Mine_Loop,Environmental Interaction,ขุดแร่,True,M,Heavy,True,2.1,Batch05/FBX/Animations/A_FF_Env_Mine_Loop.fbx,True,False,False
+05,A_FF_Env_Chop_Loop,Environmental Interaction,โค่นต้นไม้,True,M,Aggressive,True,2.3,Batch05/FBX/Animations/A_FF_Env_Chop_Loop.fbx,True,False,False
+05,A_FF_Env_Dig_Loop,Environmental Interaction,ขุดดินด้วยพลั่ว,True,F,Neutral,True,3.8,Batch05/FBX/Animations/A_FF_Env_Dig_Loop.fbx,True,False,False
+05,A_FF_Env_Herb_Harvest,Environmental Interaction,เก็บสมุนไพร,True,F,Relaxed,False,5.6,Batch05/FBX/Animations/A_FF_Env_Herb_Harvest.fbx,True,False,False
+05,A_FF_Env_Drink_Flask,Environmental Interaction,ดื่มจากขวด,True,M,Relaxed,False,5.6,Batch05/FBX/Animations/A_FF_Env_Drink_Flask.fbx,True,False,False
+05,A_FF_Env_Read_Map_Loop,Environmental Interaction,อ่านแผนที่,True,F,Relaxed,True,7.2,Batch05/FBX/Animations/A_FF_Env_Read_Map_Loop.fbx,True,False,False
+05,A_FF_Env_Fire_Drill_Loop,Environmental Interaction,ปั่นไม้จุดไฟ,True,M,Disciplined,True,2.7,Batch05/FBX/Animations/A_FF_Env_Fire_Drill_Loop.fbx,True,False,False
+06,A_FF_Env_Ladder_Mount,Environmental Interaction,ขึ้นบันไดลิง,True,M,Disciplined,False,2.3,Batch06/FBX/Animations/A_FF_Env_Ladder_Mount.fbx,True,False,False
+06,A_FF_Env_Ladder_Up_Loop,Environmental Interaction,ปีนบันไดลิงขึ้น,True,M,Disciplined,True,1.5,Batch06/FBX/Animations/A_FF_Env_Ladder_Up_Loop.fbx,True,False,False
+06,A_FF_Env_Ladder_Down_Loop,Environmental Interaction,ปีนบันไดลิงลง,True,F,Neutral,True,1.7,Batch06/FBX/Animations/A_FF_Env_Ladder_Down_Loop.fbx,True,False,False
+06,A_FF_Env_Ladder_Top_Off,Environmental Interaction,ขึ้นสุดบันไดลิง,True,M,Disciplined,False,3.6,Batch06/FBX/Animations/A_FF_Env_Ladder_Top_Off.fbx,True,False,False
+06,A_FF_Env_Ledge_Hang_Loop,Environmental Interaction,ห้อยขอบกำแพง,True,M,Neutral,True,4.2,Batch06/FBX/Animations/A_FF_Env_Ledge_Hang_Loop.fbx,True,False,False
+06,A_FF_Env_Ledge_Shimmy_Loop,Environmental Interaction,ไต่ขอบไปทางซ้าย,True,F,Agile,True,1.8,Batch06/FBX/Animations/A_FF_Env_Ledge_Shimmy_Loop.fbx,True,False,False
+06,A_FF_Env_Ledge_Climb_Up,Environmental Interaction,ปีนขึ้นขอบ,True,M,Heavy,False,3.3,Batch06/FBX/Animations/A_FF_Env_Ledge_Climb_Up.fbx,True,False,False
+06,A_FF_Env_Vault_Low,Environmental Interaction,ข้ามสิ่งกีดขวางเตี้ย,True,M,Agile,False,2.7,Batch06/FBX/Animations/A_FF_Env_Vault_Low.fbx,True,False,False
+06,A_FF_Env_Mantle_Chest,Environmental Interaction,ปีนแท่นสูงระดับอก,True,F,Agile,False,2.9,Batch06/FBX/Animations/A_FF_Env_Mantle_Chest.fbx,True,False,False
+06,A_FF_Env_Rope_Climb_Loop,Environmental Interaction,ไต่เชือก,True,M,Heavy,True,2.4,Batch06/FBX/Animations/A_FF_Env_Rope_Climb_Loop.fbx,True,False,False
+06,A_FF_Env_Beam_Walk_Loop,Environmental Interaction,เดินบนคาน,True,F,Elegant,True,2.5,Batch06/FBX/Animations/A_FF_Env_Beam_Walk_Loop.fbx,True,False,False
+06,A_FF_Env_Squeeze_Loop,Environmental Interaction,แทรกช่องแคบ,True,M,Neutral,True,1.9,Batch06/FBX/Animations/A_FF_Env_Squeeze_Loop.fbx,True,False,False
+06,A_FF_Env_Crawl_Loop,Environmental Interaction,คลานลอดที่ต่ำ,True,M,Disciplined,True,1.6,Batch06/FBX/Animations/A_FF_Env_Crawl_Loop.fbx,True,False,False
+06,A_FF_Env_Stairs_Up_Loop,Environmental Interaction,เดินขึ้นบันได,True,M,Neutral,True,1.25,Batch06/FBX/Animations/A_FF_Env_Stairs_Up_Loop.fbx,True,False,False
+06,A_FF_Env_Stairs_Down_Loop,Environmental Interaction,เดินลงบันได,True,F,Elegant,True,1.133,Batch06/FBX/Animations/A_FF_Env_Stairs_Down_Loop.fbx,True,False,False
+06,A_FF_Env_Wade_Loop,Environmental Interaction,ลุยน้ำระดับเอว,True,M,Heavy,True,2.1,Batch06/FBX/Animations/A_FF_Env_Wade_Loop.fbx,True,False,False
+06,A_FF_Env_Swim_Loop,Environmental Interaction,ว่ายท่ากบ,True,M,Agile,True,2.2,Batch06/FBX/Animations/A_FF_Env_Swim_Loop.fbx,True,False,False
+06,A_FF_Env_Tread_Water_Loop,Environmental Interaction,ลอยตัวในน้ำ,True,F,Neutral,True,1.9,Batch06/FBX/Animations/A_FF_Env_Tread_Water_Loop.fbx,True,False,False
+06,A_FF_Env_Lie_Down,Environmental Interaction,เอนตัวลงนอน,True,F,Relaxed,False,4.8,Batch06/FBX/Animations/A_FF_Env_Lie_Down.fbx,True,False,False
+06,A_FF_Env_Sleep_Loop,Environmental Interaction,นอนหลับ,True,F,Relaxed,True,8.0,Batch06/FBX/Animations/A_FF_Env_Sleep_Loop.fbx,True,False,False
+06,A_FF_Env_Wake_Up,Environmental Interaction,ตื่นนอน,True,F,Relaxed,False,5.8,Batch06/FBX/Animations/A_FF_Env_Wake_Up.fbx,True,False,False

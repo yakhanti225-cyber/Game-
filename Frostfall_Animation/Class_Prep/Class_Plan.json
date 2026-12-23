@@ -1,0 +1,1811 @@
+{
+ "note": "แผนเท่านั้น รอตรวจสอบกับ Inventory จริงของโปรเจกต์ก่อนเริ่มทำ รายชื่อท่าและบุคลิกเป็นข้อเสนอ ไม่ใช่ข้อมูลจากเกม",
+ "counts": {
+  "classes": 12,
+  "slots": 180,
+  "animated": 9,
+  "plan_only": 171
+ },
+ "moves": [
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 1,
+   "move_th": "ยืนตั้งการ์ด",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 2,
+   "move_th": "แย็บซ้าย",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 3,
+   "move_th": "แย็บ-ครอส",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 4,
+   "move_th": "ฮุกลำตัว",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 5,
+   "move_th": "อัปเปอร์คัต",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 6,
+   "move_th": "เตะต่ำ",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 7,
+   "move_th": "เข่าพุ่ง",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 8,
+   "move_th": "หมัดหลังหมุนตัว",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 9,
+   "move_th": "ก้าวตัดมุม",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 10,
+   "move_th": "หลบใต้หมัด",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 11,
+   "move_th": "ปัดแล้วสวน",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 12,
+   "move_th": "ชกพื้น",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 13,
+   "move_th": "ชาร์จหมัด",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 14,
+   "move_th": "คอมโบรัวจบด้วยศอก",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักสู้หมัด",
+   "class_en": "Fist",
+   "slot": 15,
+   "move_th": "ท่าจบ: ทุ่มแล้วกดหมัด",
+   "body_signature_th": "การ์ดสูง น้ำหนักสลับหน้าหลัง แรงมาจากสะโพกและเท้าหลัง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 1,
+   "move_th": "ตั้งท่าดาบ",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": true,
+   "file": "A_FF_Sword_Idle",
+   "status": "animated in Batch 01, class mapping pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 2,
+   "move_th": "ฟันเบา 1",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": true,
+   "file": "A_FF_Sword_Light_01",
+   "status": "animated in Batch 01, class mapping pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 3,
+   "move_th": "ฟันเบา 2",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": true,
+   "file": "A_FF_Sword_Light_02",
+   "status": "animated in Batch 01, class mapping pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 4,
+   "move_th": "ฟันเบา 3",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": true,
+   "file": "A_FF_Sword_Light_03",
+   "status": "animated in Batch 01, class mapping pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 5,
+   "move_th": "ฟันหนัก",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": true,
+   "file": "A_FF_Sword_Heavy_01",
+   "status": "animated in Batch 01, class mapping pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 6,
+   "move_th": "ยกดาบกัน",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": true,
+   "file": "A_FF_Sword_Guard_Enter",
+   "status": "animated in Batch 01, class mapping pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 7,
+   "move_th": "กันค้าง",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": true,
+   "file": "A_FF_Sword_Guard_Loop",
+   "status": "animated in Batch 01, class mapping pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 8,
+   "move_th": "กันแล้วโดนกระแทก",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": true,
+   "file": "A_FF_Sword_Guard_Hit",
+   "status": "animated in Batch 01, class mapping pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 9,
+   "move_th": "กระโดดถอยหลบ",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": true,
+   "file": "A_FF_Sword_Backstep",
+   "status": "animated in Batch 01, class mapping pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 10,
+   "move_th": "ชักดาบ",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 11,
+   "move_th": "เก็บดาบ",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 12,
+   "move_th": "ปัดสวน",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 13,
+   "move_th": "ฟันกลางอากาศ",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 14,
+   "move_th": "พุ่งแทง",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบ",
+   "class_en": "Swordsman",
+   "slot": 15,
+   "move_th": "ท่าจบ: ฟันไขว้สองจังหวะ",
+   "body_signature_th": "ดาบมือเดียว กลางลำตัว จังหวะ เงื้อ-ตัด-เก็บ ชัด",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 1,
+   "move_th": "ตั้งท่าดาบกับมือเวท",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 2,
+   "move_th": "ลูบคมดาบลงธาตุ",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 3,
+   "move_th": "ฟันแล้วผลักเวท",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 4,
+   "move_th": "แทงปล่อยพลังปลายดาบ",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 5,
+   "move_th": "วาดวงเวทด้วยปลายดาบ",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 6,
+   "move_th": "ปักดาบลงพื้นเรียกเวท",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 7,
+   "move_th": "ก้าววาบแล้วฟัน",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 8,
+   "move_th": "กันด้วยโล่เวทมือซ้าย",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 9,
+   "move_th": "ดึงศัตรูเข้าดาบ",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 10,
+   "move_th": "ฟันกวาดคลื่น",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 11,
+   "move_th": "ร่ายขณะเดิน",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 12,
+   "move_th": "ร่ายสะดุด",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 13,
+   "move_th": "ดาบลอยหมุนรอบตัว",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 14,
+   "move_th": "ปล่อยพลังสะสม",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบเวท",
+   "class_en": "Spellblade",
+   "slot": 15,
+   "move_th": "ท่าจบ: ฟันขึ้นแล้วปล่อยเวทกลางอากาศ",
+   "body_signature_th": "ดาบมือขวา มือซ้ายว่างไว้ร่าย จังหวะดาบกับมือสลับกัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 1,
+   "move_th": "ยืนมือแตะฝัก",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 2,
+   "move_th": "ชักฟันแนวนอน",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 3,
+   "move_th": "สะบัดเลือดเก็บดาบ",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 4,
+   "move_th": "ฟันเฉียงสองมือ",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 5,
+   "move_th": "ฟันย้อนขึ้น",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 6,
+   "move_th": "แทงสองมือ",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 7,
+   "move_th": "ก้าวเลื่อนเข้าระยะ",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 8,
+   "move_th": "รับดาบแล้วไหลคม",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 9,
+   "move_th": "สวนจังหวะเดียว",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 10,
+   "move_th": "ฟันผ่านตัว",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 11,
+   "move_th": "ตั้งดาบเหนือศีรษะ",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 12,
+   "move_th": "ฟันผ่าจากเหนือศีรษะ",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 13,
+   "move_th": "หมุนตัวฟันต่ำ",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 14,
+   "move_th": "กลั้นหายใจรวมสมาธิ",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบคาตานะ",
+   "class_en": "Katana",
+   "slot": 15,
+   "move_th": "ท่าจบ: ชักฟันสามครั้ง",
+   "body_signature_th": "สองมือ สะโพกต่ำ นิ่งนานแล้วระเบิดเร็ว",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 1,
+   "move_th": "การ์ดบ่า",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 2,
+   "move_th": "การ์ดปลายดาบชี้หน้า",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 3,
+   "move_th": "การ์ดต่ำ",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 4,
+   "move_th": "ฟันจากบ่าก้าวผ่าน",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 5,
+   "move_th": "ฟันไขว้คมหลัง",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 6,
+   "move_th": "ฟันบิดข้อมือ",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 7,
+   "move_th": "ผูกดาบแล้วแทง",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 8,
+   "move_th": "กระแทกด้วยหัวด้าม",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 9,
+   "move_th": "จับกลางใบแทงระยะประชิด",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 10,
+   "move_th": "กันด้วยโกร่ง",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 11,
+   "move_th": "เตะดันระยะ",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 12,
+   "move_th": "ฟันกวาดขา",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 13,
+   "move_th": "ถอยพร้อมฟันมือ",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 14,
+   "move_th": "รับสองมือหนัก",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักดาบยุโรป",
+   "class_en": "Longsword",
+   "slot": 15,
+   "move_th": "ท่าจบ: ผูกดาบ ปลดอาวุธ แทง",
+   "body_signature_th": "ดาบยาวสองมือ ใช้การ์ดสี่ตำแหน่ง ก้าวผ่านทุกครั้งที่ฟัน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 1,
+   "move_th": "ยืนย่อถือดาบคู่",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 2,
+   "move_th": "แทงสั้นสลับมือ",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 3,
+   "move_th": "ปาดสองข้าง",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 4,
+   "move_th": "หมุนจับกลับด้าน",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 5,
+   "move_th": "แทงหลัง",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 6,
+   "move_th": "ก้าวไถลลอดแขน",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 7,
+   "move_th": "ม้วนตัวผ่าน",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 8,
+   "move_th": "ขว้างมีดสั้น",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 9,
+   "move_th": "ปัดด้วยดาบซ้าย",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 10,
+   "move_th": "เกาะหลังแทง",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 11,
+   "move_th": "เดินย่องถือดาบ",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 12,
+   "move_th": "ฟันเอ็นขา",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 13,
+   "move_th": "ล้วงกระเป๋า",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 14,
+   "move_th": "หายตัวถอยหลัง",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "โจรดาบสั้น",
+   "class_en": "Dagger Thief",
+   "slot": 15,
+   "move_th": "ท่าจบ: แทงรัวแล้วถีบออก",
+   "body_signature_th": "ตัวต่ำ เอียงข้าง มือสองข้างไม่พร้อมกัน เท้าเบา",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 1,
+   "move_th": "ยืนถือไม้เท้า",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 2,
+   "move_th": "ร่ายสั้นมือเดียว",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 3,
+   "move_th": "ร่ายยาวสองมือ",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 4,
+   "move_th": "ร่ายค้าง",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 5,
+   "move_th": "ปล่อยลูกไฟ",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 6,
+   "move_th": "ตวัดไม้เท้าเรียกกำแพง",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 7,
+   "move_th": "กระแทกไม้เท้าลงพื้น",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 8,
+   "move_th": "ดึงพลังจากพื้น",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 9,
+   "move_th": "ผลักคลื่น",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 10,
+   "move_th": "โล่เวท",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 11,
+   "move_th": "เคลื่อนย้ายวาบ",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 12,
+   "move_th": "ร่ายล้มเหลว",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 13,
+   "move_th": "ฟาดไม้เท้าระยะใกล้",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 14,
+   "move_th": "ลอยตัวร่าย",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักเวท",
+   "class_en": "Mage",
+   "slot": 15,
+   "move_th": "ท่าจบ: รวมพลังเหนือศีรษะ",
+   "body_signature_th": "ยืนตรง แขนนำ ลำตัวตาม ลมหายใจนำการร่าย",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 1,
+   "move_th": "ยืนประสานมือ",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 2,
+   "move_th": "รักษาเดี่ยวฝ่ามือเปิด",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 3,
+   "move_th": "รักษากลุ่มกางแขน",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 4,
+   "move_th": "คุกเข่ารักษา",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 5,
+   "move_th": "พยุงเพื่อน",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 6,
+   "move_th": "ชุบชีวิต",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 7,
+   "move_th": "อวยพรแตะหน้าผาก",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 8,
+   "move_th": "ปัดเป่าสถานะ",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 9,
+   "move_th": "วงคุ้มครอง",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 10,
+   "move_th": "ส่งพลังต่อเนื่อง",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 11,
+   "move_th": "ร่ายขณะถอย",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 12,
+   "move_th": "โล่ฉุกเฉิน",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 13,
+   "move_th": "แตะแผลตัวเอง",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 14,
+   "move_th": "เหนื่อยจากร่าย",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "ฮีลเลอร์",
+   "class_en": "Healer",
+   "slot": 15,
+   "move_th": "ท่าจบ: ปล่อยแสงจากอก",
+   "body_signature_th": "เปิดฝ่ามือ เคลื่อนช้าเป็นวงโค้ง หันหาเพื่อนไม่ใช่ศัตรู",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 1,
+   "move_th": "ยืนพร้อมมีดครัว",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 2,
+   "move_th": "หั่นเร็ว",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 3,
+   "move_th": "สับหนัก",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 4,
+   "move_th": "ผัดกระทะ",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 5,
+   "move_th": "สะบัดกระทะ",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 6,
+   "move_th": "ชิมรส",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 7,
+   "move_th": "โรยเครื่องปรุง",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 8,
+   "move_th": "นวดแป้ง",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 9,
+   "move_th": "จัดจาน",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 10,
+   "move_th": "ยื่นอาหารให้เพื่อน",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 11,
+   "move_th": "ฟาดด้วยกระทะ",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 12,
+   "move_th": "กันด้วยฝาหม้อ",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 13,
+   "move_th": "ปาเครื่องปรุง",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 14,
+   "move_th": "เป่าไฟเตา",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "เชฟ",
+   "class_en": "Chef",
+   "slot": 15,
+   "move_th": "ท่าจบ: พลิกกระทะเสิร์ฟเพลิง",
+   "body_signature_th": "งานมือละเอียด น้ำหนักอยู่ที่โต๊ะ สนุกแต่แม่นยำ",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 1,
+   "move_th": "ยืนถือคันธนู",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 2,
+   "move_th": "หยิบลูกจากซอง",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 3,
+   "move_th": "ง้างเต็ม",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 4,
+   "move_th": "เล็งค้าง",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 5,
+   "move_th": "ปล่อยลูก",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 6,
+   "move_th": "ยิงเร็ว",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 7,
+   "move_th": "คุกเข่ายิง",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 8,
+   "move_th": "ยิงขณะเดินข้าง",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 9,
+   "move_th": "กระโดดถอยยิง",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 10,
+   "move_th": "ยิงขึ้นฟ้า",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 11,
+   "move_th": "ฟาดด้วยคันธนู",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 12,
+   "move_th": "ยกเลิกการง้าง",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 13,
+   "move_th": "เก็บลูกจากพื้น",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 14,
+   "move_th": "หมุนตัวยิง",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนู",
+   "class_en": "Archer",
+   "slot": 15,
+   "move_th": "ท่าจบ: ยิงสามดอกซ้อน",
+   "body_signature_th": "ยืนข้าง ไหล่เปิด ดึงด้วยหลังไม่ใช่แขน",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 1,
+   "move_th": "ยืนถือธนูเวท",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 2,
+   "move_th": "ก่อลูกจากฝ่ามือ",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 3,
+   "move_th": "ง้างแบบวาดวง",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 4,
+   "move_th": "ปล่อยพลังตรง",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 5,
+   "move_th": "ยิงแยกสามเส้น",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 6,
+   "move_th": "บังคับลูกด้วยมือซ้าย",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 7,
+   "move_th": "ยิงลงพื้นเป็นกับดัก",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 8,
+   "move_th": "ลอยตัวเล็ง",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 9,
+   "move_th": "เปลี่ยนธาตุที่สาย",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 10,
+   "move_th": "ยิงทะลุ",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 11,
+   "move_th": "ดีดสายเป็นคลื่น",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 12,
+   "move_th": "กันด้วยคันธนูเรืองแสง",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 13,
+   "move_th": "วาบแล้วยิงย้อน",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 14,
+   "move_th": "พลังล้น",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "นักธนูเวท",
+   "class_en": "Arcane Archer",
+   "slot": 15,
+   "move_th": "ท่าจบ: ง้างจนเกิดวงเวทซ้อน",
+   "body_signature_th": "ไม่มีซองลูก ลูกธนูก่อตัวจากนิ้ว ง้างแบบวาดวง",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 1,
+   "move_th": "ยืนตั้งโล่",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 2,
+   "move_th": "เดินหลังโล่",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 3,
+   "move_th": "กระแทกโล่",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 4,
+   "move_th": "กันหนักเท้าไถล",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 5,
+   "move_th": "ปักโล่ลงพื้น",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 6,
+   "move_th": "ตะโกนท้าทาย",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 7,
+   "move_th": "พุ่งชนไหล่",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 8,
+   "move_th": "ฟาดหนักมือเดียว",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 9,
+   "move_th": "กวาดด้วยขอบโล่",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 10,
+   "move_th": "บังเพื่อน",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 11,
+   "move_th": "ปัดด้วยโล่",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 12,
+   "move_th": "ลุกจากคุกเข่าใต้โล่",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 13,
+   "move_th": "โดนตีไม่ถอย",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 14,
+   "move_th": "ตอกโล่ปลุกใจ",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  },
+  {
+   "class_th": "แทงค์",
+   "class_en": "Tank",
+   "slot": 15,
+   "move_th": "ท่าจบ: ทุ่มโล่จากบน",
+   "body_signature_th": "ฐานกว้าง ไหล่นำหลังโล่ ทุกก้าวหนักและสั้น",
+   "animated": false,
+   "file": null,
+   "status": "plan only, pending inventory check"
+  }
+ ]
+}
