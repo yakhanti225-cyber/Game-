@@ -1,0 +1,106 @@
+{
+ "id": "FF_WPN_008",
+ "name": "FF_WPN_008_HealerScepter",
+ "name_th": "คทาห่วงกังวาน",
+ "class_th": "ฮีลเลอร์",
+ "rarity": "Common",
+ "category": "Weapons",
+ "dimensions_m": [
+  0.132,
+  0.033,
+  0.628
+ ],
+ "estimated_mass_kg": 0.916,
+ "mass_note": "solid volume x material density; blades/shield are solid in the mesh",
+ "balance_point_m": [
+  0.0,
+  -0.0,
+  0.199
+ ],
+ "triangles": {
+  "high": 35580,
+  "LOD0": 2332,
+  "LOD1": 1166,
+  "LOD2": 466
+ },
+ "collision": "UCX_SM_FF_WPN_008_HealerScepter_00 (convex)",
+ "sockets_m": {
+  "Grip": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "Balance": [
+   0.0,
+   -0.0,
+   0.1992
+  ],
+  "FX_Base": [
+   0.0,
+   0.0,
+   0.08
+  ],
+  "FX_Tip": [
+   0.0,
+   0.0,
+   0.4159
+  ]
+ },
+ "library_materials": [
+  "FAB01",
+  "MAG01",
+  "MET01",
+  "WOD02"
+ ],
+ "texture_res": 1024,
+ "maps": [
+  "BaseColor",
+  "ORM",
+  "Normal_GL",
+  "Normal_DX",
+  "Emissive"
+ ],
+ "parts": [
+  "rod",
+  "wrap",
+  "cap",
+  "socket",
+  "loop",
+  "seed",
+  "stem",
+  "chime0",
+  "chime1",
+  "chime2"
+ ],
+ "checks": {
+  "closed_parts_non_manifold_edges": 0,
+  "zero_area_faces": 0,
+  "loose_vertices": 0,
+  "uv_overlap_ratio": 0.0,
+  "uv_coverage": 0.49,
+  "texel_density_px_per_cm_p10_p50_p90": [
+   23.7,
+   26.4,
+   28.0
+  ],
+  "max_bake_miss_ratio": 0.0,
+  "tri_budget": 8000,
+  "within_budget": true,
+  "glb_reimport_triangles_match": true
+ },
+ "auto_qa": "pass",
+ "status": {
+  "Blockout": true,
+  "High Poly": true,
+  "Retopology": "procedural low poly, not hand retopology",
+  "UV Complete": true,
+  "Textured": true,
+  "Rigged": false,
+  "Exported": true,
+  "Preview Tested": false,
+  "Unreal Imported": false,
+  "Gameplay Tested": false,
+  "Approved": false
+ },
+ "seconds": 32
+}

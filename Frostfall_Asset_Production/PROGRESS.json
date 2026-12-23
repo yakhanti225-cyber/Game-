@@ -1,0 +1,59 @@
+{
+ "updated": "2026-12-23",
+ "checkpoint": "Batch 01 built and auto-checked",
+ "target_total": 1500,
+ "built_auto_qa_pass": 12,
+ "approved": 0,
+ "by_category": {
+  "Characters & NPC": {
+   "target": 120,
+   "built": 0
+  },
+  "Armor & Clothing": {
+   "target": 240,
+   "built": 0
+  },
+  "Weapons & Shields": {
+   "target": 240,
+   "built": 12
+  },
+  "Monsters & Bosses": {
+   "target": 100,
+   "built": 0
+  },
+  "Architecture": {
+   "target": 150,
+   "built": 0
+  },
+  "Nature & Environment": {
+   "target": 200,
+   "built": 0
+  },
+  "Furniture & Props": {
+   "target": 200,
+   "built": 0
+  },
+  "Items & Equipment": {
+   "target": 150,
+   "built": 0
+  },
+  "Mounts & Vehicles": {
+   "target": 40,
+   "built": 0
+  },
+  "Magical Objects": {
+   "target": 60,
+   "built": 0
+  }
+ },
+ "materials_library": {
+  "have": 120,
+  "goal": 375,
+  "photo_cc0_pending_choice": 18
+ },
+ "animations_reported": {
+  "have": 27,
+  "goal": 420,
+  "note": "reported by owner; files not seen"
+ }
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "batch": "02",
+  "state": "Planned",
+  "title": "Sheaths, quiver, spellbook, cooking kit for the 12 class weapons",
+  "why": "completes class loadouts with the same hard-surface pipeline"
+ },
+ {
+  "batch": "03",
+  "state": "Planned",
+  "title": "World props: barrel, crate, table, stool, lantern, anvil",
+  "why": "no character dependency"
+ },
+ {
+  "batch": "04",
+  "state": "Planned",
+  "title": "Modular architecture kit: timber-frame wall, door, stair, floor, roof",
+  "why": "no character dependency"
+ },
+ {
+  "batch": "05",
+  "state": "Planned",
+  "title": "Uncommon tier weapons (new construction, not recolours)",
+  "why": "after Art Director feedback on batch 01"
+ },
+ {
+  "batch": "C1",
+  "state": "Blocked",
+  "title": "Male and female base bodies, head, rig",
+  "why": "see BLOCKED_TASKS.json"
+ }
+]

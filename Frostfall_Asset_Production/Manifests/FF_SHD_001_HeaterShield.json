@@ -1,0 +1,122 @@
+{
+ "id": "FF_SHD_001",
+ "name": "FF_SHD_001_HeaterShield",
+ "name_th": "โล่ไม้หุ้มเหล็ก",
+ "class_th": "แทงค์",
+ "rarity": "Common",
+ "category": "Shields",
+ "dimensions_m": [
+  0.601,
+  0.153,
+  0.844
+ ],
+ "estimated_mass_kg": 6.485,
+ "mass_note": "solid volume x material density; blades/shield are solid in the mesh",
+ "balance_point_m": [
+  -0.001,
+  0.052,
+  0.026
+ ],
+ "triangles": {
+  "high": 154656,
+  "LOD0": 6264,
+  "LOD1": 3132,
+  "LOD2": 1252
+ },
+ "collision": "UCX_SM_FF_SHD_001_HeaterShield_00 (convex)",
+ "sockets_m": {
+  "Grip": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "Balance": [
+   -0.0007,
+   0.0522,
+   0.0256
+  ],
+  "Forearm": [
+   -0.09,
+   0.0,
+   0.17
+  ],
+  "FX_Impact": [
+   0.0,
+   0.14,
+   0.03
+  ]
+ },
+ "library_materials": [
+  "LEA01",
+  "MET01",
+  "MET04",
+  "WOD02"
+ ],
+ "texture_res": 2048,
+ "maps": [
+  "BaseColor",
+  "ORM",
+  "Normal_GL",
+  "Normal_DX"
+ ],
+ "parts": [
+  "board0",
+  "board1",
+  "board2",
+  "board3",
+  "board4",
+  "rim_r",
+  "rim_l",
+  "rim_top",
+  "boss",
+  "rivet00",
+  "rivet01",
+  "rivet02",
+  "rivet03",
+  "rivet04",
+  "rivet05",
+  "rivet06",
+  "rivet07",
+  "rivet08",
+  "rivet09",
+  "rivet10",
+  "rivet11",
+  "rivet12",
+  "rivet13",
+  "rivet14",
+  "rivet15",
+  "handgrip",
+  "armstrap"
+ ],
+ "checks": {
+  "closed_parts_non_manifold_edges": 0,
+  "zero_area_faces": 0,
+  "loose_vertices": 0,
+  "uv_overlap_ratio": 0.0,
+  "uv_coverage": 0.523,
+  "texel_density_px_per_cm_p10_p50_p90": [
+   13.4,
+   13.5,
+   13.7
+  ],
+  "max_bake_miss_ratio": 0.0,
+  "tri_budget": 10000,
+  "within_budget": true,
+  "glb_reimport_triangles_match": true
+ },
+ "auto_qa": "pass",
+ "status": {
+  "Blockout": true,
+  "High Poly": true,
+  "Retopology": "procedural low poly, not hand retopology",
+  "UV Complete": true,
+  "Textured": true,
+  "Rigged": false,
+  "Exported": true,
+  "Preview Tested": false,
+  "Unreal Imported": false,
+  "Gameplay Tested": false,
+  "Approved": false
+ },
+ "seconds": 186
+}

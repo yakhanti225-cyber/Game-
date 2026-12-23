@@ -1,0 +1,102 @@
+{
+ "id": "FF_WPN_009",
+ "name": "FF_WPN_009_Cleaver",
+ "name_th": "มีดอีโต้ครัว",
+ "class_th": "เชฟ",
+ "rarity": "Common",
+ "category": "Weapons",
+ "dimensions_m": [
+  0.102,
+  0.026,
+  0.336
+ ],
+ "estimated_mass_kg": 0.642,
+ "mass_note": "solid volume x material density; blades/shield are solid in the mesh",
+ "balance_point_m": [
+  0.017,
+  0.0,
+  0.124
+ ],
+ "triangles": {
+  "high": 21900,
+  "LOD0": 1216,
+  "LOD1": 608,
+  "LOD2": 242
+ },
+ "collision": "UCX_SM_FF_WPN_009_Cleaver_00 (convex)",
+ "sockets_m": {
+  "Grip": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "Balance": [
+   0.0174,
+   0.0,
+   0.1239
+  ],
+  "FX_Base": [
+   0.0,
+   0.0,
+   0.08
+  ],
+  "FX_Tip": [
+   0.0,
+   0.0,
+   0.258
+  ]
+ },
+ "library_materials": [
+  "MET01",
+  "WOD01"
+ ],
+ "texture_res": 1024,
+ "maps": [
+  "BaseColor",
+  "ORM",
+  "Normal_GL",
+  "Normal_DX"
+ ],
+ "parts": [
+  "blade",
+  "bolster",
+  "handle",
+  "butt",
+  "pin_a",
+  "pin_b",
+  "pin_c",
+  "pin_d",
+  "hang_eye"
+ ],
+ "checks": {
+  "closed_parts_non_manifold_edges": 0,
+  "zero_area_faces": 0,
+  "loose_vertices": 0,
+  "uv_overlap_ratio": 0.0,
+  "uv_coverage": 0.796,
+  "texel_density_px_per_cm_p10_p50_p90": [
+   39.2,
+   39.8,
+   41.3
+  ],
+  "max_bake_miss_ratio": 0.0,
+  "tri_budget": 5000,
+  "within_budget": true,
+  "glb_reimport_triangles_match": true
+ },
+ "auto_qa": "pass",
+ "status": {
+  "Blockout": true,
+  "High Poly": true,
+  "Retopology": "procedural low poly, not hand retopology",
+  "UV Complete": true,
+  "Textured": true,
+  "Rigged": false,
+  "Exported": true,
+  "Preview Tested": false,
+  "Unreal Imported": false,
+  "Gameplay Tested": false,
+  "Approved": false
+ },
+ "seconds": 35
+}

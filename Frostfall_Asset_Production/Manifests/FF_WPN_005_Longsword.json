@@ -1,0 +1,101 @@
+{
+ "id": "FF_WPN_005",
+ "name": "FF_WPN_005_Longsword",
+ "name_th": "ดาบยาวสองมือ",
+ "class_th": "นักดาบยุโรป",
+ "rarity": "Common",
+ "category": "Weapons",
+ "dimensions_m": [
+  0.25,
+  0.036,
+  1.235
+ ],
+ "estimated_mass_kg": 1.948,
+ "mass_note": "solid volume x material density; blades/shield are solid in the mesh",
+ "balance_point_m": [
+  -0.0,
+  -0.0,
+  0.273
+ ],
+ "triangles": {
+  "high": 46236,
+  "LOD0": 1924,
+  "LOD1": 962,
+  "LOD2": 384
+ },
+ "collision": "UCX_SM_FF_WPN_005_Longsword_00 (convex)",
+ "sockets_m": {
+  "Grip": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "Balance": [
+   -0.0003,
+   -0.0,
+   0.2727
+  ],
+  "FX_Base": [
+   0.0,
+   0.0,
+   0.08
+  ],
+  "FX_Tip": [
+   0.0,
+   0.0,
+   1.08
+  ]
+ },
+ "library_materials": [
+  "LEA01",
+  "MET01",
+  "MET02"
+ ],
+ "texture_res": 2048,
+ "maps": [
+  "BaseColor",
+  "ORM",
+  "Normal_GL",
+  "Normal_DX"
+ ],
+ "parts": [
+  "blade",
+  "guard",
+  "collar_hi",
+  "grip_upper",
+  "riser",
+  "grip_lower",
+  "pommel"
+ ],
+ "checks": {
+  "closed_parts_non_manifold_edges": 0,
+  "zero_area_faces": 0,
+  "loose_vertices": 0,
+  "uv_overlap_ratio": 0.0,
+  "uv_coverage": 0.14,
+  "texel_density_px_per_cm_p10_p50_p90": [
+   21.0,
+   21.9,
+   22.4
+  ],
+  "max_bake_miss_ratio": 0.0,
+  "tri_budget": 6000,
+  "within_budget": true,
+  "glb_reimport_triangles_match": true
+ },
+ "auto_qa": "pass",
+ "status": {
+  "Blockout": true,
+  "High Poly": true,
+  "Retopology": "procedural low poly, not hand retopology",
+  "UV Complete": true,
+  "Textured": true,
+  "Rigged": false,
+  "Exported": true,
+  "Preview Tested": false,
+  "Unreal Imported": false,
+  "Gameplay Tested": false,
+  "Approved": false
+ },
+ "seconds": 64
+}

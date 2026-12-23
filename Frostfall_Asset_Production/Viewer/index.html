@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frostfall Armory Batch 01</title>
+<meta name="claude:search" content="A 3D review viewer for Frostfall starter weapons and a shield. Rotate and zoom each model, show wireframe, switch LODs, texture maps and lighting, and read polygon counts and production status. Dark game asset inspector for phones.">
+<style>
+:root{--bg:#14161a;--panel:#1c1f25;--line:#333842;--ink:#e6e1d6;--dim:#9a968c;--acc:#c79a5b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,"Noto Sans Thai",sans-serif}
+header{padding:10px 12px;border-bottom:1px solid var(--line)}
+h1{margin:0;font:600 18px Georgia,serif;letter-spacing:.06em;color:var(--acc)}
+header p{margin:2px 0 0;color:var(--dim);font-size:12px}
+.row{display:flex;gap:6px;overflow-x:auto;padding:8px 12px}
+.row b{flex:0 0 52px;align-self:center;font-size:11px;color:var(--dim);font-weight:500}
+button{flex:0 0 auto;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:7px 11px;font:inherit;font-size:13px}
+button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+#stage{position:relative;height:58vh;min-height:320px;touch-action:none}
+canvas{display:block;width:100%!important;height:100%!important}
+#msg{position:absolute;left:12px;top:8px;color:var(--dim);font-size:12px}
+#info{padding:8px 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+td{padding:4px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--dim);width:42%}
+figure{margin:0;padding:8px 12px 24px}
+img{width:100%;max-width:560px;border-radius:8px;display:block}
+figcaption{color:var(--dim);font-size:12px;margin-bottom:6px}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<header><h1>FROSTFALL ARMORY</h1><p>Batch 01 · อาวุธเริ่มต้น (Common) 12 คลาส · รอ Art Director ตรวจ · ยังไม่ทดสอบใน Unreal</p></header>
+<div class="row" id="assets"></div>
+<div id="stage"><div id="msg">กำลังโหลด…</div></div>
+<div class="row" id="mode"><b>วัสดุ</b></div>
+<div class="row" id="maps"><b>Maps</b></div>
+<div class="row" id="lod"><b>LOD</b></div>
+<div class="row" id="light"><b>แสง</b></div>
+<div id="info"><table id="tbl"></table></div>
+<figure><figcaption>High Poly (ภาพเรนเดอร์ clay) เทียบกับ game mesh ด้านบน</figcaption><img id="hi" alt="High poly render"></figure>
+<script type="module">
+window.createImageBitmap = undefined;
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+
+const $=id=>document.getElementById(id), stage=$('stage'), msg=$('msg');
+const data=await (await fetch('assets.json')).json();
+const renderer=new THREE.WebGLRenderer({antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.toneMapping=THREE.ACESFilmicToneMapping;
+stage.appendChild(renderer.domElement);
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0x202329);
+const env=new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(),.04).texture;
+const cam=new THREE.PerspectiveCamera(30,1,.01,50);
+const ctl=new OrbitControls(cam,renderer.domElement); ctl.enableDamping=true;
+const sun=new THREE.DirectionalLight(0xffffff,1), rim=new THREE.DirectionalLight(0x9fc0ff,1);
+sun.position.set(2,2,3); rim.position.set(-3,1,-2); scene.add(sun,rim);
+const lights={'สตูดิโอ':[env,1.2,0xfff1e0,.7],'แดดกลางวัน':[env,2.8,0xfff6e8,.35],'คบไฟ':[env,1.6,0xff9a48,.12],'แสงจันทร์หิมะ':[env,1.0,0x9db8ff,.3]};
+let cur=data[0], mode='PBR', lod=0, wire=false, mesh=null, tex={}, token=0;
+const on={Normal:true,Roughness:true,Metallic:true,AO:true};
+const loader=new GLTFLoader(), tl=new THREE.TextureLoader(), cache={};
+const load=u=>cache[u]??=loader.loadAsync(u).then(g=>{let m;g.scene.traverse(o=>{if(o.isMesh&&!m)m=o});g.scene.updateMatrixWorld(true);const geo=m.geometry.clone();geo.applyMatrix4(m.matrixWorld);return geo});
+const tload=(u,s)=>cache[u]??=tl.loadAsync(u).then(t=>{t.flipY=false;t.colorSpace=s?THREE.SRGBColorSpace:THREE.NoColorSpace;t.anisotropy=4;return t});
+
+function material(){
+  const clay=()=>new THREE.MeshStandardMaterial({color:0x99948c,roughness:.6,envMap:env,normalMap:on.Normal?tex.n:null});
+  let m;
+  if(mode==='PBR') m=new THREE.MeshStandardMaterial({map:tex.b,normalMap:on.Normal?tex.n:null,
+    roughnessMap:on.Roughness?tex.o:null,roughness:on.Roughness?1:.6,
+    metalnessMap:on.Metallic?tex.o:null,metalness:on.Metallic?1:0,aoMap:on.AO?tex.o:null,
+    emissiveMap:tex.e||null,emissive:tex.e?0xffffff:0x000000,emissiveIntensity:1.5,envMap:env});
+  else if(mode==='Clay') m=clay();
+  else m=new THREE.MeshBasicMaterial({map:mode==='BaseColor'?tex.b:mode==='Normal'?tex.n:tex.o,toneMapped:false});
+  m.polygonOffset=true; m.polygonOffsetFactor=1; m.polygonOffsetUnits=1; return m;
+}
+function paint(){
+  if(!mesh)return;
+  mesh.material=material();
+  mesh.children.forEach(c=>c.visible=wire);
+}
+function setLight(k){const [e,i,c,ei]=lights[k];sun.color.set(c);sun.intensity=i;rim.intensity=i*.6;renderer.toneMappingExposure=1;envI=ei*2;}
+let envI=1;
+function frame(){
+  const g=mesh.geometry; g.computeBoundingSphere(); const s=g.boundingSphere;
+  const d=s.radius/Math.sin(cam.fov*Math.PI/360)/Math.min(1,cam.aspect*1.5)*1.02;
+  ctl.target.copy(s.center); cam.position.set(s.center.x+d*.45,s.center.y+d*.12,s.center.z+d*.89);
+  if(cur.key.includes('Shield')) cam.position.set(s.center.x-d*.45,s.center.y+d*.12,s.center.z-d*.89);
+}
+async function show(a,refit){
+  const my=++token; cur=a; msg.textContent='กำลังโหลด '+a.name_th+'…';
+  const p='a/'+a.key+'/';
+  try{
+    const [geo,b,n,o,e]=await Promise.all([load(p+'lod'+lod+'.glb'),tload(p+'b.jpg',true),tload(p+'n.jpg'),tload(p+'o.jpg'),a.emissive?tload(p+'e.jpg',true):null]);
+    if(my!==token)return;
+    tex={b,n,o,e}; if(mesh)scene.remove(mesh);
+    mesh=new THREE.Mesh(geo);
+    const lines=new THREE.LineSegments(new THREE.WireframeGeometry(geo),new THREE.LineBasicMaterial({color:0x7fd4ff,transparent:true,opacity:.8}));
+    mesh.add(lines); scene.add(mesh); paint(); if(refit)frame(); msg.textContent='';
+  }catch(err){msg.textContent='โหลดไม่สำเร็จ: '+err.message}
+  const t=a.triangles, rows=[['ชื่อ',a.name_th+' ('+a.id+')'],['คลาส',a.class_th],['สามเหลี่ยม LOD0 / 1 / 2',[t.LOD0,t.LOD1,t.LOD2].join(' / ')],['High Poly',t.high.toLocaleString()],['Texture',a.texture_res+' px'],['ขนาด (ม.)',a.dimensions_m.join(' × ')],['น้ำหนักประมาณ',a.estimated_mass_kg+' กก.'],['วัสดุจาก Library',a.library_materials.join(', ')],['QA อัตโนมัติ',a.auto_qa],['สถานะ','Textured, Exported · ยังไม่ Rig / Unreal / Approved'],['Animation','ไม่มีในชุดนี้']];
+  $('tbl').innerHTML=rows.map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>').join('');
+  $('hi').src=p+'high.jpg';
+}
+function group(id,names,pressed,click){
+  const row=$(id);
+  for(const [label,val] of names){
+    const b=document.createElement('button'); b.textContent=label; b.setAttribute('aria-pressed',pressed(val));
+    b.onclick=()=>{click(val);[...row.querySelectorAll('button')].forEach((x,i)=>x.setAttribute('aria-pressed',pressed(names[i][1])))};
+    row.appendChild(b);
+  }
+}
+group('assets',data.map(a=>[a.class_th,a]),a=>a===cur,a=>show(a,true));
+group('mode',['PBR','Clay','BaseColor','Normal','ORM','Wireframe'].map(x=>[x,x]),v=>v==='Wireframe'?wire:v===mode,v=>{if(v==='Wireframe')wire=!wire;else mode=v;paint()});
+group('maps',Object.keys(on).map(x=>[x,x]),v=>on[v],v=>{on[v]=!on[v];paint()});
+group('lod',[['LOD0',0],['LOD1',1],['LOD2',2]],v=>v===lod,v=>{lod=v;show(cur,false)});
+let lk='สตูดิโอ';
+group('light',Object.keys(lights).map(x=>[x,x]),v=>v===lk,v=>{lk=v;setLight(v)});
+setLight(lk);
+function size(){renderer.setSize(stage.clientWidth,stage.clientHeight,false);cam.aspect=stage.clientWidth/stage.clientHeight;cam.updateProjectionMatrix()}
+new ResizeObserver(size).observe(stage); size();
+renderer.setAnimationLoop(()=>{ctl.update();
+  sun.position.copy(cam.position).sub(ctl.target).normalize().add(new THREE.Vector3(.5,.6,0));
+  rim.position.copy(sun.position).negate().setY(.5);
+  sun.target.position.set(0,0,0);if(mesh&&mesh.material.envMapIntensity!==undefined)mesh.material.envMapIntensity=envI;renderer.render(scene,cam)});
+show(cur,true);
+</script>
+</body>
+</html>

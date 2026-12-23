@@ -1,0 +1,96 @@
+{
+ "id": "FF_WPN_001",
+ "name": "FF_WPN_001_Knuckle",
+ "name_th": "สนับมือเหล็กตี",
+ "class_th": "นักสู้หมัด",
+ "rarity": "Common",
+ "category": "Weapons",
+ "dimensions_m": [
+  0.135,
+  0.026,
+  0.079
+ ],
+ "estimated_mass_kg": 0.491,
+ "mass_note": "solid volume x material density; blades/shield are solid in the mesh",
+ "balance_point_m": [
+  0.0,
+  0.0,
+  0.006
+ ],
+ "triangles": {
+  "high": 36728,
+  "LOD0": 2944,
+  "LOD1": 1472,
+  "LOD2": 588
+ },
+ "collision": "UCX_SM_FF_WPN_001_Knuckle_00 (convex)",
+ "sockets_m": {
+  "Grip": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "Balance": [
+   0.0,
+   0.0,
+   0.0061
+  ],
+  "FX_Impact": [
+   0.0,
+   0.0,
+   0.0401
+  ]
+ },
+ "library_materials": [
+  "LEA01",
+  "MET01"
+ ],
+ "texture_res": 1024,
+ "maps": [
+  "BaseColor",
+  "ORM",
+  "Normal_GL",
+  "Normal_DX"
+ ],
+ "parts": [
+  "palm_bar",
+  "end_l",
+  "end_r",
+  "palm_core",
+  "ring0",
+  "ring1",
+  "ring2",
+  "ring3"
+ ],
+ "checks": {
+  "closed_parts_non_manifold_edges": 0,
+  "zero_area_faces": 0,
+  "loose_vertices": 0,
+  "uv_overlap_ratio": 0.0,
+  "uv_coverage": 0.617,
+  "texel_density_px_per_cm_p10_p50_p90": [
+   41.9,
+   48.0,
+   52.8
+  ],
+  "max_bake_miss_ratio": 0.0,
+  "tri_budget": 6000,
+  "within_budget": true,
+  "glb_reimport_triangles_match": true
+ },
+ "auto_qa": "pass",
+ "status": {
+  "Blockout": true,
+  "High Poly": true,
+  "Retopology": "procedural low poly, not hand retopology",
+  "UV Complete": true,
+  "Textured": true,
+  "Rigged": false,
+  "Exported": true,
+  "Preview Tested": false,
+  "Unreal Imported": false,
+  "Gameplay Tested": false,
+  "Approved": false
+ },
+ "seconds": 40
+}

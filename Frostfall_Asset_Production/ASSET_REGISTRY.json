@@ -1,0 +1,270 @@
+{
+ "project": "Frostfall",
+ "duplicate_check": "No 3D models existed in yakhanti225-cyber/Game- before this batch (only Material Library Batch 01).",
+ "assets": [
+  {
+   "id": "FF_SHD_001",
+   "name": "FF_SHD_001_HeaterShield",
+   "name_th": "โล่ไม้หุ้มเหล็ก",
+   "class_th": "แทงค์",
+   "category": "Shields",
+   "rarity": "Common",
+   "auto_qa": "pass",
+   "status": {
+    "Blockout": true,
+    "High Poly": true,
+    "Retopology": "procedural low poly, not hand retopology",
+    "UV Complete": true,
+    "Textured": true,
+    "Rigged": false,
+    "Exported": true,
+    "Preview Tested": false,
+    "Unreal Imported": false,
+    "Gameplay Tested": false,
+    "Approved": false
+   }
+  },
+  {
+   "id": "FF_WPN_001",
+   "name": "FF_WPN_001_Knuckle",
+   "name_th": "สนับมือเหล็กตี",
+   "class_th": "นักสู้หมัด",
+   "category": "Weapons",
+   "rarity": "Common",
+   "auto_qa": "pass",
+   "status": {
+    "Blockout": true,
+    "High Poly": true,
+    "Retopology": "procedural low poly, not hand retopology",
+    "UV Complete": true,
+    "Textured": true,
+    "Rigged": false,
+    "Exported": true,
+    "Preview Tested": false,
+    "Unreal Imported": false,
+    "Gameplay Tested": false,
+    "Approved": false
+   }
+  },
+  {
+   "id": "FF_WPN_002",
+   "name": "FF_WPN_002_ArmingSword",
+   "name_th": "ดาบมือเดียว",
+   "class_th": "นักดาบ",
+   "category": "Weapons",
+   "rarity": "Common",
+   "auto_qa": "pass",
+   "status": {
+    "Blockout": true,
+    "High Poly": true,
+    "Retopology": "procedural low poly, not hand retopology",
+    "UV Complete": true,
+    "Textured": true,
+    "Rigged": false,
+    "Exported": true,
+    "Preview Tested": false,
+    "Unreal Imported": false,
+    "Gameplay Tested": false,
+    "Approved": false
+   }
+  },
+  {
+   "id": "FF_WPN_003",
+   "name": "FF_WPN_003_RuneSword",
+   "name_th": "ดาบเวทใบใบไม้",
+   "class_th": "นักดาบเวท",
+   "category": "Weapons",
+   "rarity": "Common",
+   "auto_qa": "pass",
+   "status": {
+    "Blockout": true,
+    "High Poly": true,
+    "Retopology": "procedural low poly, not hand retopology",
+    "UV Complete": true,
+    "Textured": true,
+    "Rigged": false,
+    "Exported": true,
+    "Preview Tested": false,
+    "Unreal Imported": false,
+    "Gameplay Tested": false,
+    "Approved": false
+   }
+  },
+  {
+   "id": "FF_WPN_004",
+   "name": "FF_WPN_004_Katana",
+   "name_th": "คาตานะด้ามพัน",
+   "class_th": "นักดาบคาตานะ",
+   "category": "Weapons",
+   "rarity": "Common",
+   "auto_qa": "pass",
+   "status": {
+    "Blockout": true,
+    "High Poly": true,
+    "Retopology": "procedural low poly, not hand retopology",
+    "UV Complete": true,
+    "Textured": true,
+    "Rigged": false,
+    "Exported": true,
+    "Preview Tested": false,
+    "Unreal Imported": false,
+    "Gameplay Tested": false,
+    "Approved": false
+   }
+  },
+  {
+   "id": "FF_WPN_005",
+   "name": "FF_WPN_005_Longsword",
+   "name_th": "ดาบยาวสองมือ",
+   "class_th": "นักดาบยุโรป",
+   "category": "Weapons",
+   "rarity": "Common",
+   "auto_qa": "pass",
+   "status": {
+    "Blockout": true,
+    "High Poly": true,
+    "Retopology": "procedural low poly, not hand retopology",
+    "UV Complete": true,
+    "Textured": true,
+    "Rigged": false,
+    "Exported": true,
+    "Preview Tested": false,
+    "Unreal Imported": false,
+    "Gameplay Tested": false,
+    "Approved": false
+   }
+  },
+  {
+   "id": "FF_WPN_006",
+   "name": "FF_WPN_006_Dagger",
+   "name_th": "ดาบสั้นสันบาก",
+   "class_th": "โจรดาบสั้น",
+   "category": "Weapons",
+   "rarity": "Common",
+   "auto_qa": "pass",
+   "status": {
+    "Blockout": true,
+    "High Poly": true,
+    "Retopology": "procedural low poly, not hand retopology",
+    "UV Complete": true,
+    "Textured": true,
+    "Rigged": false,
+    "Exported": true,
+    "Preview Tested": false,
+    "Unreal Imported": false,
+    "Gameplay Tested": false,
+    "Approved": false
+   }
+  },
+  {
+   "id": "FF_WPN_007",
+   "name": "FF_WPN_007_MageStaff",
+   "name_th": "คทารากไม้อุ้มผลึก",
+   "class_th": "นักเวท",
+   "category": "Weapons",
+   "rarity": "Common",
+   "auto_qa": "pass",
+   "status": {
+    "Blockout": true,
+    "High Poly": true,
+    "Retopology": "procedural low poly, not hand retopology",
+    "UV Complete": true,
+    "Textured": true,
+    "Rigged": false,
+    "Exported": true,
+    "Preview Tested": false,
+    "Unreal Imported": false,
+    "Gameplay Tested": false,
+    "Approved": false
+   }
+  },
+  {
+   "id": "FF_WPN_008",
+   "name": "FF_WPN_008_HealerScepter",
+   "name_th": "คทาห่วงกังวาน",
+   "class_th": "ฮีลเลอร์",
+   "category": "Weapons",
+   "rarity": "Common",
+   "auto_qa": "pass",
+   "status": {
+    "Blockout": true,
+    "High Poly": true,
+    "Retopology": "procedural low poly, not hand retopology",
+    "UV Complete": true,
+    "Textured": true,
+    "Rigged": false,
+    "Exported": true,
+    "Preview Tested": false,
+    "Unreal Imported": false,
+    "Gameplay Tested": false,
+    "Approved": false
+   }
+  },
+  {
+   "id": "FF_WPN_009",
+   "name": "FF_WPN_009_Cleaver",
+   "name_th": "มีดอีโต้ครัว",
+   "class_th": "เชฟ",
+   "category": "Weapons",
+   "rarity": "Common",
+   "auto_qa": "pass",
+   "status": {
+    "Blockout": true,
+    "High Poly": true,
+    "Retopology": "procedural low poly, not hand retopology",
+    "UV Complete": true,
+    "Textured": true,
+    "Rigged": false,
+    "Exported": true,
+    "Preview Tested": false,
+    "Unreal Imported": false,
+    "Gameplay Tested": false,
+    "Approved": false
+   }
+  },
+  {
+   "id": "FF_WPN_010",
+   "name": "FF_WPN_010_HunterBow",
+   "name_th": "ธนูยาวไม้ยิว",
+   "class_th": "นักธนู",
+   "category": "Weapons",
+   "rarity": "Common",
+   "auto_qa": "pass",
+   "status": {
+    "Blockout": true,
+    "High Poly": true,
+    "Retopology": "procedural low poly, not hand retopology",
+    "UV Complete": true,
+    "Textured": true,
+    "Rigged": false,
+    "Exported": true,
+    "Preview Tested": false,
+    "Unreal Imported": false,
+    "Gameplay Tested": false,
+    "Approved": false
+   }
+  },
+  {
+   "id": "FF_WPN_011",
+   "name": "FF_WPN_011_ArcaneBow",
+   "name_th": "ธนูโค้งกลับฝังผลึก",
+   "class_th": "นักธนูเวท",
+   "category": "Weapons",
+   "rarity": "Common",
+   "auto_qa": "pass",
+   "status": {
+    "Blockout": true,
+    "High Poly": true,
+    "Retopology": "procedural low poly, not hand retopology",
+    "UV Complete": true,
+    "Textured": true,
+    "Rigged": false,
+    "Exported": true,
+    "Preview Tested": false,
+    "Unreal Imported": false,
+    "Gameplay Tested": false,
+    "Approved": false
+   }
+  }
+ ]
+}

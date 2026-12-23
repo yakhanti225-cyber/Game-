@@ -1,0 +1,97 @@
+{
+ "id": "FF_WPN_006",
+ "name": "FF_WPN_006_Dagger",
+ "name_th": "ดาบสั้นสันบาก",
+ "class_th": "โจรดาบสั้น",
+ "rarity": "Common",
+ "category": "Weapons",
+ "dimensions_m": [
+  0.066,
+  0.02,
+  0.389
+ ],
+ "estimated_mass_kg": 0.332,
+ "mass_note": "solid volume x material density; blades/shield are solid in the mesh",
+ "balance_point_m": [
+  0.003,
+  0.0,
+  0.097
+ ],
+ "triangles": {
+  "high": 24184,
+  "LOD0": 1156,
+  "LOD1": 578,
+  "LOD2": 230
+ },
+ "collision": "UCX_SM_FF_WPN_006_Dagger_00 (convex)",
+ "sockets_m": {
+  "Grip": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "Balance": [
+   0.0032,
+   0.0,
+   0.097
+  ],
+  "FX_Base": [
+   0.0,
+   0.0,
+   0.08
+  ],
+  "FX_Tip": [
+   0.0,
+   0.0,
+   0.295
+  ]
+ },
+ "library_materials": [
+  "LEA02",
+  "MET01"
+ ],
+ "texture_res": 1024,
+ "maps": [
+  "BaseColor",
+  "ORM",
+  "Normal_GL",
+  "Normal_DX"
+ ],
+ "parts": [
+  "blade",
+  "guard",
+  "grip",
+  "ring_pommel"
+ ],
+ "checks": {
+  "closed_parts_non_manifold_edges": 0,
+  "zero_area_faces": 0,
+  "loose_vertices": 0,
+  "uv_overlap_ratio": 0.0,
+  "uv_coverage": 0.552,
+  "texel_density_px_per_cm_p10_p50_p90": [
+   44.2,
+   45.5,
+   47.2
+  ],
+  "max_bake_miss_ratio": 0.0,
+  "tri_budget": 6000,
+  "within_budget": true,
+  "glb_reimport_triangles_match": true
+ },
+ "auto_qa": "pass",
+ "status": {
+  "Blockout": true,
+  "High Poly": true,
+  "Retopology": "procedural low poly, not hand retopology",
+  "UV Complete": true,
+  "Textured": true,
+  "Rigged": false,
+  "Exported": true,
+  "Preview Tested": false,
+  "Unreal Imported": false,
+  "Gameplay Tested": false,
+  "Approved": false
+ },
+ "seconds": 23
+}

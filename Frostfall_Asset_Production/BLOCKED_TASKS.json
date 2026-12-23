@@ -1,0 +1,22 @@
+[
+ {
+  "task": "Base bodies, faces, hair, morph targets (Phase 01)",
+  "reason": "Organic anatomy at the requested bar needs hand sculpting or a licensed base mesh; scripted lofts would give the segmented look the brief forbids.",
+  "unblock": "Owner supplies a base mesh, or approves using a CC0 base mesh (e.g. Blender Studio Human Base Meshes / MakeHuman) and adds it to the repository."
+ },
+ {
+  "task": "Class armour sets (Phase 02 clothing)",
+  "reason": "Must be fitted and weight-painted to the base bodies.",
+  "unblock": "Phase 01."
+ },
+ {
+  "task": "Unreal import and gameplay test",
+  "reason": "No Unreal Engine in this environment.",
+  "unblock": "Import Exports/FBX on a machine with Unreal."
+ },
+ {
+  "task": "Hand socket orientation and retargeting",
+  "reason": "Project skeleton not available.",
+  "unblock": "Owner provides the skeleton."
+ }
+]

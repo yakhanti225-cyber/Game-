@@ -1,0 +1,105 @@
+{
+ "id": "FF_WPN_003",
+ "name": "FF_WPN_003_RuneSword",
+ "name_th": "ดาบเวทใบใบไม้",
+ "class_th": "นักดาบเวท",
+ "rarity": "Common",
+ "category": "Weapons",
+ "dimensions_m": [
+  0.121,
+  0.029,
+  0.788
+ ],
+ "estimated_mass_kg": 1.372,
+ "mass_note": "solid volume x material density; blades/shield are solid in the mesh",
+ "balance_point_m": [
+  -0.0,
+  -0.0,
+  0.244
+ ],
+ "triangles": {
+  "high": 32556,
+  "LOD0": 1736,
+  "LOD1": 868,
+  "LOD2": 346
+ },
+ "collision": "UCX_SM_FF_WPN_003_RuneSword_00 (convex)",
+ "sockets_m": {
+  "Grip": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "Balance": [
+   -0.0004,
+   -0.0,
+   0.244
+  ],
+  "FX_Base": [
+   0.0,
+   0.0,
+   0.08
+  ],
+  "FX_Tip": [
+   0.0,
+   0.0,
+   0.68
+  ]
+ },
+ "library_materials": [
+  "LEA02",
+  "MAG01",
+  "MAG02",
+  "MET01"
+ ],
+ "texture_res": 1024,
+ "maps": [
+  "BaseColor",
+  "ORM",
+  "Normal_GL",
+  "Normal_DX",
+  "Emissive"
+ ],
+ "parts": [
+  "blade",
+  "rune_inlay",
+  "grip",
+  "ferrule_lo",
+  "ferrule_hi",
+  "shard",
+  "pommel",
+  "prong-1",
+  "prong1"
+ ],
+ "checks": {
+  "closed_parts_non_manifold_edges": 0,
+  "zero_area_faces": 0,
+  "loose_vertices": 0,
+  "uv_overlap_ratio": 0.0,
+  "uv_coverage": 0.237,
+  "texel_density_px_per_cm_p10_p50_p90": [
+   15.8,
+   17.0,
+   17.4
+  ],
+  "max_bake_miss_ratio": 0.0,
+  "tri_budget": 6000,
+  "within_budget": true,
+  "glb_reimport_triangles_match": true
+ },
+ "auto_qa": "pass",
+ "status": {
+  "Blockout": true,
+  "High Poly": true,
+  "Retopology": "procedural low poly, not hand retopology",
+  "UV Complete": true,
+  "Textured": true,
+  "Rigged": false,
+  "Exported": true,
+  "Preview Tested": false,
+  "Unreal Imported": false,
+  "Gameplay Tested": false,
+  "Approved": false
+ },
+ "seconds": 25
+}
